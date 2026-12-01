@@ -1,0 +1,447 @@
+# From Craphunt's Forever Expansion (craphunt/side-eastern-kingdoms-40-60-alliance), merged into Craphunt Forever 0.7.0.
+guide craphunt-forever/side-eastern-kingdoms-40-60-alliance
+title Eastern Kingdoms 40-60: Forever side quests (Alliance)
+category Miscellaneous
+folder Craphunt · Side quests: Eastern Kingdoms
+faction Alliance
+levels 40-60
+zone map 1416
+coords live
+keywords Eastern Kingdoms, Forever, side quests, new quests
+why Forever's new quests in Eastern Kingdoms (levels 40 to 60) that no other guide takes.
+
+step Ambassador Ardalan
+  zone map 1419
+  when available 91882
+  accept 91882 @67.6,19.3 era
+
+step Travel to Western Plaguelands (1/2)
+  zone map 1419
+  when available 92842
+  tip The way to Western Plaguelands: fly to Chillwind Camp, then walk north into Western Plaguelands.
+  goto 65.5,24.4 era "Nethergarde Keep flight master"
+  fly "Chillwind Camp"
+
+step Travel to Western Plaguelands (2/2)
+  zone map 1422
+  when available 92842
+  goto 43,83.5 era "Walk north into Western Plaguelands"
+
+step Argent Officer Pureheart
+  zone map 1422
+  when available 92842
+  accept 92842 @43,83.5 era
+
+step Travel to Swamp of Sorrows (1/3)
+  zone map 1422
+  when available 93679
+  tip The way to Swamp of Sorrows: fly to Nethergarde Keep, then walk to Swamp of Sorrows, then walk south into Swamp of Sorrows.
+  goto 43.0,85.0 era "Chillwind Camp flight master"
+  fly "Nethergarde Keep"
+
+step Travel to Swamp of Sorrows (2/3)
+  zone map 1419
+  when available 93679
+  goto 52.0,5.6 era "Walk to Swamp of Sorrows"
+
+step Travel to Swamp of Sorrows (3/3)
+  zone map 1435
+  when available 93679
+  goto 26,31.4 era "Walk south into Swamp of Sorrows"
+
+step Magtoor
+  zone map 1435
+  when available 93679
+  accept 93679 @26,31.4 era
+
+step Magtoor
+  when available 93684
+  accept 93684 @26,31.4 era
+
+step Magtoor
+  when onquest 93679
+  turnin 93679 @26,31.4 era
+
+step Travel to Stranglethorn Vale (1/4)
+  zone map 1435
+  when available 95322
+  tip The way to Stranglethorn Vale: walk to Deadwind Pass, then walk to Duskwood, then fly to Booty Bay, then walk south-west into Stranglethorn Vale.
+  goto 5.8,60.8 era "Walk to Deadwind Pass"
+
+step Travel to Stranglethorn Vale (2/4)
+  zone map 1430
+  when available 95322
+  goto 33.1,36.0 era "Walk to Duskwood"
+
+step Travel to Stranglethorn Vale (3/4)
+  zone map 1431
+  when available 95322
+  goto 77.6,44.4 era "Darkshire flight master"
+  fly "Booty Bay"
+
+step Travel to Stranglethorn Vale (4/4)
+  zone map 1434
+  when available 95322
+  goto 27.4,74.1 era "Walk south-west into Stranglethorn Vale"
+
+step Caravaneer Ruzzgot
+  zone map 1434
+  when available 95322
+  accept 95322 @27.4,74.1 era
+
+step Caravaneer Ruzzgot
+  when available 95325
+  accept 95325 @27.4,74.1 era
+
+step Caravaneer Ruzzgot
+  when onquest 95322
+  turnin 95322 @27.4,74.1 era
+
+step Knaz Blunderflame
+  when available 97405
+  accept 97405 @51,35.2 era
+
+step Mosh'Ogg Spellcrafter
+  tip Mosh'Ogg Spellcrafter is elite: grouping up is advised. Mosh'Ogg Warmonger is elite: grouping up is advised. Mosh'Ogg Shaman is elite: grouping up is advised.
+  kill 710 quest 97405.1 optional group 3
+  kill 709 quest 97405.2 optional group 3
+  kill 679 quest 97405.4 optional group 3
+
+step Mosh'Ogg Mauler
+  tip Mosh'Ogg Mauler is elite: grouping up is advised.
+  kill 678 quest 97405.3 optional group 3
+
+step Knaz Blunderflame
+  when complete 97405
+  turnin 97405 @51,35.2 era
+
+step Venture Co. Ledger
+  when available 95326
+  accept 95326 @42.8,18.5 era
+
+step Ruzzgot's Shipment
+  collect 268810 quest 95326.1
+
+step Venture Co. Ledger
+  when onquest 95325
+  turnin 95325 @42.8,18.5 era
+
+step Caravaneer Ruzzgot
+  when available 95327
+  accept 95327 @27.4,74.1 era
+
+step Caravaneer Ruzzgot
+  when onquest 95326
+  turnin 95326 @27.4,74.1 era
+
+step Travel to Alterac Mountains (1/2)
+  zone map 1434
+  when available 96603
+  tip The way to Alterac Mountains: fly to Southshore, then walk north into Alterac Mountains.
+  goto 27.5,77.7 era "Booty Bay flight master"
+  fly "Southshore"
+
+step Travel to Alterac Mountains (2/2)
+  zone map 1416
+  when available 96603
+  goto 14.2,60 era "Walk north into Alterac Mountains"
+
+step Archmage Celindra
+  zone map 1416
+  when available 96603
+  accept 96603 @14.2,60 era
+
+step Belanaa Windveil
+  when available 99191
+  accept 99191 @11.7,57.8 era
+
+step Belanaa Windveil
+  when available 99192
+  accept 99192 @11.7,57.8 era
+
+step Belanaa Windveil
+  when available 99193
+  accept 99193 @11.7,57.8 era
+
+step Wool Cloth
+  collect 2592 x60 quest 99191.1
+  collect 4306 quest 99192.1
+  collect 4338 quest 99193.1
+
+step Belanaa Windveil
+  when available 99194
+  accept 99194 @11.7,57.8 era
+
+step Belanaa Windveil
+  when onquest 99191
+  turnin 99191 @11.7,57.8 era
+
+step Belanaa Windveil
+  when onquest 99192
+  turnin 99192 @11.7,57.8 era
+
+step Belanaa Windveil
+  when onquest 99193
+  turnin 99193 @11.7,57.8 era
+
+step Arille Azuregaze
+  when available 96609
+  accept 96609 @18.5,65.7 era
+
+step Orphan Matron Aria
+  when available 96797
+  accept 96797 @21.6,73.2 era
+
+step Runecloth
+  collect 14047 quest 99194.1 @85.8,29.5 era
+
+step Belanaa Windveil
+  when onquest 99194
+  turnin 99194 @11.7,57.8 era
+
+step Travel to Dun Morogh (1/3)
+  zone map 1424
+  when available 97017
+  tip The way to Dun Morogh: fly to Ironforge, then walk to Dun Morogh, then walk south into Dun Morogh.
+  goto 49.4,52.1 era "Southshore flight master"
+  fly "Ironforge"
+
+step Travel to Dun Morogh (2/3)
+  zone map 1455
+  when available 97017
+  goto 21.6,77.8 era "Walk to Dun Morogh"
+
+step Travel to Dun Morogh (3/3)
+  zone map 1426
+  when available 97017
+  goto 63.5,50.6 era "Walk south into Dun Morogh"
+
+step Veron Amberstill
+  zone map 1426
+  when available 97017
+  accept 97017 @63.5,50.6 era
+
+step Ultham Ironhorn
+  when available 97018
+  accept 97018 @63.7,50.1 era
+
+step White Ram
+  talk 267474 quest 97017.1 @64.3,50.2 era
+  talk 267473 quest 97017.2 @64.1,50.2 era
+  talk 267475 quest 97017.3 @64,50.5 era
+
+step Veron Amberstill
+  when onquest 97018
+  turnin 97018 @63.5,50.6 era
+
+step Veron Amberstill
+  when onquest 97017
+  turnin 97017 @63.5,50.6 era
+
+step Travel to Eastern Plaguelands (1/3)
+  zone map 1426
+  when available 97986
+  tip The way to Eastern Plaguelands: walk to Ironforge, then fly to Light's Hope Chapel, then walk north-east into Eastern Plaguelands.
+  goto 53.4,35.0 era "Walk to Ironforge"
+
+step Travel to Eastern Plaguelands (2/3)
+  zone map 1455
+  when available 97986
+  goto 55.9,47.9 era "Ironforge flight master"
+  fly "Light's Hope Chapel"
+
+step Travel to Eastern Plaguelands (3/3)
+  zone map 1423
+  when available 97986
+  goto 55.7,41.8 "Walk north-east into Eastern Plaguelands"
+
+step Argent Medic
+  zone map 1423
+  when available 97986
+  accept 97986 @55.7,41.8
+
+step Travel to Duskwood (1/2)
+  zone map 1423
+  when available 98372
+  tip The way to Duskwood: fly to Darkshire, then walk south into Duskwood.
+  goto 81.5,59.2 era "Light's Hope Chapel flight master"
+  fly "Darkshire"
+
+step Travel to Duskwood (2/2)
+  zone map 1431
+  when available 98372
+  goto 38,56.1 era "Walk south into Duskwood"
+
+step Night Watch Guard
+  zone map 1431
+  when available 98372
+  accept 98372 @38,56.1 era
+
+step Night Watch Guard
+  when available 99267
+  accept 99267 @47.8,59.4 era
+
+step Night Watch Guard
+  when onquest 98372
+  turnin 98372 @47.8,59.4 era
+
+step Night Watch Guard
+  when onquest 99267
+  turnin 99267 @47.8,59.4 era
+
+step Travel to Blasted Lands (1/2)
+  zone map 1431
+  when available 93685
+  tip The way to Blasted Lands: fly to Nethergarde Keep, then walk east into Blasted Lands.
+  goto 77.6,44.4 era "Darkshire flight master"
+  fly "Nethergarde Keep"
+
+step Travel to Blasted Lands (2/2)
+  zone map 1419
+  when available 93685
+  goto 52,35.6 era "Walk east into Blasted Lands"
+
+step Kum'isha the Collector
+  zone map 1419
+  when available 93685
+  accept 93685 @52,35.6 era
+
+step Flawless Draenethyst Sphere
+  collect 8244 x1 quest 93685.1 @51.2,50.1 era
+
+step Kum'isha the Collector
+  when onquest 93684
+  turnin 93684 @52,35.6 era
+
+step Kum'isha the Collector
+  when onquest 93685
+  turnin 93685 @52,35.6 era
+
+step Lieutenant Connar
+  when available 96798
+  accept 96798 @66.1,19.4 era
+
+step Lieutenant Connar
+  when onquest 96797
+  turnin 96797 @66.1,19.4 era
+
+step Sergeant Danneth
+  when available 96811
+  accept 96811 @66.7,31.7 era
+
+step Sergeant Danneth
+  when onquest 96798
+  turnin 96798 @66.7,31.7 era
+
+step Lieutenant Connar
+  when available 96799
+  accept 96799 @66.1,19.4 era
+
+step Lieutenant Connar
+  when onquest 96811
+  turnin 96811 @66.1,19.4 era
+
+step Sergeant Danneth
+  when available 96812
+  accept 96812 @65.2,15.3 era
+
+step Sergeant Danneth
+  when onquest 96799
+  turnin 96799 @65.2,15.3 era
+
+step Travel to Alterac Mountains (1/2)
+  zone map 1419
+  when onquest 96812
+  tip The way to Alterac Mountains: fly to Southshore, then walk north into Alterac Mountains.
+  goto 65.5,24.4 era "Nethergarde Keep flight master"
+  fly "Southshore"
+
+step Travel to Alterac Mountains (2/2)
+  zone map 1416
+  when onquest 96812
+  goto 21.6,73.2 era "Walk north into Alterac Mountains"
+
+step Orphan Matron Aria
+  zone map 1416
+  when onquest 96812
+  turnin 96812 @21.6,73.2 era
+
+step Travel to Azshara (1/3)
+  zone map 1424
+  tip The way to Azshara: fly to Menethil Harbor, then boat to Theramore, then fly to Talrendis Point.
+  goto 49.4,52.1 era "Southshore flight master"
+  fly "Menethil Harbor"
+
+step Travel to Azshara (2/3)
+  zone map 1437
+  goto 4.7,63.8 era "Boat to Theramore"
+
+step Travel to Azshara (3/3)
+  zone map 1445
+  goto 67.5,51.2 era "Theramore flight master"
+  fly "Talrendis Point"
+
+step Silvermoon Shimmerwine
+  zone map 1420
+  collect 274966 x10 quest 96609.1
+
+step Travel to Alterac Mountains (1/3)
+  zone map 1447
+  when onquest 96609
+  tip The way to Alterac Mountains: fly to Theramore, then boat to Menethil Harbor, then fly to Southshore.
+  goto 11.9,77.5 era "Talrendis Point flight master"
+  fly "Theramore"
+
+step Travel to Alterac Mountains (2/3)
+  zone map 1445
+  when onquest 96609
+  goto 71.7,56.7 era "Boat to Menethil Harbor"
+
+step Travel to Alterac Mountains (3/3)
+  zone map 1437
+  when onquest 96609
+  goto 9.5,59.7 era "Menethil Harbor flight master"
+  fly "Southshore"
+
+step Travel to Alterac Mountains
+  zone map 1416
+  when onquest 96609
+  tip The way to Alterac Mountains: walk north-west into Alterac Mountains.
+  goto 18.5,65.7 era "Walk north-west into Alterac Mountains"
+
+step Arille Azuregaze
+  zone map 1416
+  when onquest 96609
+  turnin 96609 @18.5,65.7 era
+
+step Travel to Western Plaguelands (1/2)
+  zone map 1424
+  tip The way to Western Plaguelands: fly to Chillwind Camp, then walk north-east into Western Plaguelands.
+  goto 49.4,52.1 era "Southshore flight master"
+  fly "Chillwind Camp"
+
+step Travel to Western Plaguelands (2/2)
+  zone map 1422
+  goto 44.0,68.4 era "Walk north-east into Western Plaguelands"
+
+step Mote of Unstable Magic
+  zone map 1422
+  tip Mote of Unstable Magic is elite: grouping up is advised.
+  collect 274964 x10 quest 96603.1 optional group 3
+
+step Travel to Alterac Mountains (1/2)
+  zone map 1422
+  when complete 96603
+  tip The way to Alterac Mountains: fly to Southshore, then walk south-west into Alterac Mountains.
+  goto 43.0,85.0 era "Chillwind Camp flight master"
+  fly "Southshore"
+
+step Travel to Alterac Mountains (2/2)
+  zone map 1416
+  when complete 96603
+  goto 14.2,60 era "Walk south-west into Alterac Mountains"
+
+step Archmage Celindra
+  zone map 1416
+  when complete 96603
+  turnin 96603 @14.2,60 era

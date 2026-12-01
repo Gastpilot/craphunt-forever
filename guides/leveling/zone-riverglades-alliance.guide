@@ -1,0 +1,615 @@
+# From Craphunt's Forever Expansion (craphunt/zone-riverglades-alliance), merged into Craphunt Forever 0.7.0.
+guide craphunt-forever/zone-riverglades-alliance
+title Riverglades (Alliance)
+category Leveling
+folder Craphunt · Leveling: Forever zones
+faction Alliance
+levels 36-46
+zone map 2548
+coords live
+keywords Riverglades, Farholde Keep, Sunnyglade, Twilight's Shroud, Powderfuse Port
+why Forever's Riverglades from Farholde Keep, in an order of our own.
+next forever/alliance/40-50/02-badlands
+
+step Scout Bolain
+  accept 95147 @23.7,67.8
+
+step Cedric Dalton
+  turnin 95147 @39.6,74.7
+  accept 94678 @39.6,74.7
+  accept 94679 @39.6,74.7
+  accept 95148 @39.6,74.7
+
+step Robbie Holmsby
+  accept 94923 @43.3,82.7
+  accept 94999 @43.4,82.4
+
+step Watcher Fredericks
+  turnin 94999 @36.4,75.8
+
+step Gelinda Coppergleam
+  accept 95792 @30.2,69.1
+  accept 95934 @30.2,69.1
+  kill 262473 quest 95792.1
+  kill 262477 quest 95792.2
+  turnin 95792 @30.2,69.1
+  kill 255769 quest 94678.3
+
+step Redridge Mystic
+  kill 255770 quest 94678.1
+  kill 255772 quest 94678.2
+
+step Cedric Dalton
+  turnin 94678 @39.6,74.7
+
+step Halligan Turner
+  accept 94842 @41.2,62.9
+  accept 94931 @41.2,62.9
+  collect 266157 x4 quest 94842.1
+  collect 267266 x8 quest 94842.3
+
+step Curly
+  accept 94857 @46.1,71
+
+step Benjy Wheeler
+  accept 94614 @54.9,73
+
+step Mudfin Warrior
+  kill 258574 quest 94614.1
+  kill 258573 quest 94614.2
+  turnin 94614 @54.9,73
+
+step Robbie's Hat
+  tip Robbie's Hat: the data does not say where it comes from; the place is where players found it.
+  collect 266884 x1 quest 94923.1 optional
+
+step Fresh Manure
+  tip Fresh Manure: the data does not say where it comes from; the place is where players found it.
+  collect 266156 x4 quest 94842.2 optional
+
+step Robbie Holmsby
+  when complete 94923
+  turnin 94923 @43.3,82.7
+
+step Demar Brant
+  turnin 95148 @66.7,81
+  accept 94613 @66.7,81
+  accept 94877 @66.7,81
+  accept 94879 @66.8,81.1
+  accept 94881 @66.8,81.1
+  accept 95330 @64.7,82.9
+  accept 95603 @61.8,83.1
+  accept 95943 @63.4,80.6
+
+step Ember Bladewhisper
+  accept 95156 @66.2,79.6
+
+step Roosting Duskbat
+  kill 262037 quest 95603.1
+  turnin 95603 @61.8,83.1
+  accept 95613 @61.8,83.1
+
+step Holy Candle
+  tip Holy Candle: the data does not say where it comes from; the place is where players found it.
+  collect 17028 x5 quest 95613.1 @62.2,86 optional
+  accept 95615 @61.8,83.1
+
+step Sister Rowland
+  when complete 95613
+  turnin 95613 @61.8,83.1
+
+step Candles replaced
+  complete 95615
+  turnin 95615 @61.8,83.1
+
+step Benjy Wheeler
+  tip Bundle of Hay: the data does not say where it comes from; the place is where players found it.
+  turnin 94613 @54.9,73
+  accept 94615 @54.9,73
+  collect 268536 x3 quest 95156.1 optional
+
+step Pawprint Tracing
+  tip Pawprint Tracing: the data does not say where it comes from; the place is where players found it.
+  collect 267223 x1 quest 94615.1 optional
+
+step Benjy Wheeler
+  accept 94617 @54.9,73
+  accept 94618 @54.9,73
+
+step Benjy Wheeler
+  when complete 94615
+  turnin 94615 @54.9,73
+
+step Lost Horse
+  turnin 94618 @53.7,66.3
+
+step Hurley
+  turnin 94857 @41.4,64.5
+  turnin 95330 @41.2,62.9
+  accept 94843 @41.2,62.9
+
+step Halligan Turner
+  when complete 94842
+  turnin 94842 @41.2,62.9
+
+step Sapling planted
+  complete 94843
+
+step Halligan Turner
+  turnin 94843 @41.2,62.9
+
+step Field Marshal's Log
+  collect 266427 x1 -- starts Field Marshal's Log
+  accept 94885
+  kill 256952 quest 94877.1
+  kill 254560 quest 94877.2
+  kill 256798 quest 94877.3
+
+step Twilight Charm
+  collect 266425 x25 quest 94881.1
+  collect 266427 x1 quest 94885.1
+
+step Foreman's Crate
+  tip Foreman's Crate: the data does not say where it comes from; the place is where players found it.
+  collect 271620 x1 quest 95943.1 optional
+
+step Picked Carcass
+  accept 95983 @61.6,58.8
+
+step Watcher Cornelius
+  turnin 95983 @59.5,64
+  accept 94924 @59.5,64
+  accept 94925 @59.5,64
+  accept 95984 @59.5,64
+  kill 259052 quest 94924.1
+  turnin 94924 @59.5,64
+  accept 95064 @59.5,64
+  accept 95426 @59.5,64
+
+step Intact Tallstrider Beak
+  collect 271778 x1 quest 95984.1
+  turnin 95984 @59.5,64
+  accept 95986 @59.5,64
+
+step Prized Lion Hide
+  collect 266888 x8 quest 94925.1
+
+step Watcher Cornelius
+  turnin 94925 @59.5,64
+  accept 94928 @59.5,64
+
+step Demar Brant
+  turnin 94877 @66.7,81
+  turnin 94881 @66.8,81.1
+  turnin 94885 @66.7,81
+  accept 94887 @66.7,81
+  accept 94907 @66.8,81.1
+  accept 95184 @66.2,79.6
+  accept 95329 @66.7,81
+  accept 96009 @63.4,80.6
+  accept 96081 @65.5,79
+
+step Bertrand Ironbrow
+  when complete 95943
+  turnin 95943 @63.4,80.6
+
+step Ember Bladewhisper
+  when complete 95156
+  turnin 95156 @66.2,79.6
+
+step Tessa Dawnbright
+  zone map 2548
+  tip Fresh Apple: the data does not say where it comes from; the place is where players found it. Solid Sharpening Stone: the data does not say where it comes from; the place is where players found it. Mageweave Cloth: the data does not say where it comes from; the place is where players found it.
+  accept 95561 @63.9,82.2
+  collect 271431 x6 quest 95561.1 optional
+  accept 95913 @63.9,82.2
+  collect 7964 x8 quest 95184.1 @64.5,83.6 optional
+  collect 4338 x20 quest 96081.1 optional
+
+
+step Tessa Dawnbright
+  zone map 2548
+  when complete 95561
+  turnin 95561 @63.9,82.2
+
+step Brother Lowley
+  accept 96082 @65.5,79
+  kill 263614 quest 96082.1
+  turnin 96082 @65.5,79
+  accept 96083 @65.5,79
+
+step Ember Bladewhisper
+  when complete 95184
+  turnin 95184 @66.2,79.6
+
+step Brother Lowley
+  when complete 96081
+  turnin 96081 @65.5,79
+
+step Coyote Pelt
+  collect 271432 x3 quest 95913.1
+
+step Sootfur's Pelt
+  collect 265738 x1 quest 94617.1
+
+step Sister Rowland
+  turnin 96083 @61.8,83.1
+  turnin 95913 @63.9,82.2
+  accept 95961 @63.9,82.2
+  accept 96084 @61.8,83.1
+
+step Benjy Wheeler
+  turnin 94617 @54.9,73
+
+step Watcher Cornelius
+  turnin 95329 @59.5,64
+
+step Friz Frazzlespark
+  tip Briny Seafood Stew: the data does not say where it comes from; the place is where players found it.
+  turnin 94928 @77.1,52.9
+  turnin 95961 @78.8,54.2
+  accept 95059 @77.1,52.9
+  accept 95118 @79.5,52.7
+  accept 95120 @78.5,53.9
+  accept 95121 @79,54.2
+  accept 95254 @78.5,53.9
+  accept 95982 @76,52.6
+  accept 95988 @78.8,54
+  collect 268345 x6 quest 95121.2
+  collect 268586 x1 quest 95254.1
+  turnin 95254 @79,54.2
+  collect 274971 x10 quest 95982.1 @78.3,53 optional
+
+step Jasper Geartoggle
+  when complete 95982
+  turnin 95982 @76,52.6
+
+step Crawler Spittle
+  collect 271650 x3 quest 95988.1
+
+step Goblin Degreaser
+  tip Goblin Degreaser: the data does not say where it comes from; the place is where players found it. Expired Poison: the data does not say where it comes from; the place is where players found it.
+  collect 271653 x1 quest 95988.3 @77.6,50.9 optional
+  collect 271654 x1 quest 95988.4 @76.8,51.1 optional
+
+step Saltwater Murloc Eye
+  tip Fresh Chum: the data does not say where it comes from; the place is where players found it.
+  collect 268344 x12 quest 95121.1
+  turnin 95121 @79,54.2
+  collect 271657 x1 quest 95988.2 @78.4,55 optional
+  accept 95957 @78.8,54
+  turnin 95957 @78.8,54.2
+  accept 95975 @78.8,54.2
+
+step Innkeeper Zizplink
+  when complete 95988
+  turnin 95988 @78.8,54
+
+step Sleebo Fizzlespout
+  accept 96063 @68.2,48.6
+
+step Wildflower
+  tip Wildflower: the data does not say where it comes from; the place is where players found it. Marsh Gas Vial: the data does not say where it comes from; the place is where players found it.
+  collect 271823 x20 quest 95975.1 optional
+  collect 272004 x5 quest 96063.1 optional
+
+step Sleebo Fizzlespout
+  accept 96067 @68.2,48.6
+  turnin 96067 @68.2,48.6
+
+step Sleebo Fizzlespout
+  when complete 96063
+  turnin 96063 @68.2,48.6
+
+step Rog'mar Trainee
+  kill 256749 quest 95064.1
+
+step Rog'mar Supply Crate
+  tip Rog'mar Supply Crate: the data does not say where it comes from; the place is where players found it.
+  collect 274975 quest 95426.1 optional
+
+step Farmer Elbrim
+  accept 94829 @52.8,42.4
+
+step Loose Soil
+  interact 621813 quest 94829.1 @48.6,43.8
+
+step Fuzzle
+  tip Twilight Page: the data does not say where it comes from; the place is where players found it.
+  accept 94961 @45.6,47.8
+  accept 95642 @47.6,47.2
+  accept 95643 @47.6,47.2
+  kill 261711 quest 95643.1
+  kill 262169 quest 95643.2
+  turnin 95643 @47.6,47.2
+  collect 266424 x5 quest 94879.1 optional
+
+step Twilight Finger Bone
+  collect 267073 x20 quest 94961.1
+  turnin 94961 @47,50
+
+step Twilight Ritual Circle
+  tip Chogg's Head is elite: grouping up is advised. Zac's Head is elite: grouping up is advised.
+  kill 262006 quest 95642.1 @47.7,49.9
+  turnin 95642 @47.6,47.2
+  accept 95562 @47.6,47.2
+  collect 265750 x1 quest 95562.1 optional group 3
+  collect 265751 x1 quest 95562.2 optional group 3
+  accept 94884 @47.6,47.2
+
+step Apprentice Claire
+  when complete 95562
+  turnin 95562 @47.6,47.2
+
+step Wood Bundle
+  tip Wood Bundle: the data does not say where it comes from; the place is where players found it.
+  collect 271877 x10 quest 96009.1 optional
+
+step Saw Blade
+  tip Saw Blade: the data does not say where it comes from; the place is where players found it.
+  collect 266897 x8 quest 94931.1 optional
+
+step Snargl's Snout
+  tip Snargl's Snout is elite: grouping up is advised.
+  collect 265357 x1 quest 94679.1 optional group 3
+
+step Halligan Turner
+  when complete 94931
+  turnin 94931 @41.2,62.9
+
+step Cedric Dalton
+  when complete 94679
+  turnin 94679 @39.6,74.7
+
+step Bertrand Ironbrow
+  when complete 96009
+  turnin 96009 @63.4,80.6
+
+step Tessa Dawnbright
+  when complete 95975
+  turnin 95975 @63.9,82.2
+
+step Ashe Amberhall
+  turnin 94884 @66.8,81.1
+  turnin 95059 @66.7,81
+
+step Ashe Amberhall
+  when complete 94879
+  turnin 94879 @66.8,81.1
+
+step Murloc Warrior
+  kill 256801 quest 95118.1
+  kill 255898 quest 95118.2
+
+step Watcher Cornelius
+  turnin 95064 @59.5,64
+  accept 95066 @59.5,64
+
+step Watcher Cornelius
+  when complete 95426
+  turnin 95426 @59.5,64
+
+step Filled Freshwater Phial
+  tip Filled Freshwater Phial: the data does not say where it comes from; the place is where players found it.
+  collect 281228 quest 96084.1 @62,56.2 optional
+
+step Ombassa's Hide
+  tip Ombassa's Hide is elite: grouping up is advised.
+  collect 281052 quest 95986.1 @59.6,53.2 optional group 3
+
+step Farmer Elbrim
+  turnin 94829 @52.8,42.4
+  accept 94858 @52.8,42.4
+  collect 266252 x1 quest 94858.2
+
+step Discarded Doll
+  tip Discarded Doll: the data does not say where it comes from; the place is where players found it.
+  collect 266251 x1 quest 94858.1 optional
+
+step Farmer Elbrim
+  when complete 94858
+  turnin 94858 @52.8,42.4
+
+step Watcher Cornelius
+  when complete 95986
+  turnin 95986 @59.5,64
+
+step Demar Brant
+  turnin 95066 @66.7,81
+
+step Sister Rowland
+  accept 96085 @61.8,83.1
+
+step Sister Rowland
+  when complete 96084
+  turnin 96084 @61.8,83.1
+
+step Rot-Covered Harpoon
+  tip Rot-Covered Harpoon is elite: grouping up is advised.
+  collect 268341 quest 95120.1 optional group 3
+
+step Painted Hide
+  accept 95260 @72.3,61.9
+
+step Wharfmaster Whizzbuzz
+  turnin 95118 @79.5,52.7
+  turnin 95260 @80,52.5
+  accept 95261 @80,52.5
+  collect 268632 x15 quest 95261.1
+
+step Wharfmaster Whizzbuzz
+  when complete 95120
+  turnin 95120 @79.5,52.7
+
+step Rotflesh Mushroom
+  tip Rotflesh Mushroom: the data does not say where it comes from; the place is where players found it.
+  collect 268664 x8 quest 95261.2 optional
+
+step Krek the Noxious
+  tip Krek the Noxious is elite: grouping up is advised.
+  kill 263615 quest 96085.1 optional group 3
+
+step Argo Brinewhistle
+  when complete 95261
+  turnin 95261 @80,52.5
+
+step Sister Rowland
+  when complete 96085
+  turnin 96085 @61.8,83.1
+
+step Cubic Draconia
+  tip Cubic Draconia: the data does not say where it comes from; the place is where players found it.
+  collect 271611 x1 quest 95934.1 optional
+
+step Gelinda Coppergleam
+  when complete 95934
+  turnin 95934 @30.2,69.1
+
+step Watcher Cornelius
+  accept 96125 @59.5,64
+
+step Demar Brant
+  accept 94886 @66.7,81
+  accept 95912 @65.9,81.1
+  accept 95991 @65.6,80.8
+
+step Ghostmaw's Fang
+  tip Ghostmaw's Fang is elite: grouping up is advised.
+  collect 271828 x1 quest 95991.1 optional group 3
+
+step Wheatley
+  when complete 95991
+  turnin 95991 @63.5,85.1
+
+step Wharfmaster Whizzbuzz
+  accept 95119 @79.5,52.7
+  accept 95267 @80,52.5
+  accept 95288 @77.1,52.9
+
+step Eastsea Buccaneer
+  kill 257901 quest 95119.1
+  kill 257910 quest 95119.2
+  collect 268796 x8 quest 95288.1
+
+step Wharfmaster Whizzbuzz
+  turnin 95119 @79.5,52.7
+  turnin 95288 @77.1,52.9
+  accept 95122 @79.5,52.7
+  accept 95123 @79.5,52.7
+  accept 95293 @77.1,52.9
+
+step Captain Bentcoin
+  turnin 95293 @91.3,39.7
+  accept 95294 @91.2,39.8
+  kill 257915 quest 95122.1
+  kill 257916 quest 95122.2
+
+step Wharfmaster Whizzbuzz
+  turnin 95122 @79.5,52.7
+  turnin 95294 @77.1,52.9
+  accept 95295 @77.1,52.9 optional -- handed in to Caravaneer Ruzzgot, outside this zone
+  accept 95296 @77.1,52.9 optional -- handed in to Wharfmaster Steamfizzle, outside this zone
+
+step Sea Monster's Head
+  collect 268633 x1 quest 95267.1
+
+step Argo Brinewhistle
+  turnin 95267 @80,52.5
+
+step Blademaster's Banner
+  tip Blademaster's Banner is elite: grouping up is advised.
+  collect 271425 x1 quest 95912.1 optional group 3
+
+step Eastsea Powder Keg
+  tip Eastsea Powder Keg: the data does not say where it comes from; the place is where players found it.
+  collect 268346 x5 quest 95123.1 optional
+
+step Dunston Willis
+  turnin 96125 @68.6,12.7
+  accept 96126 @68.6,12.7
+  collect 272190 quest 96126.1
+  turnin 96126 @68.6,12.7
+
+step Wharfmaster Whizzbuzz
+  accept 95124 @79.5,52.7
+  accept 95165 @79.5,52.7
+
+step Wharfmaster Whizzbuzz
+  when complete 95123
+  turnin 95123 @79.5,52.7
+
+step Ember Bladewhisper
+  when complete 95912
+  turnin 95912 @66.2,79.6
+
+step Sergeant Riftan
+  turnin 94886 @30.7,49.1
+  accept 94888 @30.7,49.1
+  accept 94889 @30.7,49.1
+  accept 96015 @30.7,49.1
+  kill 256795 quest 94889.1
+  kill 256797 quest 94889.2
+  kill 256799 quest 94889.3
+  turnin 94889 @30.7,49.1
+
+step Twilight Thrall captured
+  kill 258652 quest 94907.1 @26.6,47.8
+
+step Twilight Subjugator
+  kill 260996 quest 96015.2
+  complete 94888
+
+step Ogre Miner
+  kill 260995 quest 96015.1 @26.5,35.6
+
+step Sergeant Riftan
+  turnin 96015 @30.7,49.1
+  turnin 94888 @30.7,49.1
+  accept 94890 @30.7,49.1
+
+step Kilgar's Head
+  tip Kilgar's Head is elite: grouping up is advised.
+  collect 265837 quest 94890.1 optional group 3
+  accept 94891 @30.7,49.1
+
+step Sergeant Riftan
+  when complete 94890
+  turnin 94890 @30.7,49.1
+
+step Marshal Ryan
+  talk 257250 quest 94887.1 @26.1,40.8
+  turnin 94887 @26.1,40.8
+  accept 94892 @26.1,40.8
+
+step Ashe Amberhall
+  turnin 94891 @66.8,81.1
+  turnin 94892 @66.7,81
+  turnin 94907 @66.8,81.1
+  accept 94893 @66.7,81 optional -- handed in to Abigail Lawson, outside this zone
+  accept 94894 @66.7,81 optional -- handed in to Highlord Bolvar Fordragon, outside this zone
+
+step Third Ship Charge planted
+  complete 95165
+
+step Admiral Lamora
+  tip Lamora's Loot: the data does not say where it comes from; the place is where players found it.
+  kill 257861 quest 95124.1
+  collect 268506 x1 quest 95124.2 optional
+  complete 95165
+
+step First Ship Charge planted
+  complete 95165
+
+step Wharfmaster Whizzbuzz
+  turnin 95165 @79.5,52.7
+
+step Wharfmaster Whizzbuzz
+  when complete 95124
+  turnin 95124 @79.5,52.7
+
+step Level 40
+  tip The next quests here open at this level: grind the mobs around you, or come back later.
+  level 40
+
+step Friz Frazzlespark
+  accept 95219 @77.1,52.9 optional -- handed in to Mardrack Greenwell, outside this zone

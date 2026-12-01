@@ -1,0 +1,21 @@
+# Start here: the first errands at level 60 in Forever, then a choice of the pack's guides. Facts from
+# ConquestCapped's "What to do at 60" (talent reset 1 gold, dual specialization 50 gold, Journeyman Riding
+# 1,000 gold plus 200 for the swift mount, 10% off at Honored with your home city).
+guide craphunt-forever/level-60
+title Level 60: start here
+category Miscellaneous
+folder Craphunt · Start here
+levels 60-60
+zone map 1453
+coords live
+keywords level 60, endgame, start, what to do, trainer, riding, hyjal, weekly, reputation, gold, secrets, raid
+why The first errands at 60 and a menu of every route in this pack.
+next craphunt-forever/hyjal-arrival, craphunt-forever/hyjal-postal-satchel, craphunt-forever/raid-ready, craphunt-forever/raid-jujus, craphunt-forever/zulgurub, craphunt-forever/dungeon-keys, craphunt-forever/key-ubrs, craphunt-forever/q-mark-of-fordring, craphunt-forever/q-mirahs-song, craphunt-forever/q-voodoo-feathers, craphunt-forever/q-blackhands-breadth-alliance, craphunt-forever/q-blackhands-breadth-horde, craphunt-forever/q-engraved-band, craphunt-forever/key-shadowforge, craphunt-forever/key-molten-core, craphunt-forever/gold-weekly, craphunt-forever/blackmaw-hold, craphunt-forever/rep-timbermaw, craphunt-forever/rep-motes, craphunt-forever/rep-writs, craphunt-forever/rep-cloth, craphunt-forever/gold-farms, craphunt-forever/secret-red-bag, craphunt-forever/secret-dawn-waker, craphunt-forever/onyxia-alliance, craphunt-forever/onyxia-horde, craphunt-forever/key-blackwing-lair, craphunt-forever/key-naxxramas, craphunt-forever/dungeon-shapers-terrace-alliance, craphunt-forever/dungeon-shapers-terrace-horde, craphunt-forever/t05-druid-alliance, craphunt-forever/t05-druid-horde, craphunt-forever/t05-hunter-alliance, craphunt-forever/t05-hunter-horde, craphunt-forever/t05-mage-alliance, craphunt-forever/t05-mage-horde, craphunt-forever/t05-paladin-alliance, craphunt-forever/t05-priest-alliance, craphunt-forever/t05-priest-horde, craphunt-forever/t05-rogue-alliance, craphunt-forever/t05-rogue-horde, craphunt-forever/t05-shaman-horde, craphunt-forever/t05-warlock-alliance, craphunt-forever/t05-warlock-horde, craphunt-forever/t05-warrior-alliance, craphunt-forever/t05-warrior-horde, craphunt-forever/explore60-eastern-kingdoms-alliance, craphunt-forever/explore60-eastern-kingdoms-horde, craphunt-forever/explore60-kalimdor-alliance, craphunt-forever/explore60-kalimdor-horde, craphunt-forever/books-sweep-alliance, craphunt-forever/books-sweep-horde
+
+step Your class trainer
+  tip Learn the last ranks and spend your 51st talent point. A talent reset costs 1 gold the first time; dual specialization costs 50 gold.
+  train class
+
+step Riding
+  tip Journeyman Riding costs 1,000 gold and the swift mount 200 more; Honored with your home city takes 10% off. Save for it with the Gold guides of this pack.
+  note Every capital city reputation counts: Honored with your own is enough for the discount.

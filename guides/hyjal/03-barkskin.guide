@@ -1,0 +1,115 @@
+# Barkskin Burrow: the furbolg quests of south-western Mount Hyjal, in the order Forever's quest data
+# chains them. Reputation values from the quest data; the standing gates (Neutral, Friendly) come at the
+# point the quests have earned enough.
+guide craphunt-forever/hyjal-barkskin
+title Barkskin Burrow quests
+category Reputation
+folder Craphunt · Mount Hyjal at 60
+levels 57-60
+zone map 2482
+coords live
+keywords hyjal, barkskin, burrow, furbolg, deadwood, beads, brerufa, dala fairmaw
+reward text Barkskin Burrow reputation (about 5,600 from the quests)
+reward item 268873
+why You start Hostile with the Barkskin furbolgs: these quests bring you to Neutral and open the bead turn-in.
+pitch The furbolg quests in the south-west of Hyjal, from Hostile to Neutral.
+pro Every quest gives 150 to 500 reputation
+con Ends a little short of Friendly: the bead farm does the rest
+next craphunt-forever/rep-barkskin-beads
+
+step Brerufa
+  tip Brerufa stands outside Deadwood Den in the south-west of Mount Hyjal.
+  accept 93952
+
+step Deadwood Den Guardians
+  tip The guardians patrol the strip in front of Deadwood Den.
+  kill 252063 x9 quest 93952.1
+
+step Brerufa
+  turnin 93952
+  accept 92111
+
+step Osi Mistpaw
+  tip Osi lives inside Barkskin Burrow, south of Deadwood Den.
+  turnin 92111
+  accept 93831
+
+step Bear Berries
+  tip Bear Berry bushes grow all over the south-west of Hyjal.
+  collect 262818 x30 quest 93831.1
+
+step Osi Mistpaw
+  turnin 93831
+  accept 91697
+
+step Meet the Elders
+  talk 256650 quest 91697.1
+  talk 256627 quest 91697.2
+
+step Elder Mistpaw
+  turnin 91697
+  accept 93826
+  accept 93832
+  accept 95107
+
+step The burrow's quest givers
+  accept 93825
+  accept 93827
+  accept 95108
+  accept 95273 optional
+
+step Moss, berries and owls
+  tip Moonveil Moss grows on the tree trunks around the burrow. Wormwing harpies carry the Enchanted Harpy Amulets.
+  collect 262802 x12 quest 93825.1
+  collect 263028 x16 quest 93827.1
+
+step Deadwood Den
+  tip Totemics and Fel-Tenders live in Deadwood Den. Empty the purification tonic in the water at the bottom of the den.
+  kill 252116 x8 quest 93826.1
+  kill 252096 x8 quest 93826.2
+  task "Empty the Barkskin Purification Tonic in the water at the bottom of Deadwood Den" optional
+
+step The chieftain's camp
+  tip Chieftain Deeproar's camp lies north-east of the den. The Barkskin Matriarch is caged in the same camp: a Deadwood Warden carries the key.
+  kill 259875 quest 95107.1
+  collect 268507 quest 95107.2
+  kill 259876 x2 -- Deadwood Death Mystics, for Mystic Mix
+  task "Destroy 2 Deadwood Cauldrons" -- Mystic Mix
+  accept 91698
+
+step Free the Matriarch
+  collect 272936 quest 91698.1
+  turnin 91698
+  accept 91696
+
+step Escort the Matriarch
+  tip Lead the Barkskin Matriarch out of Deadwood Den and back to Brerufa.
+  turnin 91696
+
+step The Stonewatchers
+  tip The Eternal Sentry gargoyles stand in the destroyed Alliance base north of Deadwood Den.
+  kill 249237 x6 quest 93832.1
+
+step Back at the burrow
+  turnin 93825
+  turnin 93826
+  turnin 93827
+  turnin 93832
+  turnin 95107
+  turnin 95108
+  turnin 95273 optional
+
+step Wicked Wisdom
+  accept 93833
+
+step Hyjal Owls
+  collect 262816 x5 quest 93833.1
+
+step Elder Pinespeaker
+  turnin 93833
+
+step Barkskin Beginnings
+  tip The quests above bring you to Neutral; if you are still short, hand in beads to Brerufa (next guide) first.
+  rep "Barkskin Burrow" Neutral
+  accept 94504
+  turnin 94504

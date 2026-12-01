@@ -1,0 +1,64 @@
+# From Craphunt's Forever Expansion (craphunt/dungeon-hall-of-thanes-alliance), merged into Craphunt Forever 0.7.0.
+guide craphunt-forever/dungeon-hall-of-thanes-alliance
+title Dungeon: The Hall of Thanes (Alliance)
+category Dungeons
+folder Craphunt · Dungeon quests
+faction Alliance
+levels 13-18
+zone map 1455
+coords live
+keywords Hall of Thanes, The Hall of Thanes, Old Ironforge, Ironforge, Durgen Dirgehammer, Faldrim Anvilmar, Dwarven Heirloom, Afadra Dunwall, Thom Filch, Earthseer Farsen, Dark Iron Map, Magni, dungeon
+why Every Alliance quest of the Hall of Thanes in one run, the Dark Iron Map's lead-in included.
+
+step Dark Iron Map
+  zone map 1426
+  tip The Dark Iron Spies and Captain Beld at the Dark Iron camp in eastern Dun Morogh drop the Dark Iron Map. Take it if you pass by; it starts a quest for Earthseer Farsen.
+  collect 274268 x1 optional
+
+step Earthseer Farsen
+  when onquest 96391
+  turnin 96391 @64.9,58.5 era
+  accept 96393 @64.9,58.5 era
+
+step Travel to Ironforge (1/2)
+  zone map 1426
+  tip The way to Ironforge: walk to Ironforge, then walk north-west into Ironforge.
+  goto 53.4,35.0 era "Walk to Ironforge"
+
+step Travel to Ironforge (2/2)
+  zone map 1455
+  goto 33.2,48 era "Walk north-west into Ironforge"
+
+step Old Ironforge
+  zone map 1455
+  tip Afadra Dunwall and Thom Filch wait near the way down into Old Ironforge, under the city.
+  accept 96394 @33.2,48 era
+  accept 96403 @32.2,44.5 era
+
+step The Hall of Thanes
+  tip A dungeon for five players of level 13 to 18.
+  enter "The Hall of Thanes" @28.3,47.6 era
+
+step Restless spirits
+  tip The Enraged Apparitions and Tormented Souls haunt the halls; the Dwarven Heirlooms lie about as objects. Talk to the Ghostly Attendant inside: he asks you to put Faldrim Anvilmar to rest.
+  kill 263389 quest 96394.1 @28.3,47.6 era group 5
+  kill 263390 quest 96394.2 @28.3,47.6 era group 5
+  collect 274289 x8 quest 96403.1 @28.3,47.6 era group 5
+  kill 261306 @28.3,47.6 era optional group 5
+
+step Durgen Dirgehammer
+  when onquest 96393
+  collect 274286 quest 96393.1 @28.3,47.6 era group 5
+
+step Afadra Dunwall
+  when complete 96394
+  turnin 96394 @33.2,48 era
+
+step Thom Filch
+  when complete 96403
+  turnin 96403 @32.2,44.5 era
+
+step King Magni Bronzebeard
+  when complete 96393
+  tip In the High Seat.
+  turnin 96393 @39.1,56.2 era

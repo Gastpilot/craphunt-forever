@@ -1,0 +1,500 @@
+# From Craphunt's Forever Expansion (craphunt/books-sweep-alliance), merged into Craphunt Forever 0.7.0.
+guide craphunt-forever/books-sweep-alliance
+title Library Books: level 60 sweep (Alliance)
+category Collectibles
+folder Craphunt · Collections
+faction Alliance
+levels 50-60
+zone map 1453
+coords live
+keywords Library, books, Friend of the Library, Greater Friend of the Library, Garion Wendell, Owen Thadd, sweep
+why Every placed library book in one sweep for a high-level character: shortest walk per continent, all hand-ins at the end.
+pitch Every library book in one sweep, hand-ins last.
+
+step Darkshore
+  zone map 1439
+  collect 209843 x1 @59.6,22.2 era -- Nar'thalas Almanac
+
+step Travel to Azshara (1/2)
+  zone map 1439
+  tip The way to Azshara: fly to Talrendis Point, then walk south-east into Azshara.
+  goto 36.4,45.6 era "Auberdine flight master"
+  fly "Talrendis Point"
+
+step Travel to Azshara (2/2)
+  zone map 1447
+  goto 20.7,62 era "Walk south-east into Azshara"
+
+step Azshara
+  zone map 1447
+  collect 220348 x1 @20.7,62 era
+
+step Travel to The Barrens (1/2)
+  zone map 1447
+  tip The way to The Barrens: fly to Ratchet, then walk south-west into The Barrens.
+  goto 11.9,77.5 era "Talrendis Point flight master"
+  fly "Ratchet"
+
+step Travel to The Barrens (2/2)
+  zone map 1413
+  goto 56.3,8.8 era "Walk south-west into The Barrens"
+
+step The Barrens
+  zone map 1413
+  collect 209847 x1 @56.3,8.8 era
+
+step Travel to Stonetalon Mountains (1/3)
+  zone map 1413
+  tip The way to Stonetalon Mountains: fly to Astranaar, then walk to Stonetalon Mountains, then walk west into Stonetalon Mountains.
+  goto 63.1,37.1 era "Ratchet flight master"
+  fly "Astranaar"
+
+step Travel to Stonetalon Mountains (2/3)
+  zone map 1440
+  goto 42.3,71.0 era "Walk to Stonetalon Mountains"
+
+step Travel to Stonetalon Mountains (3/3)
+  zone map 1442
+  goto 74.4,85.7 era "Walk west into Stonetalon Mountains"
+
+step Stonetalon Mountains
+  zone map 1442
+  collect 209851 x1 @74.4,85.7 era
+
+step Travel to Desolace (1/2)
+  zone map 1442
+  tip The way to Desolace: walk to Desolace, then walk west into Desolace.
+  goto 30.2,75.6 era "Walk to Desolace"
+
+step Travel to Desolace (2/2)
+  zone map 1443
+  goto 55,26.2 era "Walk west into Desolace"
+
+step Desolace
+  zone map 1443
+  collect 215817 x1 @55,26.2 era
+
+step Travel to Feralas (1/2)
+  zone map 1443
+  tip The way to Feralas: walk to Feralas, then walk south into Feralas.
+  goto 40.9,90.7 era "Walk to Feralas"
+
+step Travel to Feralas (2/2)
+  zone map 1444
+  goto 50.6,15.7 era "Walk south into Feralas"
+
+step Feralas
+  zone map 1444
+  collect 220347 x1 @50.6,15.7 era
+
+step Travel to The Barrens (1/2)
+  zone map 1444
+  tip The way to The Barrens: fly to Ratchet, then walk north-east into The Barrens.
+  goto 30.3,43.3 era "Feathermoon flight master"
+  fly "Ratchet"
+
+step Travel to The Barrens (2/2)
+  zone map 1413
+  goto 49.3,33 era "Walk north-east into The Barrens"
+
+step The Barrens
+  zone map 1413
+  collect 209846 x1 @49.3,33 era
+
+step The Barrens
+  collect 208800 x1 @62.7,36.3 era
+
+step Travel to Dustwallow Marsh (1/2)
+  zone map 1413
+  tip The way to Dustwallow Marsh: fly to Theramore, then walk south into Dustwallow Marsh.
+  goto 63.1,37.1 era "Ratchet flight master"
+  fly "Theramore"
+
+step Travel to Dustwallow Marsh (2/2)
+  zone map 1445
+  goto 57.2,20.8 era "Walk south into Dustwallow Marsh"
+
+step Dustwallow Marsh
+  zone map 1445
+  collect 215822 x1 @57.2,20.8 era
+
+step Travel to Thousand Needles (1/3)
+  zone map 1445
+  tip The way to Thousand Needles: fly to Thalanaar, then walk to Thousand Needles, then walk south-west into Thousand Needles.
+  goto 67.5,51.2 era "Theramore flight master"
+  fly "Thalanaar"
+
+step Travel to Thousand Needles (2/3)
+  zone map 1444
+  goto 89.1,41.1 era "Walk to Thousand Needles"
+
+step Travel to Thousand Needles (3/3)
+  zone map 1441
+  goto 34.4,40.1 era "Walk south-west into Thousand Needles"
+
+step Thousand Needles
+  zone map 1441
+  collect 215683 x1 @34.4,40.1 era
+
+step Travel to Tanaris (1/3)
+  zone map 1441
+  tip The way to Tanaris: walk to Feralas, then fly to Gadgetzan, then walk south-east into Tanaris.
+  goto 8.0,10.9 era "Walk to Feralas"
+
+step Travel to Tanaris (2/3)
+  zone map 1444
+  goto 89.5,45.9 era "Thalanaar flight master"
+  fly "Gadgetzan"
+
+step Travel to Tanaris (3/3)
+  zone map 1446
+  goto 72.6,47.8 era "Walk south-east into Tanaris"
+
+step Tanaris
+  zone map 1446
+  collect 220346 x1 @72.6,47.8 era
+
+step Travel to Duskwood (1/3)
+  zone map 1446
+  tip The way to Duskwood: fly to Ratchet, then boat to Booty Bay, then fly to Sentinel Hill.
+  goto 51.0,29.3 era "Gadgetzan flight master"
+  fly "Ratchet"
+
+step Travel to Duskwood (2/3)
+  zone map 1413
+  goto 63.4,38.5 era "Boat to Booty Bay"
+
+step Travel to Duskwood (3/3)
+  zone map 1434
+  goto 27.5,77.7 era "Booty Bay flight master"
+  fly "Sentinel Hill"
+
+step Travel to Duskwood
+  zone map 1431
+  tip The way to Duskwood: walk north-east into Duskwood.
+  goto 16.7,28.4 era "Walk north-east into Duskwood"
+
+step Duskwood
+  zone map 1431
+  tip Take the boat or zeppelin over to the other continent first.
+  collect 209849 x1 @16.7,28.4 era
+
+step Travel to Westfall
+  zone map 1436
+  tip The way to Westfall: walk south-west into Westfall.
+  goto 45.4,70.4 era "Walk south-west into Westfall"
+
+step Westfall
+  zone map 1436
+  collect 209845 x1 @45.4,70.4 era
+
+step Travel to Stranglethorn Vale (1/2)
+  zone map 1436
+  tip The way to Stranglethorn Vale: fly to Booty Bay, then walk south-east into Stranglethorn Vale.
+  goto 56.6,52.7 era "Sentinel Hill flight master"
+  fly "Booty Bay"
+
+step Travel to Stranglethorn Vale (2/2)
+  zone map 1434
+  goto 41.4,50.9 era "Walk south-east into Stranglethorn Vale"
+
+step Stranglethorn Vale
+  zone map 1434
+  collect 213165 x1 @41.4,50.9 era
+
+step Travel to Blasted Lands (1/2)
+  zone map 1434
+  tip The way to Blasted Lands: fly to Nethergarde Keep, then walk north-east into Blasted Lands.
+  goto 27.5,77.7 era "Booty Bay flight master"
+  fly "Nethergarde Keep"
+
+step Travel to Blasted Lands (2/2)
+  zone map 1419
+  goto 55.4,32.2 era "Walk north-east into Blasted Lands"
+
+step Blasted Lands
+  zone map 1419
+  collect 220353 x1 @55.4,32.2 era
+
+step Travel to Swamp of Sorrows (1/4)
+  zone map 1419
+  tip The way to Swamp of Sorrows: fly to Lakeshire, then walk to Riverglades, then walk to Swamp of Sorrows, then walk north-east into Swamp of Sorrows.
+  goto 65.5,24.4 era "Nethergarde Keep flight master"
+  fly "Lakeshire"
+
+step Travel to Swamp of Sorrows (2/4)
+  zone map 1433
+  goto 46.7,14.8 era "Walk to Riverglades"
+
+step Travel to Swamp of Sorrows (3/4)
+  zone map 2548
+  goto 54.2,90.3 "Walk to Swamp of Sorrows"
+
+step Travel to Swamp of Sorrows (4/4)
+  zone map 1435
+  goto 70,51 era "Walk north-east into Swamp of Sorrows"
+
+step Swamp of Sorrows
+  zone map 1435
+  collect 220345 x1 @70,51 era
+
+step Travel to Elwynn Forest (1/3)
+  zone map 2548
+  tip The way to Elwynn Forest: walk to Riverglades, then walk to Redridge Mountains, then fly to Darkshire, then walk west into Elwynn Forest.
+  goto 15.7,69.8 "Walk to Redridge Mountains"
+
+step Travel to Elwynn Forest (2/3)
+  zone map 1433
+  goto 30.4,59.0 era "Lakeshire flight master"
+  fly "Darkshire"
+
+step Travel to Elwynn Forest (3/3)
+  zone map 1429
+  goto 65.4,70.1 era "Walk west into Elwynn Forest"
+
+step Elwynn Forest
+  zone map 1429
+  collect 203755 x1 @65.4,70.1 era
+
+step Travel to Burning Steppes (1/2)
+  zone map 1431
+  tip The way to Burning Steppes: fly to Morgan's Vigil, then walk north into Burning Steppes.
+  goto 77.6,44.4 era "Darkshire flight master"
+  fly "Morgan's Vigil"
+
+step Travel to Burning Steppes (2/2)
+  zone map 1428
+  goto 29,28.9 era "Walk north into Burning Steppes"
+
+step Burning Steppes
+  zone map 1428
+  collect 220349 x1 @29,28.9 era
+
+step Travel to Searing Gorge (1/2)
+  zone map 1428
+  tip The way to Searing Gorge: walk to Searing Gorge, then walk north into Searing Gorge.
+  goto 29.0,28.9 era "Walk to Searing Gorge"
+
+step Travel to Searing Gorge (2/2)
+  zone map 1427
+  goto 37.9,49.5 era "Walk north into Searing Gorge"
+
+step Searing Gorge
+  zone map 1427
+  collect 220352 x1
+
+step Travel to Ironforge (1/2)
+  zone map 1427
+  tip The way to Ironforge: fly to Ironforge, then walk north into Ironforge.
+  goto 37.9,30.4 era "Thorium Point flight master"
+  fly "Ironforge"
+
+step Travel to Ironforge (2/2)
+  zone map 1455
+  goto 76,10.4 era "Walk north into Ironforge"
+
+step Ironforge
+  zone map 1455
+  collect 203754 x1 @76,10.4 era
+
+step Travel to Wetlands (1/2)
+  zone map 1455
+  tip The way to Wetlands: fly to Menethil Harbor, then walk north into Wetlands.
+  goto 55.9,47.9 era "Ironforge flight master"
+  fly "Menethil Harbor"
+
+step Travel to Wetlands (2/2)
+  zone map 1437
+  goto 33.6,47.9 era "Walk north into Wetlands"
+
+step Wetlands
+  zone map 1437
+  collect 209848 x1 @33.6,47.9 era
+
+step Travel to Loch Modan (1/2)
+  zone map 1437
+  tip The way to Loch Modan: fly to Thelsamar, then walk south-east into Loch Modan.
+  goto 9.5,59.7 era "Menethil Harbor flight master"
+  fly "Thelsamar"
+
+step Travel to Loch Modan (2/2)
+  zone map 1432
+  goto 35.6,48.9 era "Walk south-east into Loch Modan"
+
+step Loch Modan
+  zone map 1432
+  collect 208860 x1 @35.6,48.9 era
+
+step Travel to Badlands (1/2)
+  zone map 1432
+  tip The way to Badlands: walk to Badlands, then walk south-east into Badlands.
+  goto 47.2,80.8 era "Walk to Badlands"
+
+step Travel to Badlands (2/2)
+  zone map 1418
+  goto 56.7,39.9 era "Walk south-east into Badlands"
+
+step Badlands
+  zone map 1418
+  collect 215820 x1 @56.7,39.9 era
+
+step Travel to Loch Modan (1/2)
+  zone map 1418
+  tip The way to Loch Modan: walk to Loch Modan, then walk north into Loch Modan.
+  goto 49.4,8.0 era "Walk to Loch Modan"
+
+step Travel to Loch Modan (2/2)
+  zone map 1432
+  goto 77.4,14 era "Walk north into Loch Modan"
+
+step Loch Modan
+  zone map 1432
+  collect 209850 x1 @77.4,14 era
+
+step Travel to Arathi Highlands (1/2)
+  zone map 1432
+  tip The way to Arathi Highlands: fly to Refuge Pointe, then walk north into Arathi Highlands.
+  goto 33.9,50.8 era "Thelsamar flight master"
+  fly "Refuge Pointe"
+
+step Travel to Arathi Highlands (2/2)
+  zone map 1417
+  goto 73.6,65.2 era "Walk north into Arathi Highlands"
+
+step Arathi Highlands
+  zone map 1417
+  collect 215816 x1 @73.6,65.2 era
+
+step Travel to The Hinterlands (1/3)
+  zone map 1417
+  tip The way to The Hinterlands: walk to Wetlands, then fly to Aerie Peak, then walk north-west into The Hinterlands.
+  goto 45.5,89.1 era "Walk to Wetlands"
+
+step Travel to The Hinterlands (2/3)
+  zone map 1437
+  goto 9.5,59.7 era "Menethil Harbor flight master"
+  fly "Aerie Peak"
+
+step Travel to The Hinterlands (3/3)
+  zone map 1425
+  goto 36,72.8 era "Walk north-west into The Hinterlands"
+
+step The Hinterlands
+  zone map 1425
+  collect 220350 x1 @36,72.8 era
+
+step Travel to Alterac Mountains (1/3)
+  zone map 1425
+  tip The way to Alterac Mountains: fly to Chillwind Camp, then walk to Alterac Mountains, then walk west into Alterac Mountains.
+  goto 11.1,46.1 era "Aerie Peak flight master"
+  fly "Chillwind Camp"
+
+step Travel to Alterac Mountains (2/3)
+  zone map 1422
+  goto 44.1,86.2 era "Walk to Alterac Mountains"
+
+step Travel to Alterac Mountains (3/3)
+  zone map 1416
+  goto 48.4,57.6 era "Walk west into Alterac Mountains"
+
+step Alterac Mountains
+  zone map 1416
+  collect 215815 x1 @48.4,57.6 era
+
+step Travel to Silverpine Forest (1/2)
+  zone map 1416
+  tip The way to Silverpine Forest: walk to Silverpine Forest, then walk west into Silverpine Forest.
+  goto 28.0,42.9 era "Walk to Silverpine Forest"
+
+step Travel to Silverpine Forest (2/2)
+  zone map 1421
+  goto 63.5,63.2 era "Walk west into Silverpine Forest"
+
+step Silverpine Forest
+  zone map 1421
+  collect 209844 x1 @63.5,63.2 era -- The Dalaran Digest
+
+step Silverpine Forest
+  collect 210177 x1 @43.4,41.2 era
+
+step Travel to Stormwind City (1/2)
+  zone map 1424
+  tip The way to Stormwind City: fly to Stormwind, then walk south into Stormwind City.
+  goto 49.4,52.1 era "Southshore flight master"
+  fly "Stormwind"
+
+step Travel to Stormwind City (2/2)
+  zone map 1453
+  goto 48.9,86.5 "Walk south into Stormwind City"
+
+step The library
+  zone map 1453
+  tip Take and hand in each book's quest in a row; the milestone rewards come at 10, 20 and 25 books.
+  accept 78124 @48.9,86.5
+  turnin 78124 @48.9,86.5
+  accept 81952 @48.9,86.5
+  turnin 81952 @48.9,86.5
+  accept 78145 @48.9,86.5
+  turnin 78145 @48.9,86.5
+  accept 78149 @48.9,86.5
+  turnin 78149 @48.9,86.5
+  accept 79950 @48.9,86.5
+  turnin 79950 @48.9,86.5
+  accept 81951 @48.9,86.5
+  turnin 81951 @48.9,86.5
+  accept 78143 @48.9,86.5
+  turnin 78143 @48.9,86.5
+  accept 79097 @48.9,86.5
+  turnin 79097 @48.9,86.5
+  accept 79952 @48.9,86.5
+  turnin 79952 @48.9,86.5
+  accept 79947 @48.9,86.5
+  turnin 79947 @48.9,86.5
+  accept 81949 @48.9,86.5
+  turnin 81949 @48.9,86.5
+  accept 78147 @48.9,86.5
+  turnin 78147 @48.9,86.5
+  accept 78142 @48.9,86.5
+  turnin 78142 @48.9,86.5
+  accept 79535 @48.9,86.5
+  turnin 79535 @48.9,86.5
+  accept 81956 @48.9,86.5
+  turnin 81956 @48.9,86.5
+  accept 81947 @48.9,86.5
+  turnin 81947 @48.9,86.5
+  accept 79092 @48.9,86.5
+  turnin 79092 @48.9,86.5
+  accept 81953 @48.9,86.5
+  turnin 81953 @48.9,86.5
+  accept 81955 @48.9,86.5
+  turnin 81955 @48.9,86.5
+  accept 79091 @48.9,86.5
+  turnin 79091 @48.9,86.5
+  accept 78146 @48.9,86.5
+  turnin 78146 @48.9,86.5
+  accept 79093 @48.9,86.5
+  turnin 79093 @48.9,86.5
+  accept 79951 @48.9,86.5
+  turnin 79951 @48.9,86.5
+  accept 78148 @48.9,86.5
+  turnin 78148 @48.9,86.5
+  accept 79949 @48.9,86.5
+  turnin 79949 @48.9,86.5
+  accept 81954 @48.9,86.5
+  turnin 81954 @48.9,86.5
+  accept 79948 @48.9,86.5
+  turnin 79948 @48.9,86.5
+  accept 78127 @48.9,86.5
+  turnin 78127 @48.9,86.5
+  accept 79096 @48.9,86.5
+  turnin 79096 @48.9,86.5
+
+step Friend of the Library
+  accept 78150 @48.9,86.5 optional
+  turnin 78150 @48.9,86.5 optional
+
+step Greater Friend of the Library
+  accept 79536 @48.9,86.5 optional
+  turnin 79536 @48.9,86.5 optional
+  accept 82208 @48.9,86.5 optional
+  turnin 82208 @48.9,86.5 optional

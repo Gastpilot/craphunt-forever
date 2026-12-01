@@ -1,0 +1,106 @@
+# From Craphunt's Forever Expansion (craphunt/dungeon-shapers-terrace-horde), merged into Craphunt Forever 0.7.0.
+guide craphunt-forever/dungeon-shapers-terrace-horde
+title Dungeon: The Shaper's Terrace (Horde)
+category Dungeons
+folder Craphunt · Dungeon quests
+faction Horde
+levels 55-60
+zone map 1458
+coords live
+keywords Shaper's Terrace, The Shaper's Terrace, Un'Goro Crater, Achromatic Crystal, Drained Crystal Fragment, Fiery Crystal, Charged Crystal, Noxious Crystal, Moist Crystal, Seeping Slime, Faranell, Chemist Fuely, Mayena Earthseeker, dungeon
+why The Horde quests of the Shaper's Terrace the data knows, from the Undercity and Thunder Bluff.
+pitch Forever's level 60 dungeon above Marshal's Refuge.
+
+step The Apothecarium
+  tip In the Undercity's Apothecarium.
+  accept 95926 @48.8,69.3 era
+  accept 97049 @47.5,73.3 era
+
+step Travel to Mulgore (1/5)
+  zone map 1458
+  tip The way to Mulgore: ride the elevator up, then zeppelin to Orgrimmar, then walk to Orgrimmar, then fly to Thunder Bluff, then walk to Mulgore.
+  goto 65.9,52.0 era "Ride the elevator up"
+
+step Travel to Mulgore (2/5)
+  zone map 1420
+  goto 60.7,58.9 era "Zeppelin to Orgrimmar"
+
+step Travel to Mulgore (3/5)
+  zone map 1411
+  goto 45.5,12.3 era "Walk to Orgrimmar"
+
+step Travel to Mulgore (4/5)
+  zone map 1454
+  goto 45.3,63.8 era "Orgrimmar flight master"
+  fly "Thunder Bluff"
+
+step Travel to Mulgore (5/5)
+  zone map 1456
+  goto 51.2,31.5 era "Walk to Mulgore"
+
+step Mayena Earthseeker
+  zone map 1412
+  tip In Thunder Bluff.
+  accept 95928 @34.9,22.1
+
+step The Shaper's Terrace
+  zone map 1449
+  tip A dungeon for five players of about level 55 to 60, on the hill above Marshal's Refuge. Leave the refuge to the south, follow the foot of the mountains east until a trail turns north, take it uphill to the stone stairs and climb them to the titan door.
+  goto 48.4,8.6 "Stone stairs"
+  enter "The Shaper's Terrace" @48.1,6.1
+
+step Crystals and slimes
+  tip Each coloured crystal is a glowing object of its own; the drained fragment lies near the colourless Achromatic Crystal. The Seeping Slimes drop their essence.
+  collect 276235 x8 quest 97049.1 @48.1,6.1 group 5
+  collect 271894 x1 quest 95928.1 @48.1,6.1 group 5
+  collect 271898 x1 quest 95928.2 @48.1,6.1 group 5
+  collect 271902 x1 quest 95928.3 @48.1,6.1 group 5
+  collect 271912 x1 quest 95928.4 @48.1,6.1 group 5
+  collect 271771 quest 95926.1 @48.1,6.1 group 5
+
+step Travel to Mulgore (1/3)
+  zone map 1449
+  tip The way to Mulgore: fly to Thunder Bluff, then walk to Mulgore, then walk north into Mulgore.
+  goto 45.3,6.0 era "Marshal's Refuge flight master"
+  fly "Thunder Bluff"
+
+step Travel to Mulgore (2/3)
+  zone map 1456
+  goto 35.7,63.1 era "Walk to Mulgore"
+
+step Travel to Mulgore (3/3)
+  zone map 1412
+  goto 34.9,22.1 era "Walk north into Mulgore"
+
+step Mayena Earthseeker
+  zone map 1412
+  tip In Thunder Bluff. If she does not take it, look at the quest log for where to hand it in.
+  turnin 95928 @34.9,22.1 era
+
+step Travel to Undercity (1/5)
+  zone map 1412
+  tip The way to Undercity: walk to Thunder Bluff, then fly to Orgrimmar, then walk to Durotar, then zeppelin to Undercity, then ride the elevator down.
+  goto 34.6,27.9 era "Walk to Thunder Bluff"
+
+step Travel to Undercity (2/5)
+  zone map 1456
+  goto 46.6,49.9 era "Thunder Bluff flight master"
+  fly "Orgrimmar"
+
+step Travel to Undercity (3/5)
+  zone map 1454
+  goto 52.5,84.4 era "Walk to Durotar"
+
+step Travel to Undercity (4/5)
+  zone map 1411
+  goto 50.8,13.5 era "Zeppelin to Undercity"
+
+step Travel to Undercity (5/5)
+  zone map 1458
+  goto 65.9,50.7 era "Ride the elevator down"
+
+step The Apothecarium
+  zone map 1458
+  tip If Faranell does not take his, look at the quest log for where to hand it in.
+  turnin 97049 @47.5,73.3 era
+  turnin 95926 @48.8,69.3 era

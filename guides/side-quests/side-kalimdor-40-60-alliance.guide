@@ -1,0 +1,372 @@
+# From Craphunt's Forever Expansion (craphunt/side-kalimdor-40-60-alliance), merged into Craphunt Forever 0.7.0.
+guide craphunt-forever/side-kalimdor-40-60-alliance
+title Kalimdor 40-60: Forever side quests (Alliance)
+category Miscellaneous
+folder Craphunt · Side quests: Kalimdor
+faction Alliance
+levels 40-60
+zone map 1411
+coords live
+keywords Kalimdor, Forever, side quests, new quests
+why Forever's new quests in Kalimdor (levels 40 to 60) that no other guide takes.
+
+step Greta Mosshoof
+  zone map 1448
+  when available 91952
+  accept 91952 @51.2,82.1 era
+
+step Travel to Un'Goro Crater (1/3)
+  zone map 1448
+  when available 92020
+  tip The way to Un'Goro Crater: walk to Ashenvale, then fly to Marshal's Refuge, then walk south into Un'Goro Crater.
+  goto 54.9,92.7 era "Walk to Ashenvale"
+
+step Travel to Un'Goro Crater (2/3)
+  zone map 1440
+  when available 92020
+  goto 34.5,48.0 era "Astranaar flight master"
+  fly "Marshal's Refuge"
+
+step Travel to Un'Goro Crater (3/3)
+  zone map 1449
+  when available 92020
+  goto 43.9,7.2 era "Walk south into Un'Goro Crater"
+
+step Hol'anyee Marshal
+  zone map 1449
+  when available 92020
+  accept 92020 @43.9,7.2 era
+
+step Travel to Thousand Needles (1/3)
+  zone map 1449
+  when available 92102
+  tip The way to Thousand Needles: fly to Thalanaar, then walk to Thousand Needles, then walk north-east into Thousand Needles.
+  goto 45.3,6.0 era "Marshal's Refuge flight master"
+  fly "Thalanaar"
+
+step Travel to Thousand Needles (2/3)
+  zone map 1444
+  when available 92102
+  goto 89.1,41.1 era "Walk to Thousand Needles"
+
+step Travel to Thousand Needles (3/3)
+  zone map 1441
+  when available 92102
+  goto 31.9,24.4 era "Walk north-east into Thousand Needles"
+
+step Veteran of the Third War
+  zone map 1441
+  when available 92102
+  accept 92102 @31.9,24.4 era
+
+step Travel to Feralas (1/2)
+  zone map 1441
+  when available 92858
+  tip The way to Feralas: walk to Feralas, then fly to Feathermoon.
+  goto 8.0,10.9 era "Walk to Feralas"
+
+step Travel to Feralas (2/2)
+  zone map 1444
+  when available 92858
+  goto 89.5,45.9 era "Thalanaar flight master"
+  fly "Feathermoon"
+
+step WANTED!
+  zone map 1444
+  when available 92858
+  accept 92858 @31.1,43.8 era
+
+step Staff of Ohk'zi
+  tip Staff of Ohk'zi is elite: grouping up is advised.
+  collect 254692 x1 quest 92858.1 optional group 3
+
+step Latronicus Moonspear
+  when complete 92858
+  turnin 92858 @30.4,46.2 era
+
+step Travel to Winterspring (1/2)
+  zone map 1444
+  when available 92859
+  tip The way to Winterspring: fly to Everlook, then walk north-east into Winterspring.
+  goto 30.3,43.3 era "Feathermoon flight master"
+  fly "Everlook"
+
+step Travel to Winterspring (2/2)
+  zone map 1452
+  when available 92859
+  goto 60.8,37.8 era "Walk north-east into Winterspring"
+
+step Evie Whirlbrew
+  zone map 1452
+  when available 92859
+  accept 92859 @60.8,37.8 era
+
+step Innkeeper Vizzie
+  when available 93406
+  accept 93406 @61.4,38.8 era
+
+step Innkeeper Vizzie
+  when available 93269
+  accept 93269 @61.4,38.8 era
+
+step Umaron Stragarelm
+  when available 97490
+  accept 97490 @61.9,38.2 era
+
+step Hailspite Frostmoss
+  tip Hailspite Frostmoss is elite: grouping up is advised.
+  collect 278091 quest 97490.1 optional group 3
+
+step Innkeeper Vizzie
+  when onquest 93406
+  collect 258323 quest 93406.1
+  turnin 93406 @61.4,38.8 era
+
+step Umaron Stragarelm
+  when complete 97490
+  turnin 97490 @61.9,38.2 era
+
+step Winterspring Owl Feather
+  collect 281242 x5 quest 92859.2
+
+step Chillwind Chimaera Fur
+  collect 281241 quest 92859.1
+
+step Evie Whirlbrew
+  when available 98462
+  accept 98462 @60.8,37.8 era
+
+step Evie Whirlbrew
+  when onquest 92859
+  turnin 92859 @60.8,37.8 era
+
+step Winterspring Owl Feather
+  collect 281242 x5 quest 98462.2
+
+step Chillwind Chimaera Fur
+  collect 281241 x5 quest 98462.1
+
+step Evie Whirlbrew
+  when onquest 98462
+  turnin 98462 @60.8,37.8 era
+
+step Travel to Desolace (1/2)
+  zone map 1452
+  when available 93465
+  tip The way to Desolace: fly to Nijel's Point, then walk south-west into Desolace.
+  goto 62.3,36.6 era "Everlook flight master"
+  fly "Nijel's Point"
+
+step Travel to Desolace (2/2)
+  zone map 1443
+  when available 93465
+  goto 38.9,27.2 era "Walk south-west into Desolace"
+
+step Azore Aldamort
+  zone map 1443
+  when available 93465
+  accept 93465 @38.9,27.2 era
+
+step Umarak
+  when available 96222
+  accept 96222 @43.5,79 era
+
+step Maraudine Key Fragment
+  tip Maraudine Key Fragment is elite: grouping up is advised.
+  collect 6077 x1 quest 96222.1 @29.6,52 era optional group 3
+
+step Umarak
+  when complete 96222
+  turnin 96222 @43.5,79 era
+
+step Gimashi's Findings
+  collect 258774 quest 93465.1
+
+step Travel to Tanaris (1/2)
+  zone map 1443
+  when available 95383
+  tip The way to Tanaris: fly to Gadgetzan, then walk south-east into Tanaris.
+  goto 64.7,10.4 era "Nijel's Point flight master"
+  fly "Gadgetzan"
+
+step Travel to Tanaris (2/2)
+  zone map 1446
+  when available 95383
+  goto 67.6,23.1 era "Walk south-east into Tanaris"
+
+step Wharfmaster Steamfizzle
+  zone map 1446
+  when available 95383
+  accept 95383 @67.6,23.1 era
+
+step Tazzik
+  when available 95312
+  accept 95312 @67.3,24 era
+
+step Tazzik
+  when onquest 95383
+  turnin 95383 @67.3,24 era
+
+step Fizbuz Mithril
+  when available 95321
+  accept 95321 @51.6,27.4 era
+
+step Jhordy Lapforge
+  when available 97536
+  accept 97536 @52.3,26.9 era
+
+step Fizbuz Mithril
+  when onquest 95312
+  turnin 95312 @51.6,27.4 era
+
+step Jhordy Lapforge
+  when onquest 97536
+  complete 97536 @50.5,48 era -- dump the Crate of Radioactive Refuse out in the open desert, well south of Gadgetzan
+  turnin 97536 @52.3,26.9 era
+
+step Odd Totem
+  when available 95753
+  accept 95753 @43,41.3 era
+
+step Reach Old Totem
+  complete 95753
+
+step Odd Totem
+  when onquest 95753
+  turnin 95753 @45.7,37.7 era
+
+step Tazzik
+  when available 95472
+  accept 95472 @67.3,24 era
+
+step Tazzik
+  talk 260857 quest 95321.1 @67.3,24 era
+
+step Tazzik
+  when onquest 95321
+  turnin 95321 @67.3,24 era
+
+step Travel to The Barrens (1/2)
+  zone map 1446
+  when available 96339
+  tip The way to The Barrens: fly to Ratchet, then walk north into The Barrens.
+  goto 51.0,29.3 era "Gadgetzan flight master"
+  fly "Ratchet"
+
+step Travel to The Barrens (2/2)
+  zone map 1413
+  when available 96339
+  goto 62,39.4 era "Walk north into The Barrens"
+
+step Innkeeper Wiley
+  zone map 1413
+  when available 96339
+  accept 96339 @62,39.4 era
+
+step Innkeeper Wiley
+  when onquest 96339
+  turnin 96339 @62,39.4 era
+
+step Travel to Darnassus (1/3)
+  zone map 1413
+  when available 97074
+  tip The way to Darnassus: fly to Rut'theran Village, then take the portal to Darnassus, then walk north-west into Darnassus.
+  goto 63.1,37.1 era "Ratchet flight master"
+  fly "Rut'theran Village"
+
+step Travel to Darnassus (2/3)
+  zone map 1438
+  when available 97074
+  goto 55.9,89.3 era "Take the portal to Darnassus"
+
+step Travel to Darnassus (3/3)
+  zone map 1457
+  when available 97074
+  goto 38.7,15.8 era "Walk north-west into Darnassus"
+
+step Jartsam
+  zone map 1457
+  when available 97074
+  accept 97074 @38.7,15.8 era
+
+step Lelanai
+  when available 95511
+  accept 95511 @38.3,15.4 era
+
+step Lelanai
+  when onquest 97074
+  turnin 97074 @38.3,15.4 era
+
+step Lelanai
+  when onquest 95511
+  turnin 95511 @38.3,15.4 era
+
+step Travel to Desolace (1/3)
+  zone map 1457
+  when available 93678
+  tip The way to Desolace: take the portal to Rut'theran Village, then fly to Nijel's Point, then walk south into Desolace.
+  goto 29.1,41.2 era "Take the portal to Rut'theran Village"
+
+step Travel to Desolace (2/3)
+  zone map 1438
+  when available 93678
+  goto 58.4,93.9 era "Rut'theran Village flight master"
+  fly "Nijel's Point"
+
+step Travel to Desolace (3/3)
+  zone map 1443
+  when available 93678
+  goto 38.9,27.2 era "Walk south into Desolace"
+
+step Azore Aldamort
+  zone map 1443
+  when available 93678
+  accept 93678 @38.9,27.2 era
+
+step Azore Aldamort
+  when onquest 93465
+  turnin 93465 @38.9,27.2 era
+
+step Travel to Darnassus (1/3)
+  zone map 1443
+  when available 98096
+  tip The way to Darnassus: fly to Rut'theran Village, then take the portal to Darnassus, then walk north into Darnassus.
+  goto 64.7,10.4 era "Nijel's Point flight master"
+  fly "Rut'theran Village"
+
+step Travel to Darnassus (2/3)
+  zone map 1438
+  when available 98096
+  goto 55.9,89.3 era "Take the portal to Darnassus"
+
+step Travel to Darnassus (3/3)
+  zone map 1457
+  when available 98096
+  goto 39.6,89.5 era "Walk north into Darnassus"
+
+step Sentinel Dalia Sunblade
+  zone map 1457
+  when available 98096
+  accept 98096 @39.6,89.5 era
+
+step Travel to Azshara (1/3)
+  zone map 1457
+  when onquest 98096
+  tip The way to Azshara: take the portal to Rut'theran Village, then fly to Talrendis Point, then walk south-east into Azshara.
+  goto 29.1,41.2 era "Take the portal to Rut'theran Village"
+
+step Travel to Azshara (2/3)
+  zone map 1438
+  when onquest 98096
+  goto 58.4,93.9 era "Rut'theran Village flight master"
+  fly "Talrendis Point"
+
+step Travel to Azshara (3/3)
+  zone map 1447
+  when onquest 98096
+  goto 11.8,78.4 era "Walk south-east into Azshara"
+
+step Commander Truesong
+  zone map 1447
+  when onquest 98096
+  turnin 98096 @11.8,78.4 era

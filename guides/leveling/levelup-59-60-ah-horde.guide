@@ -1,0 +1,400 @@
+# From Craphunt's Forever Expansion (craphunt/levelup-59-60-ah-horde), merged into Craphunt Forever 0.7.0.
+guide craphunt-forever/levelup-59-60-ah-horde
+title 59-60 the easy way: Auction House turn-ins (Horde)
+category Leveling
+folder Craphunt · Leveling: 57-60
+faction Horde
+levels 59-60
+zone map 1454
+coords live
+keywords 59-60, 60, level 60, easy, auction house, AH, turn-in, cloth donation, runecloth, Argent Dawn, Light's Hope, Blackmaw Pouches, gold
+why Buy the items, hand them in: no fighting and no quest chains. Quests you already did are passed before you buy anything for them.
+pitch Buy the items, hand them in: no fighting.
+next craphunt-forever/levelup-57-60-2-silithus-horde
+
+step Buy: Cryptstalker Armor Doesn't Make Itself...
+  when !turnedin 9124
+  tip Orgrimmar's Auction House: 30 Crypt Fiend Parts for Huntsman Leopold at Light's Hope (6,600 XP). Not on the Auction House or too dear? Skip this step: the quest it is for is passed.
+  goto 55.9,62.7 "Auction House"
+  collect 22525 x30 anywhere
+
+step Buy: Bonescythe Digs
+  when !turnedin 9126
+  tip Orgrimmar's Auction House: 30 Bone Fragments for Rohan the Assassin at Light's Hope (6,600 XP). Not on the Auction House or too dear? Skip this step: the quest it is for is passed.
+  goto 55.9,62.7 "Auction House"
+  collect 22526 x30 anywhere
+
+step Buy: The Elemental Equation
+  when !turnedin 9128
+  tip Orgrimmar's Auction House: 30 Core of Elements for Archmage Angela Dosantos at Light's Hope (6,600 XP). Not on the Auction House or too dear? Skip this step: the quest it is for is passed.
+  goto 55.9,62.7 "Auction House"
+  collect 22527 x30 anywhere
+
+step Buy: Binding the Dreadnaught
+  when !turnedin 9131
+  tip Orgrimmar's Auction House: 30 Dark Iron Scraps for Korfax, Champion of the Light at Light's Hope (6,600 XP). Not on the Auction House or too dear? Skip this step: the quest it is for is passed.
+  goto 55.9,62.7 "Auction House"
+  collect 22528 x30 anywhere
+
+step Buy: Savage Flora
+  when !turnedin 9136
+  tip Orgrimmar's Auction House: 30 Savage Frond for Rayne at Light's Hope (6,600 XP). Not on the Auction House or too dear? Skip this step: the quest it is for is passed.
+  goto 55.9,62.7 "Auction House"
+  collect 22529 x30 anywhere
+
+step Buy: That's Asking A Lot
+  when !turnedin 6026
+  tip Orgrimmar's Auction House: Smokey LaRue's engineering goods (6,200 XP). Not on the Auction House or too dear? Skip this step: the quest it is for is passed.
+  goto 55.9,62.7 "Auction House"
+  collect 12359 x2 anywhere
+  collect 11128 x1 anywhere
+  collect 10562 x8 anywhere
+  collect 10560 x8 anywhere
+
+step Buy: Runecloth
+  when !turnedin 6031
+  tip Orgrimmar's Auction House: 30 Runecloth for Meilosh in Felwood (5,650 XP), on top of the donations. Not on the Auction House or too dear? Skip this step: the quest it is for is passed.
+  goto 55.9,62.7 "Auction House"
+  collect 14047 x30 anywhere
+
+step Buy: Blackmaw Pouches
+  when !turnedin 97327
+  tip Orgrimmar's Auction House: 5 Blackmaw Pouches for Ekkal in Azshara (1,450 XP once). Not on the Auction House or too dear? Skip this step: the quest it is for is passed.
+  goto 55.9,62.7 "Auction House"
+  collect 273050 x5 anywhere
+
+step Buy: Now We're Cooking
+  when !turnedin 97119
+  tip Orgrimmar's Auction House: 6 Savory Stag Sliders for Mount Hyjal (3,000 XP). Not on the Auction House or too dear? Skip this step: the quest it is for is passed.
+  goto 55.9,62.7 "Auction House"
+  collect 250065 x6 anywhere
+
+step Buy: Crystals of Power
+  when !turnedin 4284
+  tip Orgrimmar's Auction House: 7 of each Power Crystal for Un'Goro (4,200 XP). Not on the Auction House or too dear? Skip this step: the quest it is for is passed.
+  goto 55.9,62.7 "Auction House"
+  collect 11186 x7 anywhere
+  collect 11188 x7 anywhere
+  collect 11185 x7 anywhere
+  collect 11184 x7 anywhere
+
+step Buy Wool Cloth for Orgrimmar
+  when !turnedin 7826
+  tip Orgrimmar's Auction House: 60 Wool Cloth for the donation in Orgrimmar. Not on the Auction House or too dear? Skip this step: the quest it is for is passed.
+  goto 55.9,62.7 "Auction House"
+  collect 2592 x60 anywhere
+
+step Buy Silk Cloth for Orgrimmar
+  when !turnedin 7827
+  tip Orgrimmar's Auction House: 60 Silk Cloth for the donation in Orgrimmar. Not on the Auction House or too dear? Skip this step: the quest it is for is passed.
+  goto 55.9,62.7 "Auction House"
+  collect 4306 x60 anywhere
+
+step Buy Mageweave Cloth for Orgrimmar
+  when !turnedin 7831
+  tip Orgrimmar's Auction House: 60 Mageweave Cloth for the donation in Orgrimmar. Not on the Auction House or too dear? Skip this step: the quest it is for is passed.
+  goto 55.9,62.7 "Auction House"
+  collect 4338 x60 anywhere
+
+step Buy Runecloth for Orgrimmar
+  when !turnedin 7824
+  tip Orgrimmar's Auction House: 60 Runecloth for the donation in Orgrimmar. Not on the Auction House or too dear? Skip this step: the quest it is for is passed.
+  goto 55.9,62.7 "Auction House"
+  collect 14047 x60 anywhere
+
+step Rashona Straglash: cloth for Orgrimmar
+  when !turnedin 7824
+  tip Orgrimmar's cloth quartermaster. Wool, silk and mageweave, then runecloth: each opens the next. 12,210 XP for the four.
+  accept 7826 @63.6,51.2 era
+  turnin 7826 @63.6,51.2 era
+  accept 7827 @63.6,51.2 era
+  turnin 7827 @63.6,51.2 era
+  accept 7831 @63.6,51.2 era
+  turnin 7831 @63.6,51.2 era
+  accept 7824 @63.6,51.2 era
+  turnin 7824 @63.6,51.2 era
+
+step Buy Wool Cloth for Darkspear
+  when !turnedin 7833
+  tip Orgrimmar's Auction House: 60 Wool Cloth for the donation in Darkspear. Not on the Auction House or too dear? Skip this step: the quest it is for is passed.
+  goto 55.9,62.7 "Auction House"
+  collect 2592 x60 anywhere
+
+step Buy Silk Cloth for Darkspear
+  when !turnedin 7834
+  tip Orgrimmar's Auction House: 60 Silk Cloth for the donation in Darkspear. Not on the Auction House or too dear? Skip this step: the quest it is for is passed.
+  goto 55.9,62.7 "Auction House"
+  collect 4306 x60 anywhere
+
+step Buy Mageweave Cloth for Darkspear
+  when !turnedin 7835
+  tip Orgrimmar's Auction House: 60 Mageweave Cloth for the donation in Darkspear. Not on the Auction House or too dear? Skip this step: the quest it is for is passed.
+  goto 55.9,62.7 "Auction House"
+  collect 4338 x60 anywhere
+
+step Buy Runecloth for Darkspear
+  when !turnedin 7836
+  tip Orgrimmar's Auction House: 60 Runecloth for the donation in Darkspear. Not on the Auction House or too dear? Skip this step: the quest it is for is passed.
+  goto 55.9,62.7 "Auction House"
+  collect 14047 x60 anywhere
+
+step Vehena: cloth for Darkspear
+  when !turnedin 7836
+  tip The Darkspear trolls' cloth quartermaster, in Orgrimmar. Wool, silk and mageweave, then runecloth: each opens the next. 12,210 XP for the four.
+  accept 7833 @37.7,87.9 era
+  turnin 7833 @37.7,87.9 era
+  accept 7834 @37.7,87.9 era
+  turnin 7834 @37.7,87.9 era
+  accept 7835 @37.7,87.9 era
+  turnin 7835 @37.7,87.9 era
+  accept 7836 @37.7,87.9 era
+  turnin 7836 @37.7,87.9 era
+
+step Fly to Thunder Bluff
+  goto 45.3,63.8 "Orgrimmar flight master"
+  fly "Thunder Bluff"
+
+step Buy Wool Cloth for Thunder Bluff
+  zone map 1456
+  when !turnedin 7820
+  tip Thunder Bluff's Auction House: 60 Wool Cloth for the donation in Thunder Bluff. Not on the Auction House or too dear? Skip this step: the quest it is for is passed.
+  goto 40.4,51.8 "Auction House"
+  collect 2592 x60 anywhere
+
+step Buy Silk Cloth for Thunder Bluff
+  when !turnedin 7821
+  tip Thunder Bluff's Auction House: 60 Silk Cloth for the donation in Thunder Bluff. Not on the Auction House or too dear? Skip this step: the quest it is for is passed.
+  goto 40.4,51.8 "Auction House"
+  collect 4306 x60 anywhere
+
+step Buy Mageweave Cloth for Thunder Bluff
+  when !turnedin 7822
+  tip Thunder Bluff's Auction House: 60 Mageweave Cloth for the donation in Thunder Bluff. Not on the Auction House or too dear? Skip this step: the quest it is for is passed.
+  goto 40.4,51.8 "Auction House"
+  collect 4338 x60 anywhere
+
+step Buy Runecloth for Thunder Bluff
+  when !turnedin 7823
+  tip Thunder Bluff's Auction House: 60 Runecloth for the donation in Thunder Bluff. Not on the Auction House or too dear? Skip this step: the quest it is for is passed.
+  goto 40.4,51.8 "Auction House"
+  collect 14047 x60 anywhere
+
+step Rumstag Proudstrider: cloth for Thunder Bluff
+  when !turnedin 7823
+  tip Thunder Bluff's cloth quartermaster. Wool, silk and mageweave, then runecloth: each opens the next. 12,210 XP for the four.
+  accept 7820 @43,42.7 era
+  turnin 7820 @43,42.7 era
+  accept 7821 @43,42.7 era
+  turnin 7821 @43,42.7 era
+  accept 7822 @43,42.7 era
+  turnin 7822 @43,42.7 era
+  accept 7823 @43,42.7 era
+  turnin 7823 @43,42.7 era
+
+step Buy Wool Cloth for Mulgore
+  when !turnedin 99196
+  tip Still in Thunder Bluff: 60 Wool Cloth for Forever's donation in Mulgore. Not on the Auction House or too dear? Skip this step: the quest it is for is passed.
+  goto 40.4,51.8 "Auction House"
+  collect 2592 x60 anywhere
+
+step Buy Silk Cloth for Mulgore
+  when !turnedin 99197
+  tip Still in Thunder Bluff: 60 Silk Cloth for Forever's donation in Mulgore. Not on the Auction House or too dear? Skip this step: the quest it is for is passed.
+  goto 40.4,51.8 "Auction House"
+  collect 4306 x60 anywhere
+
+step Buy Mageweave Cloth for Mulgore
+  when !turnedin 99198
+  tip Still in Thunder Bluff: 60 Mageweave Cloth for Forever's donation in Mulgore. Not on the Auction House or too dear? Skip this step: the quest it is for is passed.
+  goto 40.4,51.8 "Auction House"
+  collect 4338 x60 anywhere
+
+step Oura Stormspinner: cloth for Mulgore
+  zone map 1412
+  when !turnedin 99198
+  tip Forever's new donation at Skywatcher Plateau in Mulgore. Its XP is not in the data yet; if she also asks for runecloth, that is a bonus.
+  accept 99196 @34.2,22.4
+  turnin 99196 @34.2,22.4
+  accept 99197 @34.2,22.4
+  turnin 99197 @34.2,22.4
+  accept 99198 @34.2,22.4
+  turnin 99198 @34.2,22.4
+
+step Zeppelin to Undercity
+  zone map 1456
+  tip Fly back to Orgrimmar and take the zeppelin outside its gates to Tirisfal Glades; Undercity is beside the tower.
+  goto 46.6,49.9 "Thunder Bluff flight master"
+  fly "Orgrimmar"
+
+step Zeppelin to Undercity
+  zone map 1411
+  goto 50.8,13.5 "Zeppelin to Undercity"
+
+step Buy Wool Cloth for Undercity
+  zone map 1458
+  when !turnedin 7813
+  tip Undercity's Auction House: 60 Wool Cloth for the donation in Undercity. Not on the Auction House or too dear? Skip this step: the quest it is for is passed.
+  goto 67.5,52.4 "Auction House"
+  collect 2592 x60 anywhere
+
+step Buy Silk Cloth for Undercity
+  when !turnedin 7814
+  tip Undercity's Auction House: 60 Silk Cloth for the donation in Undercity. Not on the Auction House or too dear? Skip this step: the quest it is for is passed.
+  goto 67.5,52.4 "Auction House"
+  collect 4306 x60 anywhere
+
+step Buy Mageweave Cloth for Undercity
+  when !turnedin 7817
+  tip Undercity's Auction House: 60 Mageweave Cloth for the donation in Undercity. Not on the Auction House or too dear? Skip this step: the quest it is for is passed.
+  goto 67.5,52.4 "Auction House"
+  collect 4338 x60 anywhere
+
+step Buy Runecloth for Undercity
+  when !turnedin 7818
+  tip Undercity's Auction House: 60 Runecloth for the donation in Undercity. Not on the Auction House or too dear? Skip this step: the quest it is for is passed.
+  goto 67.5,52.4 "Auction House"
+  collect 14047 x60 anywhere
+
+step Ralston Farnsley: cloth for Undercity
+  when !turnedin 7818
+  tip Undercity's cloth quartermaster. Wool, silk and mageweave, then runecloth: each opens the next. 12,210 XP for the four.
+  accept 7813 @71.7,29.2 era
+  turnin 7813 @71.7,29.2 era
+  accept 7814 @71.7,29.2 era
+  turnin 7814 @71.7,29.2 era
+  accept 7817 @71.7,29.2 era
+  turnin 7817 @71.7,29.2 era
+  accept 7818 @71.7,29.2 era
+  turnin 7818 @71.7,29.2 era
+
+step Fly to Light's Hope Chapel
+  goto 63.1,48.3 "Undercity flight master"
+  fly "Light's Hope Chapel"
+
+step Smokey LaRue
+  zone map 1423
+  when !turnedin 6026
+  when has 10562 x8
+  when has 10560 x8
+  tip At Light's Hope Chapel. 2 Thorium Bars, a Golden Rod, 8 Hi-Explosive Bombs and 8 Unstable Triggers: 6,200 XP.
+  accept 6026 @70.9,48.4
+  turnin 6026 @70.9,48.4
+
+step Huntsman Leopold
+  when !turnedin 9124
+  when has 22525 x30
+  tip In Light's Hope Chapel: 30 Crypt Fiend Parts, 6,600 XP. The repeat version afterwards gives Argent Dawn reputation only.
+  accept 9124 @71.7,48.9
+  turnin 9124 @71.7,48.9
+
+step Rohan the Assassin
+  when !turnedin 9126
+  when has 22526 x30
+  tip In Light's Hope Chapel: 30 Bone Fragments, 6,600 XP. The repeat version afterwards gives Argent Dawn reputation only.
+  accept 9126 @71.6,48.9
+  turnin 9126 @71.6,48.9
+
+step Archmage Angela Dosantos
+  when !turnedin 9128
+  when has 22527 x30
+  tip In Light's Hope Chapel: 30 Core of Elements, 6,600 XP. The repeat version afterwards gives Argent Dawn reputation only.
+  accept 9128 @71.7,48.7
+  turnin 9128 @71.7,48.7
+
+step Korfax, Champion of the Light
+  when !turnedin 9131
+  when has 22528 x30
+  tip In Light's Hope Chapel: 30 Dark Iron Scraps, 6,600 XP. The repeat version afterwards gives Argent Dawn reputation only.
+  accept 9131 @72,48.5
+  turnin 9131 @72,48.5
+
+step Rayne
+  when !turnedin 9136
+  when has 22529 x30
+  tip In Light's Hope Chapel: 30 Savage Frond, 6,600 XP. The repeat version afterwards gives Argent Dawn reputation only.
+  accept 9136 @71.4,49.4
+  turnin 9136 @71.4,49.4
+
+step Back to Kalimdor
+  zone map 1420
+  when !turnedin 6031
+  when has 14047 x30
+  tip Fly to Undercity, take the zeppelin to Orgrimmar and fly on to Bloodvenom Post in Felwood; Timbermaw Hold's tunnel is in the north of the zone.
+  fly "Undercity"
+  goto 60.7,58.9 "Zeppelin to Orgrimmar"
+  fly "Bloodvenom Post"
+
+step Back to Kalimdor
+  zone map 1423
+  when !turnedin 6031
+  when has 14047 x30
+  goto 80.1,57 "Light's Hope flight master"
+
+step Back to Kalimdor
+  zone map 1454
+  when !turnedin 6031
+  when has 14047 x30
+  goto 45.3,63.8 "Orgrimmar flight master"
+
+step Meilosh
+  zone map 1448
+  when !turnedin 6031
+  when has 14047 x30
+  tip In the tunnel to Timbermaw Hold, north Felwood. Meilosh only deals with friends of the Timbermaw: if he offers no quest, go on. 30 Runecloth, 5,650 XP.
+  accept 6031 @65.7,2.8 era
+  turnin 6031 @65.7,2.8 era
+
+step Fly to Azshara
+  when !turnedin 97327
+  when has 273050 x5
+  goto 34.4,53.9 "Bloodvenom Post flight master"
+  fly "Valormok"
+
+step Ekkal
+  zone map 1447
+  when !turnedin 97327
+  when has 273050 x5
+  tip At the Ruins of Eldarath in Azshara. 5 Blackmaw Pouches: 1,450 XP once. The repeatable version after it pays Timbermaw reputation, not XP.
+  accept 97327 @42,38.9 era
+  turnin 97327 @42,38.9 era
+
+step Fly to Mount Hyjal
+  when !turnedin 97119
+  when has 250065 x6
+  tip To the Tainted Foothills (the flight path the 57-60 guide has you learn). Without it, fly to Everlook and ride in through Darkwhisper Gorge as that guide shows.
+  goto 21.9,49.7 "Valormok flight master"
+
+step Fly to Mount Hyjal
+  zone map 2482
+  when !turnedin 97119
+  when has 250065 x6
+  goto 55,82.8 "Tainted Foothills" -- the Tainted Foothills flight point (Bluebell)
+
+step Ortak Lomgok
+  when !turnedin 97119
+  when has 250065 x6
+  tip In Mount Hyjal. 6 Savory Stag Sliders: 3,000 XP.
+  accept 97119 @12.9,52.9
+  turnin 97119 @12.9,52.9
+
+step Fly to Un'Goro Crater
+  when !turnedin 4284
+  when has 11186 x7
+  tip From Mount Hyjal, or from wherever you are, to Marshal's Refuge.
+  goto 55,82.8 "Bluebell, the Tainted Foothills flight master"
+  fly "Marshal's Refuge"
+
+step J.D. Collie
+  zone map 1449
+  when !turnedin 4284
+  when has 11186 x7
+  when has 11188 x7
+  when has 11185 x7
+  when has 11184 x7
+  tip At Marshal's Refuge. 7 each of the red, yellow, green and blue Power Crystals: 4,200 XP at level 59.
+  accept 4284 @41.9,2.7 era
+  turnin 4284 @41.9,2.7 era
+
+step Where you stand
+  tip If the bar is not full yet, the 57-60 guide's second part (Azshara, Silithus, Un'Goro) comes next and finishes it.
+  level 60

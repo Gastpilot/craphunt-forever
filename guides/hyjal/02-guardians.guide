@@ -1,0 +1,245 @@
+# Guardians of Hyjal: Ketharas' chain from the Tainted Foothills to the Staff of the Mountain, then the
+# summit quests. Chain order, prerequisites and places from Forever's quest data (QuestieDB Forever).
+guide craphunt-forever/hyjal-guardians
+title Guardians of Hyjal: the Staff of the Mountain
+category Reputation
+folder Craphunt · Mount Hyjal at 60
+levels 57-60
+zone map 2482
+coords live
+keywords hyjal, guardians, ketharas, jereman, staff of the mountain, ve'han, wild gods, tiala
+reward text Guardians of Hyjal reputation, an item level 61 reward and a ring from Jereman
+why The story chain of Mount Hyjal: it ends at the summit camp with the Guardians of Hyjal quests.
+pitch The long story chain from the hermit Ketharas to the summit camp.
+pro Opens the Guardians of Hyjal quests
+con Two elite steps at the summit need a group
+next craphunt-forever/hyjal-barkskin
+
+step Ketharas' cave
+  tip Ketharas the hermit lives in a cave in the Tainted Foothills, east of the flight master.
+  accept 95568
+  accept 95569
+
+step A loose cog
+  tip The Loose Cog lies on the ground north-east of the cave.
+  accept 94479
+
+step Seeds and eggs
+  tip The Untainted Seeds lie on the ground of the foothills east of the cave (Collectors of Suffering drop them too); the Hyjal Owl Eggs lie all around the cave.
+  collect 260176 x10 quest 95568.1
+  collect 269920 x12 quest 95569.1
+
+step Back to Ketharas
+  turnin 94479
+  turnin 95568
+  turnin 95569
+  accept 96796 optional
+  accept 93759
+  accept 93747
+
+step Stew and seeds
+  tip Hunt untainted Hyjal Stags for venison and dig up the Scarlet Dart Tubers. Plant the Enchanted Seeds at the ruined ballista, catapult and flying machine of the foothills.
+  collect 251641 x2 quest 93759.1
+  collect 267289 x6 quest 93759.2
+  complete 93747
+
+step Ketharas
+  turnin 93759
+  accept 95611
+
+step Ancient Allies
+  tip Bury the remains at Ketharas' shrine, then hand the quest in.
+  turnin 95611
+  turnin 93747
+  accept 90487
+
+step Fraxinus
+  tip The ancients and dryads camp west of the hermit's cave.
+  turnin 90487
+
+step Kaylaena's spare part
+  when onquest 96796
+  tip Kaylaena Springwhisper's workshop is in the Tainted Foothills, north-west of the cave.
+  turnin 96796
+
+step Velician
+  tip Velician starts the second half of the chain: the Curious Crow takes it on from him.
+  accept 96321
+
+step The Curious Crow
+  turnin 96321
+  accept 96131
+
+step The glowing branch
+  turnin 96131
+  accept 92612
+
+step Travel to Moonglade (1/2)
+  zone map 1447
+  only Alliance
+  tip The way to Moonglade: fly to Moonglade, then walk north into Moonglade.
+  goto 11.9,77.5 era "Talrendis Point flight master"
+  fly "Moonglade"
+
+step Travel to Moonglade (2/2)
+  zone map 1450
+  only Alliance
+  goto 56.2,30.6 era "Walk north into Moonglade"
+
+step Travel to Moonglade (1/2)
+  zone map 1447
+  only Horde
+  tip The way to Moonglade: fly to Moonglade, then walk north into Moonglade.
+  goto 21.9,49.7 era "Valormok flight master"
+  fly "Moonglade"
+
+step Travel to Moonglade (2/2)
+  zone map 1450
+  only Horde
+  goto 56.2,30.6 era "Walk north into Moonglade"
+
+step Moonglade
+  zone map 1450
+  tip Travel to Nighthaven in Moonglade: through Timbermaw Hold from Winterspring or Felwood, or by flight path if you know it.
+  turnin 92612
+  accept 96209
+
+step Orokai
+  turnin 96209
+  accept 95006
+  talk 216289 quest 95006.1
+
+step Dendrite Starblaze
+  turnin 95006
+  accept 93773
+
+step Travel to Mount Hyjal (1/2)
+  zone map 1450
+  only Alliance
+  tip The way to Mount Hyjal: fly to Talrendis Point, then walk south into Mount Hyjal.
+  goto 47.9,67.1 era "Moonglade flight master"
+  fly "Talrendis Point"
+
+step Travel to Mount Hyjal (2/2)
+  zone map 2482
+  only Alliance
+  goto 73.3,81.9 "Walk south into Mount Hyjal"
+
+step Travel to Mount Hyjal (1/2)
+  zone map 1450
+  only Horde
+  tip The way to Mount Hyjal: fly to Valormok, then walk south into Mount Hyjal.
+  goto 32.1,66.3 era "Moonglade flight master"
+  fly "Valormok"
+
+step Travel to Mount Hyjal (2/2)
+  zone map 2482
+  only Horde
+  goto 73.3,81.9 "Walk south into Mount Hyjal"
+
+step Back to Ketharas
+  zone map 2482
+  tip Back to Ketharas' cave in the Tainted Foothills of Mount Hyjal.
+  turnin 93773
+  accept 96930
+  accept 92171
+
+step The Curious Crow again
+  turnin 96930
+  accept 96931
+
+step Call Jereman
+  tip Touch the Crow Effigy on the bridge above the Cradle of Tranquility to call the Wild God. Players report the crow missing on some layers: change layer if it does not show.
+  turnin 96931
+  accept 96939
+  accept 96964
+  accept 96978 optional
+
+step Marrosis
+  turnin 96939
+  accept 92317
+  accept 96957 optional
+
+step Kala'th
+  when onquest 96978
+  turnin 96978
+  accept 93617
+
+step Stolen life
+  tip The Scourge in the ruins of Hyjal (Death Wailers, Fleshflay Raveners, Forgotten Soldiers) drop the Drop of Stolen Life. The Sun-Bleached Bones lie on the ground in the west of the zone, near Marrosis.
+  collect 272973 quest 92317.1
+  collect 275927 x20 quest 96957.1 optional
+  kill 256809 quest 93617.1 optional
+
+step Marrosis' bones
+  when complete 96957
+  turnin 96957
+
+step Kala'th's stags
+  when complete 93617
+  turnin 93617
+
+step Renalard
+  turnin 96964
+  accept 92335
+  accept 96971 optional
+
+step Ashes of the Legion
+  tip Azgalor's Ashes lie in the ruins of Dae'gun; the Abandoned Supplies are scattered around the same ruins.
+  collect 253239 quest 92335.1
+  collect 275958 x8 quest 96971.1 optional
+
+step Renalard's supplies
+  when complete 96971
+  turnin 96971
+
+step Skylord Omnuron
+  tip Skylord Omnuron waits at the Shrine of Aviana.
+  turnin 92171
+  accept 92500
+
+step The Jewel of the Horizon
+  tip The jewel lies in a Wormwing harpy nest.
+  collect 272974 quest 92500.1
+
+step The Staff of the Mountain
+  tip Ketharas puts the three gifts together into the Staff of the Mountain.
+  turnin 92317
+  turnin 92335
+  turnin 92500
+  accept 90647
+
+step Tiala Whitemane
+  tip Take the staff to the summit camp on the Summit of Eternity.
+  turnin 90647
+  accept 92169
+
+step Paying Back the Pact
+  tip Use the Staff of the Mountain on Blackthorne Pact members on the Summit of Eternity to break their wards, then kill them. Some of them are elite.
+  complete 92169 group 3
+
+step Ve'han's Fall
+  turnin 92169
+  accept 92833
+
+step Ve'han Talongrasp
+  tip Ve'han Talongrasp is an elite of level 60 at Nordrassil Lodge: strip his power with the staff first. Grouping up is advised.
+  kill 267182 quest 92833.1 group 3
+
+step Ve'han's notes
+  tip A bookshelf near Ve'han holds his Research Notes.
+  accept 93521
+
+step Tiala Whitemane
+  turnin 92833
+  turnin 93521
+  accept 93848
+  accept 99670
+
+step Jereman's ring
+  tip Call Jereman again with the Crow Effigy on the bridge.
+  turnin 99670
+
+step Ketharas' reward
+  tip Choose one of five item level 61 rewards.
+  turnin 93848

@@ -1,0 +1,148 @@
+# From Craphunt's Forever Expansion (craphunt/dungeon-kroldok-stronghold-alliance), merged into Craphunt Forever 0.7.0.
+guide craphunt-forever/dungeon-kroldok-stronghold-alliance
+title Dungeon: Krol'dok Stronghold (Alliance)
+category Dungeons
+folder Craphunt · Dungeon quests
+faction Alliance
+levels 43-47
+zone map 2548
+coords live
+keywords Krol'dok, Krol'dok Stronghold, Riverglades, Farholde Keep, Twilight's Shroud, Sunnyglade, Overlord Mugg, Nar'gurk, Zalfan Moonshadow, Tunk, Marcus Tilwell, Demar Brant, Ashe Amberhall, Sergeant Riftan, Ranath Nightstride, dungeon
+why Every Alliance quest of Krol'dok Stronghold in one run, with its hand-ins in Farholde Keep.
+
+step Ranath Nightstride
+  zone map 1416
+  tip Outside Dalaran. Take this before you head for the stronghold if you pass by; skip it otherwise.
+  accept 96771 @17.8,66 era optional
+
+step Travel to Riverglades (1/4)
+  zone map 1424
+  when available 94982
+  tip The way to Riverglades: fly to Morgan's Vigil, then walk to Redridge Mountains, then walk to Riverglades, then walk south-east into Riverglades.
+  goto 49.4,52.1 era "Southshore flight master"
+  fly "Morgan's Vigil"
+
+step Travel to Riverglades (2/4)
+  zone map 1428
+  when available 94982
+  goto 78.8,82.5 era "Walk to Redridge Mountains"
+
+step Travel to Riverglades (3/4)
+  zone map 1433
+  when available 94982
+  goto 46.7,14.8 era "Walk to Riverglades"
+
+step Travel to Riverglades (4/4)
+  zone map 2548
+  when available 94982
+  goto 66.7,81 "Walk south-east into Riverglades"
+
+step Demar Brant
+  zone map 2548
+  when available 94982
+  tip In Farholde Keep.
+  accept 94982 @66.7,81
+
+step Ashe Amberhall
+  when available 94984
+  tip In Farholde Keep, beside Demar Brant.
+  accept 94984 @66.8,81.1
+
+step Sergeant Riftan
+  when available 94983
+  tip His camp lies near the Twilight's Shroud in the west.
+  accept 94983 @30.7,49.1
+
+step Krol'dok Stronghold
+  when onquest 94982 94983 94984 96771
+  tip A dungeon for five players of level 43 to 47. The way in is the small cave on the hill above Sunnyglade, west of the fortress gates.
+  enter "Krol'dok Stronghold" @37.5,38.2
+
+step Twilight's Hammer
+  when onquest 94983
+  tip The Twilight Grunts, Warlocks, Outriders and Lieutenants drop the bangles, and so does Twilight Commander Zarmok.
+  collect 267234 x8 quest 94983.1 @37.5,38.2 group 5
+
+step Nar'gurk
+  when onquest 94984
+  tip Nar'gurk the Corruptor carries the Tome of Twilight.
+  collect 267104 quest 94984.1 @37.5,38.2 group 5
+
+step Zalfan Moonshadow
+  when onquest 96771
+  kill 268423 quest 96771.1 @37.5,38.2 group 5
+
+step Overlord Mugg
+  when onquest 94982
+  tip The stronghold's leader. Tunk drops the Krol'dok Moulding on the way: it starts a quest for Alphonse Dumas in Farholde Keep. Marcus Tilwell, held inside, asks you to escort him out: that quest starts and ends inside.
+  collect 267086 quest 94982.1 @37.5,38.2 group 5
+  collect 267138 x1 @37.5,38.2 optional group 5 -- Krol'dok Moulding, from Tunk.
+
+step Krol'dok Moulding
+  when has 267138
+  tip Open the moulding from your bags to take its quest.
+  accept 94980 @37.5,38.2
+
+step Sergeant Riftan
+  when complete 94983
+  turnin 94983 @30.7,49.1
+  accept 94997 @30.7,49.1
+
+step Ashe Amberhall
+  when onquest 94984 94997
+  tip Back in Farholde Keep.
+  turnin 94984 @66.8,81.1
+  turnin 94997 @66.8,81.1
+  accept 94998 @66.8,81.1
+
+step Demar Brant
+  when complete 94982
+  turnin 94982 @66.7,81
+
+step Melanie Sable
+  when onquest 94998
+  turnin 94998 @66.2,83.4
+
+step Alphonse Dumas
+  when onquest 94980
+  tip In Farholde Keep. His next quest asks for 4 Thick Leather and 12 Iron Bars: buy them or bring them from your bank.
+  turnin 94980 @64.5,82
+  accept 94981 @64.5,82
+
+step Thick Leather and Iron Bars
+  when onquest 94981
+  tip Buy them at an auction house or take them from your bank, then come back here: the arrow points at the quest giver.
+  collect 4304 x4 quest 94981.1 @64.5,82
+  collect 3575 x12 quest 94981.2 @64.5,82
+
+step Alphonse Dumas
+  when complete 94981
+  turnin 94981 @64.5,82
+
+step Travel to Alterac Mountains (1/4)
+  zone map 2548
+  when complete 96771
+  tip The way to Alterac Mountains: walk to Redridge Mountains, then walk to Burning Steppes, then fly to Southshore, then walk north-west into Alterac Mountains.
+  goto 15.7,69.8 "Walk to Redridge Mountains"
+
+step Travel to Alterac Mountains (2/4)
+  zone map 1433
+  when complete 96771
+  goto 46.5,8.6 era "Walk to Burning Steppes"
+
+step Travel to Alterac Mountains (3/4)
+  zone map 1428
+  when complete 96771
+  goto 84.4,68.3 era "Morgan's Vigil flight master"
+  fly "Southshore"
+
+step Travel to Alterac Mountains (4/4)
+  zone map 1416
+  when complete 96771
+  goto 17.8,66 era "Walk north-west into Alterac Mountains"
+
+step Ranath Nightstride
+  zone map 1416
+  when complete 96771
+  tip Outside Dalaran.
+  turnin 96771 @17.8,66 era

@@ -1,0 +1,406 @@
+# From Craphunt's Forever Expansion (craphunt/side-eastern-kingdoms-20-40-alliance), merged into Craphunt Forever 0.7.0.
+guide craphunt-forever/side-eastern-kingdoms-20-40-alliance
+title Eastern Kingdoms 20-40: Forever side quests (Alliance)
+category Miscellaneous
+folder Craphunt · Side quests: Eastern Kingdoms
+faction Alliance
+levels 20-40
+zone map 1416
+coords live
+keywords Eastern Kingdoms, Forever, side quests, new quests
+why Forever's new quests in Eastern Kingdoms (levels 20 to 40) that no other guide takes.
+
+step Caravaneer Ruzzgot
+  zone map 1434
+  when available 95322
+  accept 95322 @27.4,74.1 era
+
+step Caravaneer Ruzzgot
+  when available 95325
+  accept 95325 @27.4,74.1 era
+
+step Caravaneer Ruzzgot
+  when onquest 95322
+  turnin 95322 @27.4,74.1 era
+
+step Gnaz Blunderflame
+  when available 97420
+  accept 97420 @51,35.2 era
+
+step Venture Co. Ledger
+  when available 95326
+  accept 95326 @42.8,18.5 era
+
+step Drum of Crude Oil
+  collect 277986 x4 quest 97420.1
+  collect 268810 quest 95326.1
+
+step Venture Co. Ledger
+  when onquest 95325
+  turnin 95325 @42.8,18.5 era
+
+step Lost Shipping Crate
+  when available 93443
+  accept 93443 @38,3 era
+
+step Gnaz Blunderflame
+  when onquest 97420
+  turnin 97420 @51,35.2 era
+
+step Caravaneer Ruzzgot
+  when onquest 95326
+  turnin 95326 @27.4,74.1 era
+
+step Travel to Swamp of Sorrows (1/3)
+  zone map 1434
+  when available 1396
+  tip The way to Swamp of Sorrows: fly to Nethergarde Keep, then walk to Swamp of Sorrows, then walk north-east into Swamp of Sorrows.
+  goto 27.5,77.7 era "Booty Bay flight master"
+  fly "Nethergarde Keep"
+
+step Travel to Swamp of Sorrows (2/3)
+  zone map 1419
+  when available 1396
+  goto 52.0,5.6 era "Walk to Swamp of Sorrows"
+
+step Travel to Swamp of Sorrows (3/3)
+  zone map 1435
+  when available 1396
+  goto 26.7,59.8 era "Walk north-east into Swamp of Sorrows"
+
+step Watcher Biggs
+  zone map 1435
+  when available 1396
+  accept 1396 @26.7,59.8 era
+
+step Sorrow Spinner
+  kill 858 quest 1396.2
+  kill 767 quest 1396.3
+
+step Young Sawtooth Crocolisk
+  kill 1084 quest 1396.1
+
+step Watcher Biggs
+  when available 1421
+  accept 1421 @26.7,59.8 era
+
+step Watcher Biggs
+  when onquest 1396
+  turnin 1396 @26.7,59.8 era
+
+step Travel to Arathi Highlands (1/3)
+  zone map 1435
+  when available 92867
+  tip The way to Arathi Highlands: walk to Blasted Lands, then fly to Refuge Pointe, then walk north into Arathi Highlands.
+  goto 33.8,66.1 era "Walk to Blasted Lands"
+
+step Travel to Arathi Highlands (2/3)
+  zone map 1419
+  when available 92867
+  goto 65.5,24.4 era "Nethergarde Keep flight master"
+  fly "Refuge Pointe"
+
+step Travel to Arathi Highlands (3/3)
+  zone map 1417
+  when available 92867
+  goto 27,57.2 era "Walk north into Arathi Highlands"
+
+step Groundskeeper Lomar
+  zone map 1417
+  when available 92867
+  accept 92867 @27,57.2 era
+
+step Caretaker Alaric
+  when available 92872
+  accept 92872 @29,59.7 era
+
+step Syndicate Conjuror
+  tip Syndicate Conjuror is elite: grouping up is advised. Syndicate Prowler is elite: grouping up is advised.
+  kill 2590 quest 92867.2 optional group 3
+  kill 2588 quest 92867.3 optional group 3
+
+step Caretaker Alaric
+  when onquest 92872
+  turnin 92872 @29,59.7 era
+
+step Boulderfist Mauler
+  tip Boulderfist Mauler is elite: grouping up is advised.
+  kill 2569 quest 92867.1 optional group 3
+
+step Witherbark Berserker
+  tip Witherbark Berserker is elite: grouping up is advised.
+  kill 2558 quest 92867.4 optional group 3
+
+step Groundskeeper Lomar
+  when complete 92867
+  turnin 92867 @27,57.2 era
+
+step Captain Nials
+  when available 95315
+  accept 95315 @45.8,47.6 era
+
+step Travel to Alterac Mountains (1/3)
+  zone map 1417
+  when available 95534
+  tip The way to Alterac Mountains: fly to Chillwind Camp, then walk to Alterac Mountains, then walk north-west into Alterac Mountains.
+  goto 45.8,46.1 era "Refuge Pointe flight master"
+  fly "Chillwind Camp"
+
+step Travel to Alterac Mountains (2/3)
+  zone map 1422
+  when available 95534
+  goto 44.1,86.2 era "Walk to Alterac Mountains"
+
+step Travel to Alterac Mountains (3/3)
+  zone map 1416
+  when available 95534
+  goto 57.9,35.1 era "Walk north-west into Alterac Mountains"
+
+step Singed Note
+  zone map 1416
+  when available 95534
+  collect 213421 x1
+  accept 95534
+
+step Travel to Duskwood (1/3)
+  zone map 1416
+  when available 96137
+  tip The way to Duskwood: walk to Western Plaguelands, then fly to Darkshire, then walk south into Duskwood.
+  goto 80.7,36.4 era "Walk to Western Plaguelands"
+
+step Travel to Duskwood (2/3)
+  zone map 1422
+  when available 96137
+  goto 43.0,85.0 era "Chillwind Camp flight master"
+  fly "Darkshire"
+
+step Travel to Duskwood (3/3)
+  zone map 1431
+  when available 96137
+  goto 42.1,40.5 era "Walk south into Duskwood"
+
+step Travel to Alterac Mountains (1/3)
+  zone map 1431
+  when available 96137
+  tip The way to Alterac Mountains: fly to Chillwind Camp, then walk to Alterac Mountains, then walk north into Alterac Mountains.
+  goto 77.6,44.4 era "Darkshire flight master"
+  fly "Chillwind Camp"
+
+step Travel to Alterac Mountains (2/3)
+  zone map 1422
+  when available 96137
+  goto 44.1,86.2 era "Walk to Alterac Mountains"
+
+step Travel to Alterac Mountains (3/3)
+  zone map 1416
+  when available 96137
+  goto 80.5,66.9 era "Walk north into Alterac Mountains"
+
+step Ira's Dagger
+  zone map 1416
+  when available 96137
+  collect 281143 x1
+  accept 96137 @80.5,66.9 era
+
+step Travel to Duskwood (1/3)
+  zone map 1416
+  tip The way to Duskwood: walk to Western Plaguelands, then fly to Darkshire, then walk south into Duskwood.
+  goto 80.7,36.4 era "Walk to Western Plaguelands"
+
+step Travel to Duskwood (2/3)
+  zone map 1422
+  goto 43.0,85.0 era "Chillwind Camp flight master"
+  fly "Darkshire"
+
+step Travel to Duskwood (3/3)
+  zone map 1431
+  goto 41.4,63.4 era "Walk south into Duskwood"
+
+step Young Black Ravager
+  zone map 1431
+  kill 923 quest 96137.1
+
+step Black Ravager
+  kill 628 quest 96137.2
+
+step Sirra Von'Indi
+  when onquest 96137
+  turnin 96137 @72.6,47.6 era
+
+step Travel to Wetlands (1/2)
+  zone map 1431
+  when available 98245
+  tip The way to Wetlands: fly to Menethil Harbor, then walk north into Wetlands.
+  goto 77.6,44.4 era "Darkshire flight master"
+  fly "Menethil Harbor"
+
+step Travel to Wetlands (2/2)
+  zone map 1437
+  when available 98245
+  goto 49.4,42.1 era "Walk north into Wetlands"
+
+step Howin Kindfeather
+  zone map 1437
+  when available 98245
+  accept 98245 @49.4,42.1 era
+
+step Howin Kindfeather
+  when available 98246
+  accept 98246 @49.4,42.1 era
+
+step Dragonmaw Armaments
+  when available 98293
+  accept 98293 @58.9,45.1 era
+
+step Dragonmaw Armaments
+  tip Dragonmaw Armaments: the data does not say where it comes from; the place is where players found it.
+  collect 280369 x30 quest 98293.1 optional
+
+step Razormaw Incisor
+  collect 280103 x10 quest 98245.1
+
+step Perfect Razormaw Egg
+  tip Perfect Razormaw Egg: the data does not say where it comes from; the place is where players found it.
+  collect 280132 x12 quest 98246.1 optional
+
+step Howin Kindfeather
+  when available 98291
+  accept 98291 @49.4,42.1 era
+
+step Howin Kindfeather
+  when onquest 98245
+  turnin 98245 @49.4,42.1 era
+
+step Howin Kindfeather
+  when complete 98246
+  turnin 98246 @49.4,42.1 era
+
+step Dragonmaw Reclaimer
+  tip Dragonmaw Reclaimer is elite: grouping up is advised.
+  kill 271351 quest 98291.1 optional group 3
+
+step Dragonmaw Soulbinder
+  tip Dragonmaw Soulbinder is elite: grouping up is advised. Dragonmaw Infiltrator is elite: grouping up is advised.
+  kill 271348 quest 98291.2 optional group 3
+  kill 271346 quest 98291.3 optional group 3
+
+step Howin Kindfeather
+  when available 98297
+  accept 98297 @49.4,42.1 era
+
+step Howin Kindfeather
+  when complete 98291
+  turnin 98291 @49.4,42.1 era
+
+step Subdued Dragonspawn
+  tip Subdued Dragonspawn is elite: grouping up is advised.
+  kill 271373 quest 98297.1 optional group 3
+
+step Howin Kindfeather
+  when available 98300
+  accept 98300 @49.4,42.1 era
+
+step Howin Kindfeather
+  when complete 98297
+  turnin 98297 @49.4,42.1 era
+
+step Captain Stoutfist
+  when complete 98293
+  turnin 98293 @9.9,57.5 era
+
+step Travel to Hillsbrad Foothills (1/2)
+  zone map 1437
+  when available 98459
+  tip The way to Hillsbrad Foothills: fly to Southshore, then walk north into Hillsbrad Foothills.
+  goto 9.5,59.7 era "Menethil Harbor flight master"
+  fly "Southshore"
+
+step Travel to Hillsbrad Foothills (2/2)
+  zone map 1424
+  when available 98459
+  goto 51.2,66.5 era "Walk north into Hillsbrad Foothills"
+
+step Tom "Half-fish" Wilson
+  zone map 1424
+  when available 98459
+  accept 98459 @51.2,66.5 era
+
+step Kundric Zanden
+  when onquest 95534
+  complete 95534 @60.03,45.65 -- Discover the fiery mystery of Strahnbrad
+  turnin 95534 @48.6,59 era
+
+step Travel to Wetlands (1/2)
+  zone map 1424
+  when onquest 98459
+  tip The way to Wetlands: fly to Menethil Harbor, then walk south into Wetlands.
+  goto 49.4,52.1 era "Southshore flight master"
+  fly "Menethil Harbor"
+
+step Travel to Wetlands (2/2)
+  zone map 1437
+  when onquest 98459
+  goto 8.7,58.7 era "Walk south into Wetlands"
+
+step Bart Tidewater
+  zone map 1437
+  when onquest 98459
+  turnin 98459 @8.7,58.7 era
+
+step Travel to Ironforge (1/2)
+  zone map 1437
+  when onquest 98300
+  tip The way to Ironforge: fly to Ironforge, then walk south into Ironforge.
+  goto 9.5,59.7 era "Menethil Harbor flight master"
+  fly "Ironforge"
+
+step Travel to Ironforge (2/2)
+  zone map 1455
+  when onquest 98300
+  goto 39.1,56.2 era "Walk south into Ironforge"
+
+step King Magni Bronzebeard
+  zone map 1455
+  when onquest 98300
+  turnin 98300 @39.1,56.2 era
+
+step Travel to Swamp of Sorrows (1/4)
+  zone map 1455
+  tip The way to Swamp of Sorrows: fly to Darkshire, then walk to Deadwind Pass, then walk to Swamp of Sorrows, then walk south-east into Swamp of Sorrows.
+  goto 55.9,47.9 era "Ironforge flight master"
+  fly "Darkshire"
+
+step Travel to Swamp of Sorrows (2/4)
+  zone map 1431
+  goto 89.9,41.3 era "Walk to Deadwind Pass"
+
+step Travel to Swamp of Sorrows (3/4)
+  zone map 1430
+  goto 58.3,41.4 era "Walk to Swamp of Sorrows"
+
+step Travel to Swamp of Sorrows (4/4)
+  zone map 1435
+  goto 64.5,18.3 era "Walk south-east into Swamp of Sorrows"
+
+step Wizards' Reagents
+  zone map 1435
+  collect 6170 x1 quest 1421.1 @64.5,18.3 era
+
+step Watcher Biggs
+  when available 1398
+  accept 1398 @26.7,59.8 era
+
+step Watcher Biggs
+  when onquest 1421
+  turnin 1421 @26.7,59.8 era
+
+step Sundried Driftwood
+  collect 6146 x8 quest 1398.1
+
+step Watcher Biggs
+  when available 94929
+  accept 94929 @26.7,59.8 era
+
+step Watcher Biggs
+  when onquest 1398
+  turnin 1398 @26.7,59.8 era

@@ -1,0 +1,163 @@
+# From Craphunt's Forever Expansion (craphunt/side-kalimdor-20-40-alliance), merged into Craphunt Forever 0.7.0.
+guide craphunt-forever/side-kalimdor-20-40-alliance
+title Kalimdor 20-40: Forever side quests (Alliance)
+category Miscellaneous
+folder Craphunt · Side quests: Kalimdor
+faction Alliance
+levels 20-40
+zone map 1411
+coords live
+keywords Kalimdor, Forever, side quests, new quests
+why Forever's new quests in Kalimdor (levels 20 to 40) that no other guide takes.
+
+step Bainham
+  zone map 1413
+  when available 97005
+  accept 97005 @61.9,39.4 era
+
+step Chol'aruk's Head
+  tip Chol'aruk's Head is elite: grouping up is advised.
+  collect 276070 quest 97005.1 @57.5,27.1 era optional group 3
+
+step Bainham
+  when complete 97005
+  turnin 97005 @61.9,39.4 era
+
+step Travel to Desolace (1/2)
+  zone map 1413
+  when available 94841
+  tip The way to Desolace: fly to Nijel's Point, then walk west into Desolace.
+  goto 63.1,37.1 era "Ratchet flight master"
+  fly "Nijel's Point"
+
+step Travel to Desolace (2/2)
+  zone map 1443
+  when available 94841
+  goto 64.6,10.3 era "Walk west into Desolace"
+
+step Lost Shipping Crate
+  zone map 1443
+  when available 94841
+  accept 94841 @64.6,10.3 era
+
+step Travel to Tanaris (1/2)
+  zone map 1443
+  when available 95144
+  tip The way to Tanaris: fly to Gadgetzan, then walk south-east into Tanaris.
+  goto 64.7,10.4 era "Nijel's Point flight master"
+  fly "Gadgetzan"
+
+step Travel to Tanaris (2/2)
+  zone map 1446
+  when available 95144
+  goto 52.5,27.9 era "Walk south-east into Tanaris"
+
+step Innkeeper Fizzgrimble
+  zone map 1446
+  when available 95144
+  accept 95144 @52.5,27.9 era
+
+step Travel to Darkshore (1/2)
+  zone map 1446
+  when available 98028
+  tip The way to Darkshore: fly to Auberdine, then walk north into Darkshore.
+  goto 51.0,29.3 era "Gadgetzan flight master"
+  fly "Auberdine"
+
+step Travel to Darkshore (2/2)
+  zone map 1439
+  when available 98028
+  goto 59.4,22.7 era "Walk north into Darkshore"
+
+step Clouded Water Globe
+  zone map 1439
+  when available 98028
+  collect 279275 x1
+  accept 98028
+
+step Onu
+  when onquest 98028
+  turnin 98028 @43.5,76.3 era
+
+step Travel to Thousand Needles (1/3)
+  zone map 1439
+  when available 98155
+  tip The way to Thousand Needles: fly to Thalanaar, then walk to Thousand Needles, then walk south into Thousand Needles.
+  goto 36.4,45.6 era "Auberdine flight master"
+  fly "Thalanaar"
+
+step Travel to Thousand Needles (2/3)
+  zone map 1444
+  when available 98155
+  goto 89.1,41.1 era "Walk to Thousand Needles"
+
+step Travel to Thousand Needles (3/3)
+  zone map 1441
+  when available 98155
+  goto 7.6,18.4 era "Walk south into Thousand Needles"
+
+step Kristy Grant
+  zone map 1441
+  when available 98155
+  accept 98155 @7.6,18.4 era
+
+step Pristine Pesterhide Pelt
+  collect 279472 x5 quest 98155.1
+
+step Kristy Grant
+  when available 98156
+  accept 98156 @7.6,18.4 era
+
+step Kristy Grant
+  when onquest 98155
+  turnin 98155 @7.6,18.4 era
+
+step Travel to Ashenvale (1/4)
+  zone map 1441
+  when available 98417
+  tip The way to Ashenvale: walk to Feralas, then fly to Talrendis Point, then walk to Ashenvale, then walk north into Ashenvale.
+  goto 8.0,10.9 era "Walk to Feralas"
+
+step Travel to Ashenvale (2/4)
+  zone map 1444
+  when available 98417
+  goto 89.5,45.9 era "Thalanaar flight master"
+  fly "Talrendis Point"
+
+step Travel to Ashenvale (3/4)
+  zone map 1447
+  when available 98417
+  goto 10.7,75.3 era "Walk to Ashenvale"
+
+step Travel to Ashenvale (4/4)
+  zone map 1440
+  when available 98417
+  goto 86.2,45.9 era "Walk north into Ashenvale"
+
+step Maseara Autumnmoon
+  zone map 1440
+  when available 98417
+  accept 98417 @86.2,45.9 era
+
+step Vine-Wrapped Scroll
+  collect 281014 quest 98417.1
+
+step Maseara Autumnmoon
+  when available 98418
+  accept 98418 @86.2,45.9 era
+
+step Maseara Autumnmoon
+  when onquest 98417
+  turnin 98417 @86.2,45.9 era
+
+step Xavian Betrayer
+  kill 3754 quest 98418.1
+  kill 3755 quest 98418.2
+  kill 3757 quest 98418.3
+
+step Xavian Rogue
+  kill 3752 quest 98418.4
+
+step Maseara Autumnmoon
+  when onquest 98418
+  turnin 98418 @86.2,45.9 era

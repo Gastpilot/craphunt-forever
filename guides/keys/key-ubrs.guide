@@ -1,0 +1,171 @@
+# Upper Blackrock Spire: the Seal of Ascension. Two quests from Vaelan, the Scarshield Infiltrator, inside
+# Lower Blackrock Spire. Quests, items, reward (Seal of Ascension, 12344) and the Emberstrife steps from
+# Forever's quest data (forever-db: open Vaelan's Gift, use the orb on Emberstrife, forge the seal, loot it).
+guide craphunt-forever/key-ubrs
+title Key: Upper Blackrock Spire (Seal of Ascension)
+category Dungeons
+folder Craphunt · Keys and attunements
+levels 57-60
+zone map 1427
+coords live
+keywords key, attunement, upper blackrock spire, ubrs, seal of ascension, vaelan, gemstones, emberstrife, forged seal, unadorned seal, orb of draconic energy
+collects 12344
+reward item 12344
+why The Seal of Ascension opens the door from Lower to Upper Blackrock Spire: one holder opens it for the whole group.
+pitch Vaelan's two quests in Lower Blackrock Spire and Emberstrife in Dustwallow Marsh.
+pro One seal opens the door for the whole group
+con Two Lower Blackrock Spire runs' worth of bosses and an elite dragon
+
+step Travel to Searing Gorge (1/3)
+  zone map 1444
+  only Alliance
+  when !has 12344
+  tip The way to Searing Gorge: fly to Theramore, then boat to Menethil Harbor, then fly to Thorium Point.
+  goto 30.3,43.3 era "Feathermoon flight master"
+  fly "Theramore"
+
+step Travel to Searing Gorge (2/3)
+  zone map 1445
+  only Alliance
+  when !has 12344
+  goto 71.7,56.7 era "Boat to Menethil Harbor"
+
+step Travel to Searing Gorge (3/3)
+  zone map 1437
+  only Alliance
+  when !has 12344
+  goto 9.5,59.7 era "Menethil Harbor flight master"
+  fly "Thorium Point"
+
+step Travel to Searing Gorge (1/3)
+  zone map 1444
+  only Horde
+  when !has 12344
+  tip The way to Searing Gorge: fly to Ratchet, then boat to Booty Bay, then fly to Thorium Point.
+  goto 75.4,44.3 era "Camp Mojache flight master"
+  fly "Ratchet"
+
+step Travel to Searing Gorge (2/3)
+  zone map 1413
+  only Horde
+  when !has 12344
+  goto 63.4,38.5 era "Boat to Booty Bay"
+
+step Travel to Searing Gorge (3/3)
+  zone map 1434
+  only Horde
+  when !has 12344
+  goto 26.8,77 era "Booty Bay flight master"
+  fly "Thorium Point"
+
+step The Unadorned Seal
+  zone map 1427
+  when !has 12344
+  tip The Scarshield orcs at the start of Lower Blackrock Spire (Grunts, Sentries, Acolytes, the Quartermaster) drop the Unadorned Seal of Ascension. Vaelan only talks about the seal while you carry it.
+  collect 12219 x1 group 5
+
+step Vaelan
+  tip Vaelan, the Scarshield Infiltrator, stands just inside Lower Blackrock Spire.
+  accept 4742 @34.8,85.3 era
+
+step The three gemstones
+  tip Highlord Omokk drops the Gemstone of Spirestone, War Master Voone the Gemstone of Smolderthorn, Overlord Wyrmthalak the Gemstone of Bloodaxe: all three in Lower Blackrock Spire.
+  collect 12336 quest 4742.1 @34.8,85.3 era group 5
+  collect 12335 quest 4742.2 @34.8,85.3 era group 5
+  collect 12337 quest 4742.3 @34.8,85.3 era group 5
+
+step Vaelan
+  tip Back to Vaelan by the entrance. He hands out the second quest at once.
+  turnin 4742 @34.8,85.3 era
+  accept 4743 @34.8,85.3 era
+
+step Vaelan's Gift
+  tip Open Vaelan's Gift: it holds the Orb of Draconic Energy and the Unforged Seal of Ascension.
+  use 12339 @34.8,85.3 era
+  collect 12300 x1 anywhere
+  collect 12323 x1 anywhere
+
+step Travel to Dustwallow Marsh (1/2)
+  zone map 1427
+  only Alliance
+  tip The way to Dustwallow Marsh: fly to Menethil Harbor, then boat to Theramore.
+  goto 37.9,30.4 era "Thorium Point flight master"
+  fly "Menethil Harbor"
+
+step Travel to Dustwallow Marsh (2/2)
+  zone map 1437
+  only Alliance
+  goto 4.7,63.8 era "Boat to Theramore"
+
+step Travel to Dustwallow Marsh (1/4)
+  zone map 1427
+  only Horde
+  tip The way to Dustwallow Marsh: fly to Grom'gol, then zeppelin to Orgrimmar, then walk to Orgrimmar, then fly to Brackenwall Village.
+  goto 34.8,30.6 era "Thorium Point flight master"
+  fly "Grom'gol"
+
+step Travel to Dustwallow Marsh (2/4)
+  zone map 1434
+  only Horde
+  goto 31.4,29.9 era "Zeppelin to Orgrimmar"
+
+step Travel to Dustwallow Marsh (3/4)
+  zone map 1411
+  only Horde
+  goto 45.5,12.3 era "Walk to Orgrimmar"
+
+step Travel to Dustwallow Marsh (4/4)
+  zone map 1454
+  only Horde
+  goto 45.3,63.8 era "Orgrimmar flight master"
+  fly "Brackenwall Village"
+
+step Emberstrife
+  zone map 1445
+  tip Emberstrife lies in his den in the far south of Dustwallow Marsh, in the Wyrmbog. He is an elite dragon with whelps around him: bring a group. Bring him nearly to death, then use the Orb of Draconic Energy on him to control him (that is how it worked in Classic).
+  use 12300 @56.7,87.7 era group 5
+
+step Forge the seal
+  tip While you control Emberstrife, use the Unforged Seal of Ascension next to him: his fire forges it. Then loot the Forged Seal of Ascension from the ground.
+  use 12323 @56.7,87.7 era quest 4743.1
+  collect 12324 quest 4743.1
+
+step Travel to Searing Gorge (1/2)
+  zone map 1445
+  only Alliance
+  tip The way to Searing Gorge: boat to Menethil Harbor, then fly to Thorium Point.
+  goto 71.7,56.7 era "Boat to Menethil Harbor"
+
+step Travel to Searing Gorge (2/2)
+  zone map 1437
+  only Alliance
+  goto 9.5,59.7 era "Menethil Harbor flight master"
+  fly "Thorium Point"
+
+step Travel to Searing Gorge (1/4)
+  zone map 1445
+  only Horde
+  tip The way to Searing Gorge: fly to Orgrimmar, then walk to Durotar, then zeppelin to Grom'gol, then fly to Thorium Point.
+  goto 35.6,31.8 era "Brackenwall Village flight master"
+  fly "Orgrimmar"
+
+step Travel to Searing Gorge (2/4)
+  zone map 1454
+  only Horde
+  goto 52.5,84.4 era "Walk to Durotar"
+
+step Travel to Searing Gorge (3/4)
+  zone map 1411
+  only Horde
+  goto 50.7,12.9 era "Zeppelin to Grom'gol"
+
+step Travel to Searing Gorge (4/4)
+  zone map 1434
+  only Horde
+  goto 32.5,29.3 era "Grom'gol flight master"
+  fly "Thorium Point"
+
+step Vaelan
+  zone map 1427
+  tip Back to Vaelan inside Lower Blackrock Spire: the Seal of Ascension is your reward. Wear or carry it: the door to Upper Blackrock Spire opens for your group.
+  turnin 4743 @34.8,85.3 era

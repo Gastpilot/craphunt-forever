@@ -1,0 +1,1150 @@
+# Craftsman's Writ deliveries, generated from Forever's quest data (gen/writs.py): every writ quest with a
+# known customer. A stop shows only while the bags hold both the named writ and the ordered item.
+# Tiers by reputation: Journeyman 75, Expert 125, Artisan 200 (Azeroth Commerce Authority for the
+# Alliance, Durotar Supply and Logistics for the Horde). Tips from ConquestCapped's writ guide.
+guide craphunt-forever/rep-writs
+title Craftsman's Writs: delivery route
+category Reputation
+folder Craphunt · Reputation farms
+levels 10-60
+zone map 1433
+coords live
+keywords writ, craftsman, sealed, journeyman, expert, artisan, azeroth commerce authority, durotar supply, merchant's favor, shipping label, waylaid crate
+why Writs are the repeatable way to raise the trade companies' reputation; this route only stops where your writs go.
+pitch Deliver every writ you carry, zone by zone, with the ordered goods.
+pro Each different writ can be delivered once a day
+con Expert and Artisan goods usually cost more than the coin pouch pays
+
+step How writs work
+  tip Sealed writs drop from any mob (more often from chests, and since 9 November in dungeons). Open the sealed writ into a named order, then craft or buy the ordered item. This route shows a stop only while you carry the named order together with its item: carry both in your bags, not the bank.
+  note Each different order can be delivered once per day; a duplicate waits for the next day.
+
+step Shipping Label
+  only Alliance
+  when has 280179
+  tip Your first Waylaid Crate comes with a Shipping Label: a one-time quest worth 2,000 reputation.
+  accept 98247
+  turnin 98247
+
+step Shipping Label
+  only Horde
+  when has 280180
+  tip Your first Waylaid Crate comes with a Shipping Label: a one-time quest worth 2,000 reputation.
+  accept 98248
+  turnin 98248
+
+step Ziz Fizziks: Elixir of Lesser Agility
+  zone map 1442
+  when has 264016
+  when has 3390
+  tip Journeyman order: bring Elixir of Lesser Agility to Ziz Fizziks in Stonetalon Mountains. Some customers show no quest mark: right-click them anyway.
+  accept 94216
+  collect 3390 quest 94216.2 @58.99,62.6 era
+  turnin 94216
+
+step Ziz Fizziks: Rough Bronze Leggings
+  zone map 1442
+  when has 264025
+  when has 2865
+  tip Journeyman order: bring Rough Bronze Leggings to Ziz Fizziks in Stonetalon Mountains. Some customers show no quest mark: right-click them anyway.
+  accept 94225
+  collect 2865 quest 94225.2 @58.99,62.6 era
+  turnin 94225
+
+step Ziz Fizziks: Shadow Goggles
+  zone map 1442
+  when has 264034
+  when has 4373
+  tip Journeyman order: bring Shadow Goggles to Ziz Fizziks in Stonetalon Mountains. Some customers show no quest mark: right-click them anyway.
+  accept 94234
+  collect 4373 quest 94234.2 @58.99,62.6 era
+  turnin 94234
+
+step Ziz Fizziks: Heavy Quiver
+  zone map 1442
+  when has 264043
+  when has 7371
+  tip Journeyman order: bring Heavy Quiver to Ziz Fizziks in Stonetalon Mountains. Some customers show no quest mark: right-click them anyway.
+  accept 94243
+  collect 7371 quest 94243.2 @58.99,62.6 era
+  turnin 94243
+
+step Ziz Fizziks: Red Woolen Boots
+  zone map 1442
+  when has 264052
+  when has 4313
+  tip Journeyman order: bring Red Woolen Boots to Ziz Fizziks in Stonetalon Mountains. Some customers show no quest mark: right-click them anyway.
+  accept 94252
+  collect 4313 quest 94252.2 @58.99,62.6 era
+  turnin 94252
+
+step "Plucky" Johnson: Big Bronze Knife
+  zone map 1441
+  when has 264027
+  when has 3848
+  tip Journeyman order: bring Big Bronze Knife to "Plucky" Johnson in Thousand Needles. Some customers show no quest mark: right-click them anyway.
+  accept 94227
+  collect 3848 quest 94227.2 @79.61,75.63 era
+  turnin 94227
+
+step Goblin Pit Boss: Barbaric Gloves
+  zone map 1441
+  when has 264045
+  when has 4254
+  tip Journeyman order: bring Barbaric Gloves to Goblin Pit Boss in Thousand Needles. Some customers show no quest mark: right-click them anyway.
+  accept 94245
+  collect 4254 quest 94245.2 @79.9,76.74 era
+  turnin 94245
+
+step Magus Tirth: Greater Adept's Robe
+  zone map 1441
+  when has 264054
+  when has 6264
+  tip Journeyman order: bring Greater Adept's Robe to Magus Tirth in Thousand Needles. Some customers show no quest mark: right-click them anyway.
+  accept 94254
+  collect 6264 quest 94254.2 @78.29,75.7 era
+  turnin 94254
+
+step Razzeric: Big Bronze Bomb
+  zone map 1441
+  when has 264036
+  when has 4380
+  tip Journeyman order: bring Big Bronze Bomb to Razzeric in Thousand Needles. Some customers show no quest mark: right-click them anyway.
+  accept 94236
+  collect 4380 quest 94236.2 @80.33,76.09 era
+  turnin 94236
+
+step Rizzle Brassbolts: Elixir of Greater Defense
+  zone map 1441
+  when has 264018
+  when has 8951
+  tip Journeyman order: bring Elixir of Greater Defense to Rizzle Brassbolts in Thousand Needles. Some customers show no quest mark: right-click them anyway.
+  accept 94218
+  collect 8951 quest 94218.2 @77.22,77.4 era
+  turnin 94218
+
+step Mudcrush Durtfeet: Lesser Stoneshield Potion
+  zone map 1413
+  when has 264058
+  when has 4623
+  tip Expert order: bring Lesser Stoneshield Potion to Mudcrush Durtfeet in The Barrens. Some customers show no quest mark: right-click them anyway.
+  accept 94258
+  collect 4623 quest 94258.2
+  turnin 94258
+
+step Ash'alari: Lesser Mana Potion
+  zone map 1440
+  when has 264013
+  when has 3385
+  tip Journeyman order: bring Lesser Mana Potion to Ash'alari in Ashenvale. Some customers show no quest mark: right-click them anyway.
+  accept 94213
+  collect 3385 quest 94213.2
+  turnin 94213
+
+step Cowardly Peon: Iridescent Hammer
+  zone map 1440
+  when has 264022
+  when has 5541
+  tip Journeyman order: bring Iridescent Hammer to Cowardly Peon in Ashenvale. Some customers show no quest mark: right-click them anyway.
+  accept 94222
+  collect 5541 quest 94222.2 @78.47,68.89 era
+  turnin 94222
+
+step Cowardly Peon: Azure Silk Hood
+  zone map 1440
+  when has 264049
+  when has 7048
+  tip Journeyman order: bring Azure Silk Hood to Cowardly Peon in Ashenvale. Some customers show no quest mark: right-click them anyway.
+  accept 94249
+  collect 7048 quest 94249.2 @78.47,68.89 era
+  turnin 94249
+
+step Grembly: Moonsight Rifle
+  zone map 1440
+  when has 264031
+  when has 4383
+  tip Journeyman order: bring Moonsight Rifle to Grembly in Ashenvale. Some customers show no quest mark: right-click them anyway.
+  accept 94231
+  collect 4383 quest 94231.2 @82.13,50.99 era
+  turnin 94231
+
+step Murache: Herbalist's Gloves
+  zone map 1440
+  when has 264040
+  when has 7349
+  tip Journeyman order: bring Herbalist's Gloves to Murache in Ashenvale. Some customers show no quest mark: right-click them anyway.
+  accept 94240
+  collect 7349 quest 94240.2 @64.77,80.15 era
+  turnin 94240
+
+step Azore Aldamort: Guardian Cloak
+  zone map 1443
+  when has 264093
+  when has 5965
+  tip Expert order: bring Guardian Cloak to Azore Aldamort in Desolace. Some customers show no quest mark: right-click them anyway.
+  accept 94293
+  collect 5965 quest 94293.2 @38.88,27.16 era
+  turnin 94293
+
+step Bibbly F'utzbuckle: Inlaid Mithril Cylinder
+  zone map 1443
+  when has 264069
+  when has 9060
+  tip Expert order: bring Inlaid Mithril Cylinder to Bibbly F'utzbuckle in Desolace. Some customers show no quest mark: right-click them anyway.
+  accept 94269
+  collect 9060 quest 94269.2
+  turnin 94269
+
+step Bibbly F'utzbuckle: Advanced Target Dummy
+  zone map 1443
+  when has 264081
+  when has 4392
+  tip Expert order: bring Advanced Target Dummy to Bibbly F'utzbuckle in Desolace. Some customers show no quest mark: right-click them anyway.
+  accept 94281
+  collect 4392 quest 94281.2 @62.33,38.99 era
+  turnin 94281
+
+step Centaur Pariah: Lesser Invisibility Potion
+  zone map 1443
+  when has 264057
+  when has 3823
+  tip Expert order: bring Lesser Invisibility Potion to Centaur Pariah in Desolace. Some customers show no quest mark: right-click them anyway.
+  accept 94257
+  collect 3823 quest 94257.2 @50.42,86.65 era
+  turnin 94257
+
+step Willow: Shadoweave Gloves
+  zone map 1443
+  when has 264105
+  when has 10023
+  tip Expert order: bring Shadoweave Gloves to Willow in Desolace. Some customers show no quest mark: right-click them anyway.
+  accept 94305
+  collect 10023 quest 94305.2 @62.2,39.63 era
+  turnin 94305
+
+step Tabetha: Crimson Silk Robe
+  zone map 1445
+  when has 264106
+  when has 7063
+  tip Expert order: bring Crimson Silk Robe to Tabetha in Dustwallow Marsh. Some customers show no quest mark: right-click them anyway.
+  accept 94306
+  collect 7063 quest 94306.2 @46.06,57.09 era
+  turnin 94306
+
+step The Ravenous: Craftsman's Monocle
+  zone map 1445
+  when has 264082
+  when has 4393
+  tip Expert order: bring Craftsman's Monocle to The Ravenous in Dustwallow Marsh. Some customers show no quest mark: right-click them anyway.
+  accept 94282
+  collect 4393 quest 94282.2 @54,56.48 era
+  turnin 94282
+
+step The Ravenous: Dusky Bracers
+  zone map 1445
+  when has 264094
+  when has 7378
+  tip Expert order: bring Dusky Bracers to The Ravenous in Dustwallow Marsh. Some customers show no quest mark: right-click them anyway.
+  accept 94294
+  collect 7378 quest 94294.2 @54,56.48 era
+  turnin 94294
+
+step Ugbert: Steel Weapon Chain
+  zone map 1445
+  when has 264070
+  when has 6041
+  tip Expert order: bring Steel Weapon Chain to Ugbert in Dustwallow Marsh. Some customers show no quest mark: right-click them anyway.
+  accept 94270
+  collect 6041 quest 94270.2 @40.99,27.88 era
+  turnin 94270
+
+step Scout Raroul: Catseye Elixir
+  zone map 1444
+  when has 264060
+  when has 10592
+  tip Expert order: bring Catseye Elixir to Scout Raroul in Feralas. Some customers show no quest mark: right-click them anyway.
+  accept 94260
+  collect 10592 quest 94260.2
+  turnin 94260
+
+step Scout Raroul: Blue Glittering Axe
+  zone map 1444
+  when has 264072
+  when has 7942
+  tip Expert order: bring Blue Glittering Axe to Scout Raroul in Feralas. Some customers show no quest mark: right-click them anyway.
+  accept 94272
+  collect 7942 quest 94272.2 @72.41,52.47 era
+  turnin 94272
+
+step Scout Raroul: Catseye Ultra Goggles
+  zone map 1444
+  when has 264084
+  when has 10501
+  tip Expert order: bring Catseye Ultra Goggles to Scout Raroul in Feralas. Some customers show no quest mark: right-click them anyway.
+  accept 94284
+  collect 10501 quest 94284.2 @72.41,52.47 era
+  turnin 94284
+
+step Scout Raroul: Wild Leather Shoulders
+  zone map 1444
+  when has 264096
+  when has 8210
+  tip Expert order: bring Wild Leather Shoulders to Scout Raroul in Feralas. Some customers show no quest mark: right-click them anyway.
+  accept 94296
+  collect 8210 quest 94296.2 @72.41,52.47 era
+  turnin 94296
+
+step Alchemist Pestlezugg: Goblin Rocket Fuel
+  zone map 1446
+  when has 264065
+  when has 9061
+  tip Expert order: bring Goblin Rocket Fuel to Alchemist Pestlezugg in Tanaris. Some customers show no quest mark: right-click them anyway.
+  accept 94265
+  collect 9061 quest 94265.2
+  turnin 94265
+
+step Jhordy Lapforge: Gyromatic Micro-Adjustor
+  zone map 1446
+  when has 264089
+  when has 10498
+  tip Expert order: bring Gyromatic Micro-Adjustor to Jhordy Lapforge in Tanaris. Some customers show no quest mark: right-click them anyway.
+  accept 94289
+  collect 10498 quest 94289.2 @52.3,26.89 era
+  turnin 94289
+
+step Spigot Operator Luglunket: Truesilver Rod
+  zone map 1446
+  when has 264077
+  when has 11144
+  tip Expert order: bring Truesilver Rod to Spigot Operator Luglunket in Tanaris. Some customers show no quest mark: right-click them anyway.
+  accept 94277
+  collect 11144 quest 94277.2 @52.49,28.45 era
+  turnin 94277
+
+step Torwa Pathfinder: Heavy Mithril Axe
+  zone map 1446
+  when has 264079
+  when has 7941
+  tip Expert order: bring Heavy Mithril Axe to Torwa Pathfinder in Tanaris. Some customers show no quest mark: right-click them anyway.
+  accept 94279
+  collect 7941 quest 94279.2 @27.5,42.7 era
+  turnin 94279
+
+step Vizzklick: White Bandit Mask
+  zone map 1446
+  when has 264113
+  when has 10008
+  tip Expert order: bring White Bandit Mask to Vizzklick in Tanaris. Some customers show no quest mark: right-click them anyway.
+  accept 94313
+  collect 10008 quest 94313.2 @51.01,27.36 era
+  turnin 94313
+
+step Yeh'kinya: Big Voodoo Robe
+  zone map 1446
+  when has 264101
+  when has 8200
+  tip Expert order: bring Big Voodoo Robe to Yeh'kinya in Tanaris. Some customers show no quest mark: right-click them anyway.
+  accept 94301
+  collect 8200 quest 94301.2 @66.99,22.36 era
+  turnin 94301
+
+step Hermit Ortell: Shadoweave Mask
+  zone map 1449
+  when has 264158
+  when has 10025
+  tip Artisan order: bring Shadoweave Mask to Hermit Ortell in Un'Goro Crater. Some customers show no quest mark: right-click them anyway.
+  accept 94358
+  collect 10025 quest 94358.2 @9.1,65.4 era
+  turnin 94358
+
+step Jarund Stoutstrider: Limited Invulnerability Potion
+  zone map 1449
+  when has 264122
+  when has 3387
+  tip Artisan order: bring Limited Invulnerability Potion to Jarund Stoutstrider in Un'Goro Crater. Some customers show no quest mark: right-click them anyway.
+  accept 94322
+  collect 3387 quest 94322.2 @23.1,16.7 era
+  turnin 94322
+
+step Nergal: Thick Leather Ammo Pouch
+  zone map 1449
+  when has 264103
+  when has 8218
+  tip Expert order: bring Thick Leather Ammo Pouch to Nergal in Un'Goro Crater. Some customers show no quest mark: right-click them anyway.
+  accept 94303
+  collect 8218 quest 94303.2 @43.27,7.73 era
+  turnin 94303
+
+step Petra Grossen: Earthen Silk Belt
+  zone map 1449
+  when has 264115
+  when has 7061
+  tip Expert order: bring Earthen Silk Belt to Petra Grossen in Un'Goro Crater. Some customers show no quest mark: right-click them anyway.
+  accept 94315
+  collect 7061 quest 94315.2 @43.7,7.24 era
+  turnin 94315
+
+step Spark Nilminer: Wildvine Potion
+  zone map 1449
+  when has 264067
+  when has 9144
+  tip Expert order: bring Wildvine Potion to Spark Nilminer in Un'Goro Crater. Some customers show no quest mark: right-click them anyway.
+  accept 94267
+  collect 9144 quest 94267.2
+  turnin 94267
+
+step Khur Hornstriker: Truesilver Transformer
+  zone map 1451
+  when has 264140
+  when has 18631
+  tip Artisan order: bring Truesilver Transformer to Khur Hornstriker in Silithus. Some customers show no quest mark: right-click them anyway.
+  accept 94340
+  collect 18631 quest 94340.2 @48.67,37 era
+  turnin 94340
+
+step Eridan Bluewind: Shadoweave Robe
+  zone map 1448
+  when has 264107
+  when has 10004
+  tip Expert order: bring Shadoweave Robe to Eridan Bluewind in Felwood. Some customers show no quest mark: right-click them anyway.
+  accept 94307
+  collect 10004 quest 94307.2 @51.35,81.51 era
+  turnin 94307
+
+step Greta Mosshoof: Nature Protection Potion
+  zone map 1448
+  when has 264059
+  when has 6052
+  tip Expert order: bring Nature Protection Potion to Greta Mosshoof in Felwood. Some customers show no quest mark: right-click them anyway.
+  accept 94259
+  collect 6052 quest 94259.2 @51.21,82.11 era
+  turnin 94259
+
+step Impsy: Enchanted Mageweave Pouch
+  zone map 1448
+  when has 264108
+  when has 22246
+  tip Expert order: bring Enchanted Mageweave Pouch to Impsy in Felwood. Some customers show no quest mark: right-click them anyway.
+  accept 94308
+  collect 22246 quest 94308.2 @41.36,45.02 era
+  turnin 94308
+
+step Ivy Leafrunner: Wild Leather Helmet
+  zone map 1448
+  when has 264095
+  when has 8214
+  tip Expert order: bring Wild Leather Helmet to Ivy Leafrunner in Felwood. Some customers show no quest mark: right-click them anyway.
+  accept 94295
+  collect 8214 quest 94295.2 @50.96,81.58 era
+  turnin 94295
+
+step Jessir Moonbow: Goblin Land Mine
+  zone map 1448
+  when has 264083
+  when has 4395
+  tip Expert order: bring Goblin Land Mine to Jessir Moonbow in Felwood. Some customers show no quest mark: right-click them anyway.
+  accept 94283
+  collect 4395 quest 94283.2 @51.35,82.01 era
+  turnin 94283
+
+step Taronn Redfeather: Ornate Mithril Shoulder
+  zone map 1448
+  when has 264071
+  when has 7928
+  tip Expert order: bring Ornate Mithril Shoulder to Taronn Redfeather in Felwood. Some customers show no quest mark: right-click them anyway.
+  accept 94271
+  collect 7928 quest 94271.2 @50.89,81.62 era
+  turnin 94271
+
+step Dendrite Starblaze: Great Rage Potion
+  zone map 1450
+  when has 264061
+  when has 5633
+  tip Expert order: bring Great Rage Potion to Dendrite Starblaze in Moonglade. Some customers show no quest mark: right-click them anyway.
+  accept 94261
+  collect 5633 quest 94261.2 @56.21,30.64 era
+  turnin 94261
+
+step Meliri: Moonsteel Broadsword
+  zone map 1450
+  when has 264073
+  when has 3853
+  tip Expert order: bring Moonsteel Broadsword to Meliri in Moonglade. Some customers show no quest mark: right-click them anyway.
+  accept 94273
+  collect 3853 quest 94273.2 @51.18,42.31 era
+  turnin 94273
+
+step Mylentha Riverbend: Star Belt
+  zone map 1450
+  when has 264109
+  when has 4329
+  tip Expert order: bring Star Belt to Mylentha Riverbend in Moonglade. Some customers show no quest mark: right-click them anyway.
+  accept 94309
+  collect 4329 quest 94309.2 @51.77,32.58 era
+  turnin 94309
+
+step Narianna: Unstable Trigger
+  zone map 1450
+  when has 264085
+  when has 10560
+  tip Expert order: bring Unstable Trigger to Narianna in Moonglade. Some customers show no quest mark: right-click them anyway.
+  accept 94285
+  collect 10560 quest 94285.2 @53.34,42.7 era
+  turnin 94285
+
+step Narianna: Quickdraw Quiver
+  zone map 1450
+  when has 264097
+  when has 8217
+  tip Expert order: bring Quickdraw Quiver to Narianna in Moonglade. Some customers show no quest mark: right-click them anyway.
+  accept 94297
+  collect 8217 quest 94297.2 @53.34,42.7 era
+  turnin 94297
+
+step Archmage Xylem: Elixir of Demonslaying
+  zone map 1447
+  when has 264116
+  when has 9224
+  tip Artisan order: bring Elixir of Demonslaying to Archmage Xylem in Azshara. Some customers show no quest mark: right-click them anyway.
+  accept 94316
+  collect 9224 quest 94316.2
+  turnin 94316
+
+step Bor'dorc: Distilled Firewater
+  zone map 1452
+  when has 264124
+  when has 246948
+  tip Artisan order: bring Distilled Firewater to Bor'dorc in Winterspring. Some customers show no quest mark: right-click them anyway.
+  accept 94324
+  collect 246948 quest 94324.2 @64.84,33.22 era
+  turnin 94324
+
+step Xizzer Fizzbolt: Ebon Shiv
+  zone map 1452
+  when has 264133
+  when has 7947
+  tip Artisan order: bring Ebon Shiv to Xizzer Fizzbolt in Winterspring. Some customers show no quest mark: right-click them anyway.
+  accept 94333
+  collect 7947 quest 94333.2 @60.8,38.6 era
+  turnin 94333
+
+step Zelizax: Soul Pouch
+  zone map 1452
+  when has 264160
+  when has 21340
+  tip Artisan order: bring Soul Pouch to Zelizax in Winterspring. Some customers show no quest mark: right-click them anyway.
+  accept 94360
+  collect 21340 quest 94360.2 @57.62,88.08 era
+  turnin 94360
+
+step Kixxle: Elixir of Water Breathing
+  zone map 1437
+  when has 264019
+  when has 5996
+  tip Journeyman order: bring Elixir of Water Breathing to Kixxle in Wetlands. Some customers show no quest mark: right-click them anyway.
+  accept 94219
+  collect 5996 quest 94219.2 @50.2,37.74 era
+  turnin 94219
+
+step Kixxle: Green Iron Boots
+  zone map 1437
+  when has 264028
+  when has 3484
+  tip Journeyman order: bring Green Iron Boots to Kixxle in Wetlands. Some customers show no quest mark: right-click them anyway.
+  accept 94228
+  collect 3484 quest 94228.2 @50.2,37.74 era
+  turnin 94228
+
+step Kixxle: Crafted Solid Shot
+  zone map 1437
+  when has 264037
+  when has 8069
+  tip Journeyman order: bring Crafted Solid Shot to Kixxle in Wetlands. Some customers show no quest mark: right-click them anyway.
+  accept 94237
+  collect 8069 quest 94237.2 @50.2,37.74 era
+  turnin 94237
+
+step Kixxle: Red Whelp Gloves
+  zone map 1437
+  when has 264046
+  when has 7284
+  tip Journeyman order: bring Red Whelp Gloves to Kixxle in Wetlands. Some customers show no quest mark: right-click them anyway.
+  accept 94246
+  collect 7284 quest 94246.2 @50.2,37.74 era
+  turnin 94246
+
+step Kixxle: Spider Silk Slippers
+  zone map 1437
+  when has 264055
+  when has 4321
+  tip Journeyman order: bring Spider Silk Slippers to Kixxle in Wetlands. Some customers show no quest mark: right-click them anyway.
+  accept 94255
+  collect 4321 quest 94255.2 @50.2,37.74 era
+  turnin 94255
+
+step Alyce: Explosive Sheep
+  zone map 1417
+  when has 264030
+  when has 4384
+  tip Journeyman order: bring Explosive Sheep to Alyce in Arathi Highlands. Some customers show no quest mark: right-click them anyway.
+  accept 94230
+  collect 4384 quest 94230.2 @33.98,23.32 era
+  turnin 94230
+
+step Alyce: Fine Leather Pants
+  zone map 1417
+  when has 264039
+  when has 5958
+  tip Journeyman order: bring Fine Leather Pants to Alyce in Arathi Highlands. Some customers show no quest mark: right-click them anyway.
+  accept 94239
+  collect 5958 quest 94239.2 @33.98,23.32 era
+  turnin 94239
+
+step Alyce: Blue Overalls
+  zone map 1417
+  when has 264048
+  when has 6263
+  tip Journeyman order: bring Blue Overalls to Alyce in Arathi Highlands. Some customers show no quest mark: right-click them anyway.
+  accept 94248
+  collect 6263 quest 94248.2 @33.98,23.32 era
+  turnin 94248
+
+step Muggol Breezebeard: Elixir of Wisdom
+  zone map 1417
+  when has 264012
+  when has 3383
+  tip Journeyman order: bring Elixir of Wisdom to Muggol Breezebeard in Arathi Highlands. Some customers show no quest mark: right-click them anyway.
+  accept 94212
+  collect 3383 quest 94212.2 @48.68,55.78 era
+  turnin 94212
+
+step Muggol Breezebeard: Golden Rod
+  zone map 1417
+  when has 264021
+  when has 11128
+  tip Journeyman order: bring Golden Rod to Muggol Breezebeard in Arathi Highlands. Some customers show no quest mark: right-click them anyway.
+  accept 94221
+  collect 11128 quest 94221.2 @48.68,55.78 era
+  turnin 94221
+
+step Alan Sneeks: Pearl-handled Dagger
+  zone map 1416
+  when has 264020
+  when has 5540
+  tip Journeyman order: bring Pearl-handled Dagger to Alan Sneeks in Alterac Mountains. Some customers show no quest mark: right-click them anyway.
+  accept 94220
+  collect 5540 quest 94220.2 @30.62,61.02 era
+  turnin 94220
+
+step Alan Sneeks: Ornate Spyglass
+  zone map 1416
+  when has 264029
+  when has 5507
+  tip Journeyman order: bring Ornate Spyglass to Alan Sneeks in Alterac Mountains. Some customers show no quest mark: right-click them anyway.
+  accept 94229
+  collect 5507 quest 94229.2 @30.62,61.02 era
+  turnin 94229
+
+step Alan Sneeks: Lesser Wizard's Robe
+  zone map 1416
+  when has 264047
+  when has 5766
+  tip Journeyman order: bring Lesser Wizard's Robe to Alan Sneeks in Alterac Mountains. Some customers show no quest mark: right-click them anyway.
+  accept 94247
+  collect 5766 quest 94247.2 @30.62,61.02 era
+  turnin 94247
+
+step Bath'rah the Windwatcher: Phoenix Pants
+  zone map 1416
+  when has 264051
+  when has 4317
+  tip Journeyman order: bring Phoenix Pants to Bath'rah the Windwatcher in Alterac Mountains. Some customers show no quest mark: right-click them anyway.
+  accept 94251
+  collect 4317 quest 94251.2 @80.5,66.92 era
+  turnin 94251
+
+step Sos'mol: Elixir of Ogre's Strength
+  zone map 1416
+  when has 264011
+  when has 3391
+  tip Journeyman order: bring Elixir of Ogre's Strength to Sos'mol in Alterac Mountains. Some customers show no quest mark: right-click them anyway.
+  accept 94004
+  collect 3391 quest 94004.2 @38.4,61.13 era
+  turnin 94004
+
+step Sos'mol: Heavy Leather Ball
+  zone map 1416
+  when has 264038
+  when has 18662
+  tip Journeyman order: bring Heavy Leather Ball to Sos'mol in Alterac Mountains. Some customers show no quest mark: right-click them anyway.
+  accept 94238
+  collect 18662 quest 94238.2 @38.4,61.13 era
+  turnin 94238
+
+step Gorgrash: Heavy Bronze Mace
+  zone map 1424
+  when has 264024
+  when has 3491
+  tip Journeyman order: bring Heavy Bronze Mace to Gorgrash in Hillsbrad Foothills. Some customers show no quest mark: right-click them anyway.
+  accept 94224
+  collect 3491 quest 94224.2 @80.02,48.47 era
+  turnin 94224
+
+step Gorgrash: Practice Lock
+  zone map 1424
+  when has 264033
+  when has 6712
+  tip Journeyman order: bring Practice Lock to Gorgrash in Hillsbrad Foothills. Some customers show no quest mark: right-click them anyway.
+  accept 94233
+  collect 6712 quest 94233.2
+  turnin 94233
+
+step Kris Legace: Pilferer's Gloves
+  zone map 1424
+  when has 264042
+  when has 7358
+  tip Journeyman order: bring Pilferer's Gloves to Kris Legace in Hillsbrad Foothills. Some customers show no quest mark: right-click them anyway.
+  accept 94242
+  collect 7358 quest 94242.2 @80.14,38.89 era
+  turnin 94242
+
+step Webbed Mudsnout Gnoll: Free Action Potion
+  zone map 1424
+  when has 264015
+  when has 5634
+  tip Journeyman order: bring Free Action Potion to Webbed Mudsnout Gnoll in Hillsbrad Foothills. Some customers show no quest mark: right-click them anyway.
+  accept 94215
+  collect 5634 quest 94215.2 @62.4,69.23 era
+  turnin 94215
+
+step Atal'ai Exile: Cindercloth Robe
+  zone map 1425
+  when has 264114
+  when has 10042
+  tip Expert order: bring Cindercloth Robe to Atal'ai Exile in The Hinterlands. Some customers show no quest mark: right-click them anyway.
+  accept 94314
+  collect 10042 quest 94314.2 @33.75,75.21 era
+  turnin 94314
+
+step Gilveradin Sunchaser: Golden Scale Gauntlets
+  zone map 1425
+  when has 264078
+  when has 9366
+  tip Expert order: bring Golden Scale Gauntlets to Gilveradin Sunchaser in The Hinterlands. Some customers show no quest mark: right-click them anyway.
+  accept 94278
+  collect 9366 quest 94278.2 @26.71,48.59 era
+  turnin 94278
+
+step Juo: Elixir of Agility
+  zone map 1425
+  when has 264066
+  when has 8949
+  tip Expert order: bring Elixir of Agility to Juo in The Hinterlands. Some customers show no quest mark: right-click them anyway.
+  accept 94266
+  collect 8949 quest 94266.2 @80.13,55.39 era
+  turnin 94266
+
+step Juo: Turtle Scale Breastplate
+  zone map 1425
+  when has 264102
+  when has 8189
+  tip Expert order: bring Turtle Scale Breastplate to Juo in The Hinterlands. Some customers show no quest mark: right-click them anyway.
+  accept 94302
+  collect 8189 quest 94302.2 @80.13,55.39 era
+  turnin 94302
+
+step Rhapsody Shindigger: Mechanical Repair Kit
+  zone map 1425
+  when has 264090
+  when has 11590
+  tip Expert order: bring Mechanical Repair Kit to Rhapsody Shindigger in The Hinterlands. Some customers show no quest mark: right-click them anyway.
+  accept 94290
+  collect 11590 quest 94290.2 @26.94,48.59 era
+  turnin 94290
+
+step Adon: Gift of Arthas
+  zone map 1423
+  when has 264120
+  when has 9088
+  tip Artisan order: bring Gift of Arthas to Adon in Eastern Plaguelands. Some customers show no quest mark: right-click them anyway.
+  accept 94320
+  collect 9088 quest 94320.2 @50.92,11.48 live
+  turnin 94320
+
+step Quartermaster Miranda Breechlock: Wicked Leather Bracers
+  zone map 1423
+  when has 264147
+  when has 15084
+  tip Artisan order: bring Wicked Leather Bracers to Quartermaster Miranda Breechlock in Eastern Plaguelands. Some customers show no quest mark: right-click them anyway.
+  accept 94347
+  collect 15084 quest 94347.2 @71.79,50.25 live
+  turnin 94347
+
+step Fallen Adventurer: Runic Leather Bracers
+  zone map 1422
+  when has 264150
+  when has 15092
+  tip Artisan order: bring Runic Leather Bracers to Fallen Adventurer in Western Plaguelands. Some customers show no quest mark: right-click them anyway.
+  accept 94350
+  collect 15092 quest 94350.2 @38.2,72.41 era
+  turnin 94350
+
+step Kirala Fairgrass: Major Rejuvenation Potion
+  zone map 1422
+  when has 264123
+  when has 18253
+  tip Artisan order: bring Major Rejuvenation Potion to Kirala Fairgrass in Western Plaguelands. Some customers show no quest mark: right-click them anyway.
+  accept 94323
+  collect 18253 quest 94323.2 @59.57,53.15 era
+  turnin 94323
+
+step Suspicious Adventurer: Sniper Scope
+  zone map 1422
+  when has 264141
+  when has 10548
+  tip Artisan order: bring Sniper Scope to Suspicious Adventurer in Western Plaguelands. Some customers show no quest mark: right-click them anyway.
+  accept 94341
+  collect 10548 quest 94341.2 @65.74,76.1 era
+  turnin 94341
+
+step Durganon: Fire Protection Potion
+  zone map 1427
+  when has 264063
+  when has 6049
+  tip Expert order: bring Fire Protection Potion to Durganon in Searing Gorge. Some customers show no quest mark: right-click them anyway.
+  accept 94263
+  collect 6049 quest 94263.2 @41.06,58.29 era
+  turnin 94263
+
+step Durganon: Fire Goggles
+  zone map 1427
+  when has 264087
+  when has 10500
+  tip Expert order: bring Fire Goggles to Durganon in Searing Gorge. Some customers show no quest mark: right-click them anyway.
+  accept 94287
+  collect 10500 quest 94287.2 @41.06,58.29 era
+  turnin 94287
+
+step Evonice Sootsmoker: Nightscape Shoulders
+  zone map 1427
+  when has 264099
+  when has 8192
+  tip Expert order: bring Nightscape Shoulders to Evonice Sootsmoker in Searing Gorge. Some customers show no quest mark: right-click them anyway.
+  accept 94299
+  collect 8192 quest 94299.2 @38.35,27.74 era
+  turnin 94299
+
+step Lookout Captain Lolo Longstriker: Red Mageweave Pants
+  zone map 1427
+  when has 264111
+  when has 10009
+  tip Expert order: bring Red Mageweave Pants to Lookout Captain Lolo Longstriker in Searing Gorge. Some customers show no quest mark: right-click them anyway.
+  accept 94311
+  collect 10009 quest 94311.2 @37.74,26.56 era
+  turnin 94311
+
+step Master Smith Burninate: Solid Sharpening Stone
+  zone map 1427
+  when has 264075
+  when has 7964
+  tip Expert order: bring Solid Sharpening Stone to Master Smith Burninate in Searing Gorge. Some customers show no quest mark: right-click them anyway.
+  accept 94275
+  collect 7964 quest 94275.2 @38.8,28.51 era
+  turnin 94275
+
+step Furious Shadowforge Digger: Steel Plate Helm
+  zone map 1418
+  when has 264068
+  when has 7922
+  tip Expert order: bring Steel Plate Helm to Furious Shadowforge Digger in Badlands. Some customers show no quest mark: right-click them anyway.
+  accept 94268
+  collect 7922 quest 94268.2 @44.29,11.42 era
+  turnin 94268
+
+step Garek: Comfortable Leather Hat
+  zone map 1418
+  when has 264092
+  when has 8174
+  tip Expert order: bring Comfortable Leather Hat to Garek in Badlands. Some customers show no quest mark: right-click them anyway.
+  accept 94292
+  collect 8174 quest 94292.2 @61.94,54.26 era
+  turnin 94292
+
+step Garyanne Fleezlebop: Mechanical Dragonling
+  zone map 1418
+  when has 264080
+  when has 4396
+  tip Expert order: bring Mechanical Dragonling to Garyanne Fleezlebop in Badlands. Some customers show no quest mark: right-click them anyway.
+  accept 94280
+  collect 4396 quest 94280.2 @67.69,51.7 era
+  turnin 94280
+
+step Lotwil Veriatus: Frost Protection Potion
+  zone map 1418
+  when has 264056
+  when has 6050
+  tip Expert order: bring Frost Protection Potion to Lotwil Veriatus in Badlands. Some customers show no quest mark: right-click them anyway.
+  accept 94256
+  collect 6050 quest 94256.2 @25.95,44.87 era
+  turnin 94256
+
+step Rigglefuzz: Mageweave Bag
+  zone map 1418
+  when has 264104
+  when has 10050
+  tip Expert order: bring Mageweave Bag to Rigglefuzz in Badlands. Some customers show no quest mark: right-click them anyway.
+  accept 94304
+  collect 10050 quest 94304.2 @42.39,52.93 era
+  turnin 94304
+
+step Gorzeeki Wildeyes: Greater Fire Protection Potion
+  zone map 1428
+  when has 264118
+  when has 13457
+  tip Artisan order: bring Greater Fire Protection Potion to Gorzeeki Wildeyes in Burning Steppes. Some customers show no quest mark: right-click them anyway.
+  accept 94318
+  collect 13457 quest 94318.2 @12.44,31.63 era
+  turnin 94318
+
+step Kum'isha the Collector: Dreamless Sleep Potion
+  zone map 1419
+  when has 264117
+  when has 12190
+  tip Artisan order: bring Dreamless Sleep Potion to Kum'isha the Collector in Blasted Lands. Some customers show no quest mark: right-click them anyway.
+  accept 94317
+  collect 12190 quest 94317.2 @51.98,35.65 era
+  turnin 94317
+
+step Kum'isha the Collector: Radiant Belt
+  zone map 1419
+  when has 264126
+  when has 12416
+  tip Artisan order: bring Radiant Belt to Kum'isha the Collector in Blasted Lands. Some customers show no quest mark: right-click them anyway.
+  accept 94326
+  collect 12416 quest 94326.2 @51.98,35.65 era
+  turnin 94326
+
+step Kum'isha the Collector: Green Lens
+  zone map 1419
+  when has 264135
+  when has 10504
+  tip Artisan order: bring Green Lens to Kum'isha the Collector in Blasted Lands. Some customers show no quest mark: right-click them anyway.
+  accept 94335
+  collect 10504 quest 94335.2 @51.98,35.65 era
+  turnin 94335
+
+step Kum'isha the Collector: Runecloth Bag
+  zone map 1419
+  when has 264153
+  when has 14046
+  tip Artisan order: bring Runecloth Bag to Kum'isha the Collector in Blasted Lands. Some customers show no quest mark: right-click them anyway.
+  accept 94353
+  collect 14046 quest 94353.2 @51.98,35.65 era
+  turnin 94353
+
+step Calliard: Mithril Spurs
+  zone map 1430
+  when has 264128
+  when has 7969
+  tip Artisan order: bring Mithril Spurs to Calliard in Deadwind Pass. Some customers show no quest mark: right-click them anyway.
+  accept 94328
+  collect 7969 quest 94328.2 @48.35,68.72 era
+  turnin 94328
+
+step Hastings: Elixir of Detect Demon
+  zone map 1430
+  when has 264119
+  when has 9233
+  tip Artisan order: bring Elixir of Detect Demon to Hastings in Deadwind Pass. Some customers show no quest mark: right-click them anyway.
+  accept 94319
+  collect 9233 quest 94319.2 @46.99,75.32 era
+  turnin 94319
+
+step Hastings: Runic Leather Headband
+  zone map 1430
+  when has 264146
+  when has 15094
+  tip Artisan order: bring Runic Leather Headband to Hastings in Deadwind Pass. Some customers show no quest mark: right-click them anyway.
+  accept 94346
+  collect 15094 quest 94346.2 @46.99,75.32 era
+  turnin 94346
+
+step Hastings: Tuxedo Jacket
+  zone map 1430
+  when has 264155
+  when has 10036
+  tip Artisan order: bring Tuxedo Jacket to Hastings in Deadwind Pass. Some customers show no quest mark: right-click them anyway.
+  accept 94355
+  collect 10036 quest 94355.2 @46.99,75.32 era
+  turnin 94355
+
+step Kzixx: Shadow Protection Potion
+  zone map 1431
+  when has 264014
+  when has 6048
+  tip Journeyman order: bring Shadow Protection Potion to Kzixx in Duskwood. Some customers show no quest mark: right-click them anyway.
+  accept 94214
+  collect 6048 quest 94214.2 @81.82,19.77 era
+  turnin 94214
+
+step Kzixx: Minor Recombobulator
+  zone map 1431
+  when has 264032
+  when has 4381
+  tip Journeyman order: bring Minor Recombobulator to Kzixx in Duskwood. Some customers show no quest mark: right-click them anyway.
+  accept 94232
+  collect 4381 quest 94232.2 @81.82,19.77 era
+  turnin 94232
+
+step Kzixx: Dark Leather Tunic
+  zone map 1431
+  when has 264041
+  when has 2317
+  tip Journeyman order: bring Dark Leather Tunic to Kzixx in Duskwood. Some customers show no quest mark: right-click them anyway.
+  accept 94241
+  collect 2317 quest 94241.2 @81.82,19.77 era
+  turnin 94241
+
+step Kzixx: Small Silk Pack
+  zone map 1431
+  when has 264050
+  when has 4245
+  tip Journeyman order: bring Small Silk Pack to Kzixx in Duskwood. Some customers show no quest mark: right-click them anyway.
+  accept 94250
+  collect 4245 quest 94250.2 @81.82,19.77 era
+  turnin 94250
+
+step Bullets Bigblast: Mithril Frag Bomb
+  zone map 1435
+  when has 264088
+  when has 10514
+  tip Expert order: bring Mithril Frag Bomb to Bullets Bigblast in Swamp of Sorrows. Some customers show no quest mark: right-click them anyway.
+  accept 94288
+  collect 10514 quest 94288.2 @69.98,41.6 era
+  turnin 94288
+
+step Bullets Bigblast: Orange Martial Shirt
+  zone map 1435
+  when has 264112
+  when has 10052
+  tip Expert order: bring Orange Martial Shirt to Bullets Bigblast in Swamp of Sorrows. Some customers show no quest mark: right-click them anyway.
+  accept 94312
+  collect 10052 quest 94312.2 @69.98,41.6 era
+  turnin 94312
+
+step Mukomonji: Shadow Oil
+  zone map 1435
+  when has 264064
+  when has 3824
+  tip Expert order: bring Shadow Oil to Mukomonji in Swamp of Sorrows. Some customers show no quest mark: right-click them anyway.
+  accept 94264
+  collect 3824 quest 94264.2 @62.39,52.85 era
+  turnin 94264
+
+step Mukomonji: Wicked Mithril Blade
+  zone map 1435
+  when has 264076
+  when has 7943
+  tip Expert order: bring Wicked Mithril Blade to Mukomonji in Swamp of Sorrows. Some customers show no quest mark: right-click them anyway.
+  accept 94276
+  collect 7943 quest 94276.2 @62.39,52.85 era
+  turnin 94276
+
+step Mukomonji: Big Voodoo Mask
+  zone map 1435
+  when has 264100
+  when has 8201
+  tip Expert order: bring Big Voodoo Mask to Mukomonji in Swamp of Sorrows. Some customers show no quest mark: right-click them anyway.
+  accept 94300
+  collect 8201 quest 94300.2 @62.39,52.85 era
+  turnin 94300
+
+step "Sea Wolf" MacKinley: Green Iron Gauntlets
+  zone map 1434
+  when has 264026
+  when has 3485
+  tip Journeyman order: bring Green Iron Gauntlets to "Sea Wolf" MacKinley in Stranglethorn Vale. Some customers show no quest mark: right-click them anyway.
+  accept 94226
+  collect 3485 quest 94226.2 @27.78,77.07 era
+  turnin 94226
+
+step Hekshi: Colorful Kilt
+  zone map 1434
+  when has 264053
+  when has 10048
+  tip Journeyman order: bring Colorful Kilt to Hekshi in Stranglethorn Vale. Some customers show no quest mark: right-click them anyway.
+  accept 94253
+  collect 10048 quest 94253.2 @50.66,19.26 era
+  turnin 94253
+
+step Narkk: Dark Leather Shoulders
+  zone map 1434
+  when has 264044
+  when has 4252
+  tip Journeyman order: bring Dark Leather Shoulders to Narkk in Stranglethorn Vale. Some customers show no quest mark: right-click them anyway.
+  accept 94244
+  collect 4252 quest 94244.2 @28.13,74.42 era
+  turnin 94244
+
+step Scooty: Gnomish Universal Remote
+  zone map 1434
+  when has 264035
+  when has 7506
+  tip Journeyman order: bring Gnomish Universal Remote to Scooty in Stranglethorn Vale. Some customers show no quest mark: right-click them anyway.
+  accept 94235
+  collect 7506 quest 94235.2 @27.6,77.48 era
+  turnin 94235
+
+step Short John Mithril: Strong Troll's Blood Potion
+  zone map 1434
+  when has 264017
+  when has 3388
+  tip Journeyman order: bring Strong Troll's Blood Potion to Short John Mithril in Stranglethorn Vale. Some customers show no quest mark: right-click them anyway.
+  accept 94217
+  collect 3388 quest 94217.2 @29.59,47.38 era
+  turnin 94217
+
+step Spek: Mana Potion
+  zone map 2548
+  when has 264062
+  when has 3827
+  tip Expert order: bring Mana Potion to Spek in Riverglades. Some customers show no quest mark: right-click them anyway.
+  accept 94262
+  collect 3827 quest 94262.2
+  turnin 94262
+
+step Spek: Golden Scale Coif
+  zone map 2548
+  when has 264074
+  when has 3837
+  tip Expert order: bring Golden Scale Coif to Spek in Riverglades. Some customers show no quest mark: right-click them anyway.
+  accept 94274
+  collect 3837 quest 94274.2 @76.91,54.07 live
+  turnin 94274
+
+step Spek: Flash Bomb
+  zone map 2548
+  when has 264086
+  when has 4852
+  tip Expert order: bring Flash Bomb to Spek in Riverglades. Some customers show no quest mark: right-click them anyway.
+  accept 94286
+  collect 4852 quest 94286.2 @76.91,54.07 live
+  turnin 94286
+
+step Spek: Swift Boots
+  zone map 2548
+  when has 264098
+  when has 7391
+  tip Expert order: bring Swift Boots to Spek in Riverglades. Some customers show no quest mark: right-click them anyway.
+  accept 94298
+  collect 7391 quest 94298.2 @76.91,54.07 live
+  turnin 94298
+
+step Spek: Black Mageweave Vest
+  zone map 2548
+  when has 264110
+  when has 9998
+  tip Expert order: bring Black Mageweave Vest to Spek in Riverglades. Some customers show no quest mark: right-click them anyway.
+  accept 94310
+  collect 9998 quest 94310.2 @76.91,54.07 live
+  turnin 94310

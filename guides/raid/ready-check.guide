@@ -1,0 +1,85 @@
+# Raid ready check: one pass before the raid. A step only shows while something is missing from the bags
+# (when !has), so a fully prepared character walks through it in seconds. Reagent ids and vendors from
+# Forever's item data; the role checklists are the raid-* guides of this pack.
+guide craphunt-forever/raid-ready
+title Raid ready check
+category Miscellaneous
+folder Craphunt · Raid preparation
+levels 60-60
+zone map 1453
+coords live
+keywords raid, ready, check, checklist, reagents, repair, drakefire, attunement, consumables, preparation
+why A short pass before every raid: it only stops for what you are still missing.
+pitch Check attunement, repairs, class reagents and consumables before the raid.
+pro Stops only where something is missing
+con Consumables are checked per role, in the next guide
+next craphunt-forever/raid-strength, craphunt-forever/raid-agility, craphunt-forever/raid-caster, craphunt-forever/raid-healer, craphunt-forever/raid-tank
+
+step Onyxia's Lair: Drakefire Amulet
+  only Alliance
+  when !has 16309
+  tip Every raider in Onyxia's Lair carries the Drakefire Amulet. Missing it? Use this pack's Onyxia attunement guide. Not raiding Onyxia tonight: tick the task.
+  collect 16309 x1 anywhere either
+  task "Not going to Onyxia's Lair this time" either
+
+step Onyxia's Lair: Drakefire Amulet
+  only Horde
+  when !has 16309
+  tip Every raider in Onyxia's Lair carries the Drakefire Amulet. Missing it? Use this pack's Onyxia attunement guide. Not raiding Onyxia tonight: tick the task.
+  collect 16309 x1 anywhere either
+  task "Not going to Onyxia's Lair this time" either
+
+step Hyjal Summit and the Barrow Deeps
+  note No attunement has been announced for Hyjal Summit or the Barrow Deeps: just bring a Natural flask (see your role's checklist).
+
+step Repair
+  tip Repair everything and sell what you do not need: raids pay out in bag space.
+  vendor nearest
+
+step Paladin: Symbol of Kings
+  only Paladin
+  when !has 21177 x40
+  buy 21177 x40 nearest
+
+step Priest: Sacred Candles
+  only Priest
+  when !has 17029 x20
+  buy 17029 x20 nearest
+
+step Mage: Arcane Powder and Rune of Portals
+  only Mage
+  when !has 17020 x40
+  buy 17020 x40 nearest
+  buy 17032 x5 nearest optional
+
+step Druid: Wild Thornroot
+  only Druid
+  when !has 17026 x10
+  buy 17026 x10 nearest
+
+step Shaman: Ankh
+  only Shaman
+  when !has 17030 x3
+  buy 17030 x3 nearest
+
+step Rogue: Flash Powder and poisons
+  only Rogue
+  when !has 5140 x20
+  buy 5140 x20 nearest
+  buy 8928 x20 nearest optional
+
+step Hunter: ammunition
+  only Hunter
+  tip Take a full quiver or ammo pouch: arrows for bows, slugs for guns.
+  buy 11285 x1000 nearest either
+  buy 11284 x1000 nearest either
+
+step Warlock: Soul Shards
+  only Warlock
+  when !has 6265 x15
+  tip Drain Soul on anything on the way: healthstones, soulstones and summons all cost shards.
+  collect 6265 x15 anywhere
+
+step Last look
+  tip Hearthstone ready, a few free bag slots, and your role's consumables: pick your checklist at the end of this guide.
+  task "Bags checked"

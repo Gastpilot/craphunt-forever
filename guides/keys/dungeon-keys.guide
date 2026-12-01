@@ -1,0 +1,143 @@
+# Dungeon keys that drop instead of coming from a quest: which boss or chest gives each, from Forever's item
+# data and Polestar's Codex (data/codex/attunements.json). Upper Blackrock Spire: see key-ubrs.
+guide craphunt-forever/dungeon-keys
+title Keys: the dropped dungeon keys
+category Dungeons
+folder Craphunt · Keys and attunements
+levels 30-60
+zone map 1427
+coords live
+keywords key, prison cell key, key to the city, crescent key, workshop key, scarlet key, mallet of zul'farrak, sacred mallet
+collects 11140, 12382, 18249, 6893, 7146, 9240
+why Every dropped dungeon key in one list: the guide only stops for keys you do not carry yet.
+next craphunt-forever/key-ubrs
+pitch The dropped keys of Blackrock Depths, Stratholme, Dire Maul, Gnomeregan, Scarlet Monastery and Zul'Farrak.
+pro Shows only the keys missing from your bags
+con Most of them need a dungeon run
+
+step Prison Cell Key (Blackrock Depths)
+  when !has 11140
+  tip High Interrogator Gerstahn in Blackrock Depths drops the key that opens the prison cells.
+  collect 11140 x1 @34.8,85.3 era group 5
+
+step Travel to Eastern Plaguelands (1/2)
+  zone map 1427
+  only Alliance
+  when !has 12382
+  tip The way to Eastern Plaguelands: fly to Light's Hope Chapel, then walk north into Eastern Plaguelands.
+  goto 37.9,30.4 era "Thorium Point flight master"
+  fly "Light's Hope Chapel"
+
+step Travel to Eastern Plaguelands (2/2)
+  zone map 1423
+  only Alliance
+  when !has 12382
+  goto 26.5,10.4 era "Walk north into Eastern Plaguelands"
+
+step Travel to Eastern Plaguelands (1/2)
+  zone map 1427
+  only Horde
+  when !has 12382
+  tip The way to Eastern Plaguelands: fly to Light's Hope Chapel, then walk north into Eastern Plaguelands.
+  goto 34.8,30.6 era "Thorium Point flight master"
+  fly "Light's Hope Chapel"
+
+step Travel to Eastern Plaguelands (2/2)
+  zone map 1423
+  only Horde
+  when !has 12382
+  goto 26.5,10.4 era "Walk north into Eastern Plaguelands"
+
+step Key to the City (Stratholme)
+  zone map 1423
+  when !has 12382
+  tip Magistrate Barthilas in Stratholme drops the Key to the City: it opens the Eastwall Gate into the Scourge-held districts.
+  collect 12382 x1 @26.5,10.4 era group 5
+
+step Travel to Feralas (1/4)
+  zone map 1423
+  only Alliance
+  when !has 18249
+  tip The way to Feralas: walk to Western Plaguelands, then fly to Menethil Harbor, then boat to Theramore, then fly to Feathermoon.
+  goto 11.3,34.6 era "Walk to Western Plaguelands"
+
+step Travel to Feralas (2/4)
+  zone map 1422
+  only Alliance
+  when !has 18249
+  goto 43.0,85.0 era "Chillwind Camp flight master"
+  fly "Menethil Harbor"
+
+step Travel to Feralas (3/4)
+  zone map 1437
+  only Alliance
+  when !has 18249
+  goto 4.7,63.8 era "Boat to Theramore"
+
+step Travel to Feralas (4/4)
+  zone map 1445
+  only Alliance
+  when !has 18249
+  goto 67.5,51.2 era "Theramore flight master"
+  fly "Feathermoon"
+
+step Travel to Feralas (1/5)
+  zone map 1423
+  only Horde
+  when !has 18249
+  tip The way to Feralas: walk to Western Plaguelands, then walk to Tirisfal Glades, then zeppelin to Orgrimmar, then walk to Orgrimmar, then fly to Camp Mojache.
+  goto 11.3,34.6 era "Walk to Western Plaguelands"
+
+step Travel to Feralas (2/5)
+  zone map 1422
+  only Horde
+  when !has 18249
+  goto 28.6,57.5 era "Walk to Tirisfal Glades"
+
+step Travel to Feralas (3/5)
+  zone map 1420
+  only Horde
+  when !has 18249
+  goto 60.7,58.9 era "Zeppelin to Orgrimmar"
+
+step Travel to Feralas (4/5)
+  zone map 1411
+  only Horde
+  when !has 18249
+  goto 45.5,12.3 era "Walk to Orgrimmar"
+
+step Travel to Feralas (5/5)
+  zone map 1454
+  only Horde
+  when !has 18249
+  goto 45.3,63.8 era "Orgrimmar flight master"
+  fly "Camp Mojache"
+
+step Crescent Key (Dire Maul)
+  zone map 1444
+  when !has 18249
+  tip Pusillin in Dire Maul East drops the Crescent Key: it opens the inner doors of the North and West wings.
+  collect 18249 x1 @59.2,45.1 era group 5
+
+step Workshop Key (Gnomeregan)
+  zone map 1426
+  when level>=30
+  when !has 6893
+  tip Electrocutioner 6000 in Gnomeregan drops the Workshop Key: it opens Gnomeregan's back door, the Workshop entrance.
+  collect 6893 x1 @24.3,39.8 era group 5
+
+step The Scarlet Key (Scarlet Monastery)
+  zone map 1420
+  when level>=30
+  when !has 7146
+  tip Doan's Strongbox in the Library of Scarlet Monastery holds the Scarlet Key (Scarlet Diviners, Chaplains and Monks drop it too): it opens the Armory and the Cathedral.
+  collect 7146 x1 @82.6,33.8 era group 5
+
+step Sacred Mallet (Zul'Farrak)
+  zone map 1425
+  when level>=45
+  when !has 9240
+  tip Qiaga the Keeper, an elite on top of the Altar of Zul in the Hinterlands, drops the Sacred Mallet. Use it at the altar at the very top of Jintha'Alor: it becomes the Mallet of Zul'Farrak, which rings the gong by the sacred pool to call Gahz'rilla. Both places are full of elites.
+  collect 9241 x1 group 5
+  task "Use the Sacred Mallet at the altar at the top of Jintha'Alor"
+  collect 9240 x1 anywhere

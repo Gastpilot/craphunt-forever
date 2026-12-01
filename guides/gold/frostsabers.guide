@@ -1,0 +1,25 @@
+# Frostsaber skinning north of Everlook, Winterspring.
+guide craphunt-forever/gold-frostsabers
+title Gold: Frostsabers (Winterspring)
+category Miscellaneous
+folder Craphunt · Gold making
+levels 58-60
+zone map 1452
+coords live
+keywords gold, farm, frostsaber, leather, skinning, winterspring
+collects 15422
+why Non-elite cats in big packs: good for area damage and Skinning.
+pitch Pull and skin frostsabers north of Everlook.
+pro Many spawns, no elites
+con Little value without Skinning
+
+step Frostsaber hills
+  loop
+  tip North of Everlook. The plain Frostsabers are worth the most, as their meat and tails sell too. Skins give Frostsaber Leather (about one in three) and Rugged Leather.
+  goto 49.7,18.7
+  goto 48.6,12.1
+  goto 48.3,9.5
+  goto 50.5,20.1
+  kill 7431 x20
+  kill 7433 x10 optional
+  collect 15422 x10 anywhere

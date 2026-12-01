@@ -1,0 +1,133 @@
+# From Craphunt's Forever Expansion (craphunt/dungeon-city-of-dalaran-horde), merged into Craphunt Forever 0.7.0.
+guide craphunt-forever/dungeon-city-of-dalaran-horde
+title Dungeon: City of Dalaran (Horde)
+category Dungeons
+folder Craphunt · Dungeon quests
+faction Horde
+levels 30-36
+zone map 1424
+coords live
+keywords City of Dalaran, Dalaran, Dalaran Sewer Key, Tarren Mill, Magus Wordeen Voidglare, Melisara, Archmage Modera, Rexxie Copperclutch, Doctor Martin Felben, Atrexis the Grave Knight, Arcane Mote, Cracked Sentry Core, Founding of Dalaran, dungeon
+why Every Horde quest of the City of Dalaran in one run: Tarren Mill's, the Undercity's and the sewer key's chain.
+
+step Melisara
+  tip In Tarren Mill.
+  accept 96986 @62.6,20.6 era
+
+step Magus Wordeen Voidglare
+  when available 92434
+  tip In Tarren Mill. He gives this once Dalaran Patrols and Key to the City are done.
+  accept 92434 @61.6,20.9 era
+
+step Travel to Undercity (1/2)
+  zone map 1424
+  tip The way to Undercity: fly to Undercity, then walk north-west into Undercity.
+  goto 60.2,18.8 era "Tarren Mill flight master"
+  fly "Undercity"
+
+step Travel to Undercity (2/2)
+  zone map 1458
+  goto 46.6,74.1 era "Walk north-west into Undercity"
+
+step Doctor Martin Felben
+  zone map 1458
+  tip In the Apothecarium.
+  accept 96988 @46.6,74.1 era
+
+step Lordamere Lake
+  when onquest 92434
+  tip Find a way into Dalaran along the lake shore: the Image of Archmage Modera waits there.
+  talk 269127 quest 92434.1
+
+step Travel to Silverpine Forest (1/2)
+  zone map 1458
+  when complete 92434
+  tip The way to Silverpine Forest: fly to The Sepulcher, then walk south into Silverpine Forest.
+  goto 63.1,48.3 era "Undercity flight master"
+  fly "The Sepulcher"
+
+step Travel to Silverpine Forest (2/2)
+  zone map 1421
+  when complete 92434
+  goto 68.6,45.2 era "Walk south into Silverpine Forest"
+
+step Image of Archmage Modera
+  zone map 1421
+  when complete 92434
+  turnin 92434 @68.6,45.2 era
+  accept 96984 @68.6,45.2 era
+
+step Rexxie Copperclutch
+  zone map 1416
+  tip Near the sewer entrance on Dalaran's western wall.
+  accept 96987 @8.5,59.2 era
+
+step City of Dalaran
+  tip A dungeon for five players of about level 30 to 36. The Horde goes in through the sewer grate on the western wall; its gate needs the Dalaran Sewer Key, and one key opens it for the whole group.
+  enter "City of Dalaran" @8.5,59.2 era
+
+step The streets of Dalaran
+  tip The Unstable Sentinels and Fragmented Sentries drop the cores. The Shade of the Archmage carries the Arcane Mote; The Founding of Dalaran is a book inside.
+  collect 275997 x6 quest 96988.1 @8.5,59.2 era group 5
+  collect 275996 quest 96987.1 @8.5,59.2 era group 5
+  collect 251961 x1 quest 96984.1 @15,55.4 era group 5
+
+step Atrexis the Grave Knight
+  kill 247126 quest 96986.1 @8.5,59.2 era group 5
+
+step Rexxie Copperclutch
+  tip Back by the sewer entrance.
+  turnin 96987 @8.5,59.2 era
+
+step Travel to Hillsbrad Foothills (1/2)
+  zone map 1424
+  when complete 96984
+  tip The way to Hillsbrad Foothills: walk to Silverpine Forest, then fly to Tarren Mill.
+  goto 14.3,46.2 era "Walk to Silverpine Forest"
+
+step Travel to Hillsbrad Foothills (2/2)
+  zone map 1421
+  when complete 96984
+  goto 45.6,42.4 era "The Sepulcher flight master"
+  fly "Tarren Mill"
+
+step Magus Wordeen Voidglare
+  zone map 1424
+  when complete 96984
+  tip In Tarren Mill.
+  turnin 96984 @61.6,20.9 era
+  accept 97287 @61.6,20.9 era
+
+step Melisara
+  turnin 96986 @62.6,20.6 era
+
+step Travel to Silverpine Forest (1/2)
+  zone map 1424
+  when onquest 97287
+  tip The way to Silverpine Forest: fly to The Sepulcher, then walk west into Silverpine Forest.
+  goto 60.2,18.8 era "Tarren Mill flight master"
+  fly "The Sepulcher"
+
+step Travel to Silverpine Forest (2/2)
+  zone map 1421
+  when onquest 97287
+  goto 68.6,45.2 era "Walk west into Silverpine Forest"
+
+step Image of Archmage Modera
+  zone map 1421
+  when onquest 97287
+  turnin 97287 @68.6,45.2 era
+
+step Travel to Undercity (1/2)
+  zone map 1421
+  tip The way to Undercity: fly to Undercity, then walk north into Undercity.
+  goto 45.6,42.4 era "The Sepulcher flight master"
+  fly "Undercity"
+
+step Travel to Undercity (2/2)
+  zone map 1458
+  goto 46.6,74.1 era "Walk north into Undercity"
+
+step Doctor Martin Felben
+  zone map 1458
+  turnin 96988 @46.6,74.1 era

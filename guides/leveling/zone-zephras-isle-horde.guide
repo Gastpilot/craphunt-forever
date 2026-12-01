@@ -1,0 +1,476 @@
+# From Craphunt's Forever Expansion (craphunt/zone-zephras-isle-horde), merged into Craphunt Forever 0.7.0.
+guide craphunt-forever/zone-zephras-isle-horde
+title Zephras Isle (Horde)
+category Leveling
+folder Craphunt · Leveling: Forever zones
+faction Horde
+race Skyborne
+levels 1-12
+zone map 2521
+coords live
+keywords Zephras Isle, Skyborne, starting zone
+why The Skyborne start on Zephras Isle, in an order of our own.
+next forever/horde/03-silverpine-forest
+
+step Ailee Farheart
+  accept 92460 @42.8,23.4
+  turnin 92460 @42,23.5
+  accept 92461 @42,23.5
+  accept 92462 @43.4,24.8
+  kill 250873 quest 92461.1
+  turnin 92461 @42,23.5
+
+step Pesky Cirrusfly
+  kill 251169 quest 92462.1
+  turnin 92462 @43.4,24.8
+
+step Ancient Hilt
+  accept 93161 @58.2,24
+
+step Ealaane Nimbuswalker
+  turnin 93161 @66,74.3
+  accept 97029 @66,74.3
+  collect 264501 quest 97029.1
+  turnin 97029 @66,74.3
+
+step Level 2
+  tip The next quests here open at this level: grind the mobs around you, or come back later.
+  level 2
+
+step Elatrell Featherlight
+  accept 92463 @43.4,24.8
+  accept 92464 @42,23.5
+  accept 92474 @43.7,24.1
+  accept 92598 @42.6,24.4
+  accept 93552 @43.4,24
+  accept 94414 @43.8,24.1
+  talk 257554 quest 94414.1 @43.8,24.1
+  turnin 94414 @43.8,24.1
+  collect 258772 x15 quest 93552.1
+  turnin 93552 @43.4,24
+  complete 92474
+  turnin 92474 @42,23.5
+
+step Yala Windwatcher
+  turnin 92464 @47.2,22
+  accept 92465 @47.2,22
+  kill 251160 quest 92465.1
+  kill 251143 quest 92465.2
+  turnin 92465 @47.2,22
+  interact 460001 quest 92598.1 @48.3,20.6
+
+step Cirrusfly Queen
+  kill 251404 quest 92463.1 @48.4,28.5
+
+step Elatrell Featherlight
+  turnin 92463 @43.4,24.8
+  turnin 92598 @42.6,24.4
+
+step Yala Windwatcher
+  accept 92469 @47.2,22
+
+step Rorian the Dayseeker
+  turnin 92469 @42,23.5
+
+step Hanaa Nightwind
+  accept 92544 @38.3,30.2
+  kill 251145 quest 92544.1
+  kill 251448 quest 92544.2
+
+step Malduko Cloudcrush
+  kill 256935 quest 92544.3 @36,33.5
+
+step Hanaa Nightwind
+  turnin 92544 @38.3,30.2
+
+step Level 4
+  tip The next quests here open at this level: grind the mobs around you, or come back later.
+  level 4
+
+step Rorian the Dayseeker
+  accept 92471 @42,23.5
+  turnin 92471 @42.8,23.7
+  accept 92470 @42.8,23.7
+  accept 92473 @42.4,25.2
+  collect 251918 x6 quest 92473.1
+  turnin 92473 @42.4,25.2
+
+step Ursera Scavenger
+  kill 250937 quest 92470.1
+
+step Head of Urs'anah
+  collect 252665 quest 92470.2 @35.6,26.1
+
+step Aetheen of the Gales
+  turnin 92470 @42.8,23.7
+  accept 92472 @42.8,23.7
+  accept 96638 @42.8,23.7
+
+step Constable Aonda
+  turnin 92472 @45.7,45.5
+  accept 92514 @45.7,45.5
+  accept 92595 @43.5,44.8
+
+step Raan Wildwind
+  turnin 96638 @41.7,44.8
+  accept 96101 @41.7,44.8
+  talk 251902 quest 92514.1 @43.5,44.8
+  talk 254089 quest 92514.2 @43,43.2
+  turnin 92514 @45.7,45.5
+  accept 92515 @44.7,44.5
+  accept 92516 @44.5,45
+  accept 92517 @45.7,45.5
+  accept 92553 @43.9,43.8
+  accept 93318 @43.4,45.8
+  accept 93319 @44.5,45
+  accept 93951 @44.9,44.3
+  kill 251291 quest 92516.1
+
+step Gain the Boosted Rest buff
+  complete 96101
+  collect 6889 x3 quest 92553.1
+  collect 5469 x8 quest 92553.2
+  turnin 92553 @43.9,43.8
+
+step Illaya Amberwind
+  talk 251902 quest 92595.1 @43.5,44.8
+  turnin 92595 @43.5,44.8
+  accept 94411 @43.5,44.8
+
+step Prideclaw Pelt
+  collect 252670 x10 quest 92515.1
+  turnin 92515 @44.7,44.5
+  complete 96101
+  turnin 96101 @41.7,44.8
+  accept 96646 @41.7,44.8
+
+step Zerril Softbreeze
+  talk 251905 quest 96646.1 @43.9,43.8
+  turnin 96646 @43.9,43.8
+
+step High Order Apprentice
+  kill 257521 quest 94411.1
+  turnin 94411 @43.5,44.8
+
+step Highlands Bandit
+  kill 251918 quest 92517.1
+  collect 257945 x10 quest 93319.1
+
+step Teeri Wellwind
+  turnin 93319 @44.5,45
+
+step Hippogryph Protector
+  kill 251284 quest 92516.2
+
+step Hippogryph Down
+  collect 263493 x8 quest 93951.1
+
+step Hippogryph Matriarch
+  kill 251261 quest 92516.3
+
+step Teeri Wellwind
+  turnin 92516 @44.5,45
+  turnin 93951 @44.9,44.3
+
+step "Badwind" Bennic
+  kill 255534 quest 92517.2 @50.6,34.3
+
+step Constable Aonda
+  turnin 92517 @45.7,45.5
+  accept 93036 @45.7,45.5
+  turnin 93036 @44.9,45.5
+  accept 92529 @44.9,45.5
+
+step Missionary Jasaan
+  turnin 92529 @46.9,56.2
+  accept 92528 @46.9,56.2
+
+step Wardrobe
+  kill 254128 quest 92528.1 @48.8,53.9
+
+step Constable Aonda
+  turnin 92528 @45.7,45.5
+  accept 92550 @45.7,45.5
+  accept 93926 @45.7,45.5
+
+step Stolen Shen'dar Supplies
+  kill 252068 quest 92550.1 @49,53.8
+  kill 251662 quest 92550.2 @48.9,54
+
+step Commander Cyclas's Head
+  collect 252661 quest 92550.3 @50.4,57
+
+step Peacekeeper Vaaniel
+  talk 252155 quest 93926.1 @42.3,62
+  turnin 93926 @42.3,62
+  accept 93927 @42.3,62
+  collect 254871 x1 quest 93927.1 @42.4,62.1
+  kill 256966 quest 93927.2
+
+step Raani's Lucky Feather
+  collect 263415 x1 quest 93927.3 @41.1,64.1
+  collect 263418 x1 quest 93927.4 @41,64.1
+
+step Danarii Bellowveil
+  turnin 92550 @45.7,45.5
+  turnin 93927 @45.7,45.5
+  accept 92579 @45.7,45.5
+  accept 93948 @45.7,45.5
+
+step Vulgara's Head
+  tip Vulgara's Head is elite: grouping up is advised.
+  collect 257942 quest 93318.1 @42.7,52.8 optional group 3
+
+step Danarii Bellowveil
+  when complete 93318
+  turnin 93318 @45.2,45.2
+
+step Fendaal Windstone
+  accept 98512 @56.8,61.1
+  kill 254626 quest 98512.1
+  turnin 98512 @56.8,61.1
+
+step Alvarion Windfield
+  accept 92679 @62.1,73.3
+  accept 93317 @60.6,72.7
+  talk 252448 quest 92679.2 @62.1,73.3
+
+step Valennia Stormfist
+  turnin 92579 @66.1,76.6
+  turnin 93948 @66.2,76.5
+  accept 93949 @66.1,76.6
+  kill 251727 quest 93949.1
+  turnin 93949 @66.1,76.6
+
+step Ayessa Dawnsinger
+  accept 92708 @59.1,79.8
+  accept 93735 @59.1,79.8
+  accept 93736 @58.1,78.3
+  talk 251968 quest 92708.1 @59.1,79.8
+  turnin 92708 @59.1,79.8
+
+step Windsong Crawler Meat
+  collect 257941 x6 quest 93317.1
+
+step Aamelia Windfield
+  talk 252800 quest 92679.1 @46.7,82
+  turnin 92679 @46.7,82
+  accept 92682 @46.7,82
+  accept 92683 @46.7,82
+  accept 92684 @46.7,82
+  collect 253591 x10 quest 92682.1
+  kill 252802 quest 92682.2
+  turnin 92682 @46.7,82
+
+step Lowlands Galestrider Tenderloin
+  collect 253597 x7 quest 92684.1
+  turnin 92684 @46.7,82
+
+step Malfunctioning Cyclone Construct
+  accept 92698 @48.9,78.2
+  turnin 92698 @46.7,82
+  collect 253595 x5 quest 92683.1
+  turnin 92683 @46.7,82
+  accept 92685 @46.7,82
+  collect 253596 x7 quest 92685.1
+  turnin 92685 @46.7,82
+  accept 92693 @46.7,82
+  kill 252863 quest 92693.2
+
+step Aamelia Windfield
+  talk 252800 quest 92693.1 @46.7,82
+  turnin 92693 @46.7,82
+  accept 92703 @46.7,82
+
+step Nyalah Brightfire
+  turnin 93317 @60.6,72.7
+  turnin 93735 @59.1,73
+  accept 93737 @59.1,73
+  talk 256083 quest 93737.1 @59.1,73
+
+step Alvarion Windfield
+  turnin 92703 @62.1,73.3
+  accept 94484 @64,75.1
+
+step Ealaane Nimbuswalker
+  accept 94896 @66,74.3
+  accept 94897 @66,74.3
+
+step Crystallized Lightning
+  collect 260881 quest 93737.2
+
+step Air Construct Core
+  collect 260880 quest 93737.4
+
+step Enchanted Gyrozephyr
+  collect 260883 quest 93737.3
+
+step Wind Hollow Essence
+  collect 262357 x10 quest 93736.1
+  collect 266433 x8 quest 94896.1
+
+step Elegael Thornpaw
+  turnin 94484 @61.7,39.2
+  accept 94485 @61.7,39.2
+  accept 94486 @61.7,39.2
+  accept 94487 @61.7,39.2
+  collect 265105 x8 quest 94485.1
+  turnin 94485 @61.7,39.2
+  collect 265140 x20 quest 94486.1
+  turnin 94486 @61.7,39.2
+  collect 265141 quest 94487.1
+  turnin 94487 @61.7,39.2
+  accept 94488 @61.7,39.2
+  accept 94489 @61.7,39.2
+
+step Vayn Moongaze
+  accept 93165 @63.8,35.9
+  collect 265476 x1 @65.5,36.3 -- starts Ripped Missive
+  accept 94490
+  collect 258771 x5 quest 93165.1
+  turnin 93165 @63.8,35.9
+  collect 265475 quest 94488.1 @65.5,36.3
+  kill 258134 quest 94489.1 @65,35
+
+step Elegael Thornpaw
+  turnin 94488 @61.7,39.2
+  turnin 94490 @61.7,39.2
+  accept 94491 @61.7,39.2
+
+step Jorel Windsinger
+  talk 258130 quest 94489.2 @64.5,34.7
+
+step Elegael Thornpaw
+  turnin 94489 @61.7,39.2
+
+step Resaan's Heirloom
+  collect 266434 quest 94897.1 @57,29.4
+
+step Strange Hermit
+  accept 93159 @54,38.9
+  talk 251684 quest 93159.1 @54,38.9
+  turnin 93159 @54,38.9
+  accept 93160 @54,38.9
+  accept 93172 @54,38.9
+  collect 257128 quest 93160.1
+  turnin 93160 @54,38.9
+
+step Wind Hollow
+  kill 251676 quest 93172.1
+
+step Strange Hermit
+  turnin 93172 @54,38.9
+
+step Riaani Nightwind
+  turnin 93737 @59.1,73
+  accept 93738 @59.1,73
+
+step Endaria Mistgaze
+  turnin 93736 @58.1,78.3
+  turnin 93738 @59.1,79.8
+  accept 93746 @59.1,79.8
+
+step Ealaane Nimbuswalker
+  turnin 94896 @66,74.3
+  turnin 94897 @66,74.3
+  turnin 94491 @64,75.1
+
+step Belathaan Brightwish
+  kill 256247 quest 93746.1 @59.9,56.9
+
+step Ayessa Dawnsinger
+  turnin 93746 @59.1,79.8
+  accept 92871 @59.1,79.8
+  accept 93740 @59.1,79.8
+
+step Valennia Stormfist
+  turnin 92871 @66.1,76.6
+  accept 93320 @66.1,76.6
+  collect 255658 x10 quest 93740.1
+
+step Ayessa Dawnsinger
+  turnin 93740 @59.1,79.8
+
+step Yorana Windyreed
+  turnin 93320 @69.7,67.1
+  accept 92642 @69.7,67.1
+  accept 92645 @69.7,67.1
+  kill 254596 quest 92642.1
+  kill 270201 quest 92642.2
+  turnin 92642 @69.7,67.1
+
+step Commander Belguilos
+  kill 252666 quest 92645.1 @65.6,65.6
+
+step Yorana Windyreed
+  turnin 92645 @69.7,67.1
+  accept 92880 @69.7,67.1
+
+step Valennia Stormfist
+  turnin 92880 @66.1,76.6
+  accept 92881 @66.1,76.6
+  turnin 92881 @66.2,76.5
+  accept 92643 @66.2,76.5
+
+step Dead Cultist
+  talk 253372 quest 92643.2 @56.2,59
+  complete 92643 @56.2,59 -- find the secluded house in the Shen'dar Highlands
+  turnin 92643 @56.2,59
+  accept 92644 @56.2,59
+
+step Talaanis Shadowsong
+  turnin 92644 @66.2,76.5
+  accept 94568 @66.2,76.5
+  talk 252476 quest 94568.1 @66.2,76.5
+  turnin 94568 @66.2,76.5
+  accept 92640 @66.2,76.5
+  talk 252383 quest 92640.1 @66.1,76.6
+
+step Elaadrin Evengale
+  talk 252475 quest 92640.3 @66.6,79.9
+
+step Ayessa Dawnsinger
+  talk 251968 quest 92640.2 @59.1,79.8
+
+step Valennia Stormfist
+  turnin 92640 @66.1,76.6
+  accept 93065 @66.1,76.6
+
+step Valennia Stormfist
+  talk 253844 quest 93065.1 @61.1,70.9
+  turnin 93065 @61.1,70.9
+  accept 92947 @61.1,70.9
+
+step Al'Aketh Guardian
+  kill 252762 quest 92947.1
+  kill 252763 quest 92947.2
+  kill 252765 quest 92947.3
+
+step Hyusaa Quickbreeze
+  talk 253576 quest 92947.4 @63.8,50.5
+  turnin 92947 @63.8,50.5
+  accept 93958 @63.8,50.5
+  turnin 93958 @65.2,50.4
+
+step Ayessa Dawnsinger
+  accept 93836 @59.1,79.8
+
+step Talaanis Shadowsong
+  talk 252476 quest 93836.1 @66.2,76.5
+  turnin 93836 @66.2,76.5
+  accept 93090 @66.2,76.5
+
+step Ayessa Dawnsinger
+  turnin 93090 @59.1,79.8
+  accept 95349 @59.1,79.8 optional -- handed in to Alaana Stormwalker, outside this zone
+
+step Level 40
+  tip The next quests here open at this level: grind the mobs around you, or come back later.
+  level 40
+
+step Genn Fairweather
+  accept 96996 @53.8,81.3
+  talk 267304 quest 96996.1 @53.6,81.3
+  talk 267305 quest 96996.2 @53.7,81.3
+  talk 267306 quest 96996.3 @53.7,81.3
+  turnin 96996 @53.8,81.3

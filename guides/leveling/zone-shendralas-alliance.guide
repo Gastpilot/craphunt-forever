@@ -1,0 +1,241 @@
+# From Craphunt's Forever Expansion (craphunt/zone-shendralas-alliance), merged into Craphunt Forever 0.7.0.
+guide craphunt-forever/zone-shendralas-alliance
+title Shen'dralas (Alliance)
+category Leveling
+folder Craphunt · Leveling: Forever zones
+faction Alliance
+levels 43-49
+zone map 2652
+coords live
+keywords Shen'dralas, Forlorn Gardens, Bristleback Retreat, Desolace
+why Forever's Shen'dralas, in an order of our own.
+next forever/alliance/40-50/03-feralas
+
+step Shen'dralar Pylon
+  accept 92914 @43.7,34.4
+  complete 92914
+
+step Eastern pylon found
+  complete 92914
+
+step Travel to Desolace
+  zone map 1443
+  when available 92743
+  tip The way to Desolace: walk north into Desolace.
+  goto 75,68.2 era "Walk north into Desolace"
+
+step Warug
+  zone map 1443
+  when available 92743
+  accept 92743 @75,68.2 era
+
+step Warug
+  when onquest 92743
+  turnin 92743 @75,68.2 era
+
+step Warug
+  when available 92841
+  accept 92841 @75,68.2 era
+
+step Orgrul
+  turnin 92841 @65.4,84.2 era
+  accept 92844 @65.4,84.2 era
+  turnin 92844 @65.4,84.2 era
+  accept 92846 @65.4,84.2 era
+  turnin 92846 @65.4,84.2 era
+
+step Uthek the Wise
+  when available 93034
+  accept 93034 @36.2,79.2 era
+
+step Temple pylon found
+  zone map 2652
+  complete 92914
+
+step Travel to Shen'dralas (1/3)
+  zone map 1443
+  tip The way to Shen'dralas: walk to Feralas, then fly to Thalanaar, then walk east into Shen'dralas.
+  goto 40.9,90.7 era "Walk to Feralas"
+
+step Travel to Shen'dralas (2/3)
+  zone map 1444
+  goto 30.3,43.3 era "Feathermoon flight master"
+  fly "Thalanaar"
+
+step Travel to Shen'dralas (3/3)
+  zone map 2652
+  goto 59.3,53.9 "Walk east into Shen'dralas"
+
+step Hagiak
+  zone map 2652
+  accept 93072 @59.3,53.9
+  accept 93129 @59.3,53.9
+  turnin 93129 @59.3,53.9
+
+step Outcast Scout
+  kill 254283 quest 93072.1
+  kill 254284 quest 93072.2
+
+step Mordent Evenshade
+  turnin 92914 @35.2,46.6
+  accept 96010 @35.2,46.6
+
+step Nerlokh
+  accept 93041 @20.9,22.7
+
+step Nerlokh
+  when onquest 93034
+  turnin 93034 @20.9,22.7
+
+step Travel to Desolace
+  zone map 1443
+  tip The way to Desolace: walk west into Desolace.
+  goto 36.2,79.2 era "Walk west into Desolace"
+
+step Uthek the Wise
+  zone map 1443
+  turnin 93041 @36.2,79.2 era
+  accept 93044 @36.2,79.2 era
+  turnin 93044 @36.2,79.2 era
+  accept 93045 @36.2,79.2 era
+
+step Pylon Shard
+  tip Pylon Shard: the data does not say where it comes from; the place is where players found it.
+  collect 255657 quest 96010.2 optional
+
+step Outcast Necromancer
+  kill 11559 quest 93072.3
+
+step Pylon Fragment
+  tip Pylon Fragment: the data does not say where it comes from; the place is where players found it.
+  collect 255656 quest 96010.1 optional
+
+step Travel to Shen'dralas (1/2)
+  zone map 1443
+  tip The way to Shen'dralas: fly to Thalanaar, then walk south-east into Shen'dralas.
+  goto 64.7,10.4 era "Nijel's Point flight master"
+  fly "Thalanaar"
+
+step Travel to Shen'dralas (2/2)
+  zone map 2652
+  goto 59.3,53.9 "Walk south-east into Shen'dralas"
+
+step Hagiak
+  zone map 2652
+  turnin 93072 @59.3,53.9
+  accept 93188 @59.3,53.9
+
+step Mordent Evenshade
+  accept 96018 @35.2,46.6
+  turnin 96018 @35.2,46.6
+  accept 93016 @35.2,46.6
+  talk 253471 quest 93016.1 @35.2,46.6
+  turnin 93016 @35.2,46.6
+  accept 93394 @35.2,46.6
+
+step Mordent Evenshade
+  when complete 96010
+  turnin 96010 @35.2,46.6
+
+step Nerlokh
+  turnin 93045 @20.9,22.7
+  accept 93058 @20.9,22.7
+  complete 93058 -- Gelkis Captive rescued
+  turnin 93058 @20.9,22.7
+  accept 93122 @20.9,22.7
+
+step Orgrul
+  turnin 93188 @35.7,12.7
+
+step Magister Kirandis
+  turnin 93394 @47.4,76.5
+  accept 99257 @46,78.2
+
+step Vindael
+  accept 93450 @42,79
+
+step Investigate the Outcast Hideaway
+  complete 93122
+
+step Mithera
+  accept 93341 @53.3,76
+
+step Pedestal examined
+  complete 93341
+
+step Mithera
+  turnin 93341 @53.3,76
+  accept 93362 @53.3,76
+  accept 93594 @53.3,76
+
+step Terrible Tulip
+  kill 254567 quest 93362.2
+
+step Rowdy Rose
+  kill 254566 quest 93362.1
+
+step Malevolent Marigold
+  kill 254572 quest 93362.3
+
+step Woodwyrd
+  tip Vial of Earth Song Water: the data does not say where it comes from; the place is where players found it.
+  turnin 93594 @69.7,71.8
+  accept 93404 @69.7,71.8
+  talk 254674 quest 93404.1 @69.7,71.8
+  collect 258296 x1 quest 93404.2 @69,70.6 optional
+  accept 93601 @69.7,71.8
+
+step Woodwyrd
+  when complete 93404
+  turnin 93404 @69.7,71.8
+
+step Mithera
+  turnin 93362 @53.3,76
+
+step Depleted Crystal Heart
+  collect 286647 quest 99257.1
+
+step Phantasmal Blade
+  tip Phantasmal Blade: the data does not say where it comes from; the place is where players found it.
+  collect 258735 x1 quest 93450.1 @34.5,47.5 optional
+
+step Nerlokh
+  turnin 93122 @20.9,22.7
+  accept 93128 @20.9,22.7
+
+step Kog'thug the Brave
+  turnin 93601 @72.7,31.2
+
+step Historian Biraxas
+  turnin 99257 @46,78.2
+  accept 99258 @46,78.2
+
+step Vindael
+  when complete 93450
+  turnin 93450 @42,79
+
+step Nascent Pylon Protector
+  tip Nascent Pylon Protector is elite: grouping up is advised.
+  kill 276401 quest 99258.1 optional group 3
+
+step Historian Biraxas
+  when complete 99258
+  turnin 99258 @46,78.2
+
+step Travel to Desolace (1/3)
+  zone map 1412
+  tip The way to Desolace: walk to The Barrens, then fly to Nijel's Point, then walk north-west into Desolace.
+  goto 68.6,60.6 era "Walk to The Barrens"
+
+step Travel to Desolace (2/3)
+  zone map 1413
+  goto 63.1,37.1 era "Ratchet flight master"
+  fly "Nijel's Point"
+
+step Travel to Desolace (3/3)
+  zone map 1443
+  goto 36.2,79.2 era "Walk north-west into Desolace"
+
+step Uthek the Wise
+  zone map 1443
+  turnin 93128 @36.2,79.2 era

@@ -1,0 +1,67 @@
+# Runecloth and Felcloth: the undead of Deadwind Pass and the Felguard Sentries of the Blasted Lands.
+guide craphunt-forever/gold-cloth
+title Gold: Runecloth and Felcloth
+category Miscellaneous
+folder Craphunt · Gold making
+levels 58-60
+zone map 1430
+coords live
+keywords gold, farm, runecloth, felcloth, deadwind, blasted lands, cloth
+collects 14047, 14256
+why A cloth farm any class can do, and the runecloth also feeds the cloth donations.
+pitch Farm Runecloth in Deadwind Pass, Felcloth in the Blasted Lands.
+pro Any class, no profession
+con Lower value per kill than leather or essences
+
+step Deadwind undead
+  loop
+  tip The undead in the south of Deadwind Pass (Unliving Residents, Restless Shades, Wailing Spectres, Damned Souls, level 58-60) drop Runecloth from about 70% of kills, usually two at once. The Deadwind Maulers on the road pay about the same.
+  goto 40.8,78.3
+  goto 41.3,72.6
+  goto 43.0,70.0
+  goto 42.5,75.8
+  kill 12380 x10
+  kill 12377 x10 optional
+  collect 14047 x40 anywhere
+
+step Travel to Blasted Lands (1/3)
+  zone map 1430
+  only Alliance
+  tip The way to Blasted Lands: walk to Duskwood, then fly to Nethergarde Keep, then walk south-east into Blasted Lands.
+  goto 33.1,36.0 era "Walk to Duskwood"
+
+step Travel to Blasted Lands (2/3)
+  zone map 1431
+  only Alliance
+  goto 77.6,44.4 era "Darkshire flight master"
+  fly "Nethergarde Keep"
+
+step Travel to Blasted Lands (3/3)
+  zone map 1419
+  only Alliance
+  goto 54.9,51.5 "Walk south-east into Blasted Lands"
+
+step Travel to Blasted Lands (1/3)
+  zone map 1430
+  only Horde
+  tip The way to Blasted Lands: walk to Swamp of Sorrows, then walk to Blasted Lands, then walk south-east into Blasted Lands.
+  goto 58.3,41.4 era "Walk to Swamp of Sorrows"
+
+step Travel to Blasted Lands (2/3)
+  zone map 1435
+  only Horde
+  goto 33.8,66.1 era "Walk to Blasted Lands"
+
+step Travel to Blasted Lands (3/3)
+  zone map 1419
+  only Horde
+  goto 54.9,51.5 "Walk south-east into Blasted Lands"
+
+step Felguard Sentries
+  zone map 1419
+  loop
+  tip Felguard Sentries (level 54) drop Felcloth (about 10%) and Runecloth from every second kill.
+  goto 54.9,51.5
+  goto 57.7,50.6
+  kill 6011 x20
+  collect 14256 x2 anywhere optional

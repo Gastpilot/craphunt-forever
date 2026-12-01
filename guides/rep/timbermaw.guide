@@ -1,0 +1,198 @@
+# Timbermaw Hold in Forever: the new Azshara quests (Ekkal, Rageroar, Korsa, Bramblesnap), then the
+# Severed Legashi Horn farm. Quests, givers and objectives from Forever's quest data; reputation values and
+# horn drop rates from ConquestCapped's Timbermaw guide. Blackmaw Hold's dungeon quests: blackmaw-hold.
+guide craphunt-forever/rep-timbermaw
+title Timbermaw Hold: Azshara quests and horn farm
+category Reputation
+folder Craphunt · Reputation farms
+levels 55-60
+zone map 1447
+coords live
+keywords timbermaw, azshara, legashi, horns, ekkal, rageroar, ursolan, furbolg, defender
+collects 235256
+reward item 21326
+why Forever's new Timbermaw quests in Azshara, then horns: 100 reputation for every five.
+pitch The new Timbermaw quests in Azshara and the Legashi horn farm.
+pro Around 2,000 reputation from one-time quests
+con Players report the Azshara quests need Neutral with Timbermaw first
+
+step Ekkal
+  tip Ekkal camps at the Ruins of Eldarath in Azshara. If the furbolgs are still hostile to you, do the Timbermaw quests in Felwood first: players report these need Neutral.
+  accept 86746
+  accept 86752
+
+step The Legashi Threat
+  tip The Legashi camps lie in the north of Azshara, east of Ursolan.
+  kill 6200 x5 quest 86746.1
+  kill 6201 x5 quest 86746.2
+  kill 6202 x5 quest 86746.3
+  collect 235256 x5
+
+step Ekkal
+  turnin 86746
+  accept 86747 @42.0,38.9 era
+  turnin 86747
+
+step Ursolan
+  tip Ursolan is the Timbermaw camp at the Blackmaw gate in northern Azshara.
+  turnin 86752
+  accept 86791
+
+step Furze and Bramblesnap
+  accept 86799
+  turnin 86799
+  accept 86804
+
+step Korsa
+  tip Korsa's scouting party waits east of Ursolan, near the Legashi Stronghold.
+  turnin 86791
+  accept 86777
+  accept 86792
+
+step Graal
+  accept 86796
+
+step Legashi Stronghold
+  tip Master Feardred and the Hellraisers, Soulstealers and Blackguards hold the area outside Legashi Stronghold. The Legashi Cauldron stands in the Legashi Encampment: the satyrs there drop its Firewater Recipe.
+  collect 235334 quest 86777.1
+  kill 236874 x6 quest 86792.1
+  kill 236867 x4 quest 86792.2
+  kill 236876 x2 quest 86792.3
+  task "Help Graal break out of Legashi Stronghold"
+
+step Korsa
+  turnin 86777
+  turnin 86792
+  turnin 86796
+  accept 86797
+
+step The Legashi Cauldron
+  turnin 86804
+  accept 86925
+  accept 86926
+
+step Firewater
+  tip Satyrweed grows around the encampment; a Fel Mote sits at its south-east edge.
+  collect 235645 quest 86925.1
+  collect 235470 x5 quest 86926.1
+  collect 235471 quest 86926.2
+
+step The Legashi Cauldron
+  turnin 86925
+  turnin 86926
+  accept 86927
+
+step Ursolan
+  tip Recipe: Distilled Firewater is the reward of Running Firewater: Distilled Firewater (+35 attack power) is one of Forever's new elixirs.
+  turnin 86797
+  turnin 86927
+  accept 86812
+  accept 86798
+
+step Satyrweed Tincture
+  tip Weaken a Mosshoof Courser or a Thunderhead Skystormer, then use the tincture on it. Three are needed.
+  task "Use the Satyrweed Tincture on 3 weakened Mosshoof Coursers or Thunderhead Skystormers"
+
+step Bramblesnap
+  turnin 86812
+  accept 86813
+  turnin 86813
+
+step Travel to Felwood (1/2)
+  zone map 1447
+  only Alliance
+  tip The way to Felwood: fly to Talonbranch Glade, then walk north-west into Felwood.
+  goto 11.9,77.5 era "Talrendis Point flight master"
+  fly "Talonbranch Glade"
+
+step Travel to Felwood (2/2)
+  zone map 1448
+  only Alliance
+  goto 65.2,2.7 era "Walk north-west into Felwood"
+
+step Travel to Felwood (1/3)
+  zone map 1447
+  only Horde
+  tip The way to Felwood: fly to Moonglade, then walk to Felwood, then walk north-west into Felwood.
+  goto 21.9,49.7 era "Valormok flight master"
+  fly "Moonglade"
+
+step Travel to Felwood (2/3)
+  zone map 1450
+  only Horde
+  goto 35.8,72.2 era "Walk to Felwood"
+
+step Travel to Felwood (3/3)
+  zone map 1448
+  only Horde
+  goto 65.2,2.7 era "Walk north-west into Felwood"
+
+step Gorn One Eye
+  zone map 1448
+  tip Gorn One Eye is inside Timbermaw Hold, on the Felwood side of the tunnels.
+  turnin 86798
+  accept 87346
+  accept 86814
+
+step Chieftain Bloodmaw
+  tip Chieftain Bloodmaw leads Felpaw Village in northern Felwood.
+  collect 236631 quest 87346.1
+
+step Gorn One Eye
+  turnin 87346
+
+step Travel to Azshara (1/3)
+  zone map 1448
+  only Alliance
+  tip The way to Azshara: walk to Moonglade, then fly to Talrendis Point, then walk south-east into Azshara.
+  goto 65.2,2.7 era "Walk to Moonglade"
+
+step Travel to Azshara (2/3)
+  zone map 1450
+  only Alliance
+  goto 47.9,67.1 era "Moonglade flight master"
+  fly "Talrendis Point"
+
+step Travel to Azshara (3/3)
+  zone map 1447
+  only Alliance
+  goto 66.7,19.3 era "Walk south-east into Azshara"
+
+step Travel to Azshara (1/3)
+  zone map 1448
+  only Horde
+  tip The way to Azshara: walk to Moonglade, then fly to Valormok, then walk south-east into Azshara.
+  goto 65.2,2.7 era "Walk to Moonglade"
+
+step Travel to Azshara (2/3)
+  zone map 1450
+  only Horde
+  goto 32.1,66.3 era "Moonglade flight master"
+  fly "Valormok"
+
+step Travel to Azshara (3/3)
+  zone map 1447
+  only Horde
+  goto 66.7,19.3 era "Walk south-east into Azshara"
+
+step Blackmaw Counter-Offensive
+  zone map 1447
+  tip Plant the Timbermaw War Banner at Legashi Stronghold and kill Prince Halanox: he is elite (level 55). Grouping up is advised.
+  kill 235892 quest 86814.1 group 3
+
+step Rageroar
+  turnin 86814
+
+step Horn loop
+  loop
+  tip Legashi Hellraisers outside Legashi Stronghold drop the horns most often (about 44%), the satyrs of the Legashi camps about every third kill. Carry at least five.
+  goto 61.0,18.0
+  goto 66.0,18.0
+  goto 57.0,20.0
+  goto 51.0,18.0
+  collect 235256 x5
+
+step Legashi Horns
+  tip Back at Ekkal: five horns per turn-in. The turn-in is listed again whenever you carry five more.
+  accept 86747 @42.0,38.9 era
+  turnin 86747

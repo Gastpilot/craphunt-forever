@@ -1,0 +1,83 @@
+# From Craphunt's Forever Expansion (craphunt/dungeon-dire-maul-forever), merged into Craphunt Forever 0.7.0.
+guide craphunt-forever/dungeon-dire-maul-forever
+title Dungeon: Dire Maul: Forever's quest
+category Dungeons
+folder Craphunt · Dungeon quests
+levels 56-60
+zone map 1434
+coords live
+keywords Dire Maul, In Demand, Ancient Elven Curiosities, Pix Xizzix, Felvine Seed, Ancient Memento, Earthstone Diamond Pinky Ring, Alzzin the Wildshaper, Prince Tortheldrin, King Gordok, Booty Bay, dungeon
+why Forever's new Dire Maul quest: three curiosities from its three wings for Pix Xizzix in Booty Bay.
+
+step Pix Xizzix
+  tip In Booty Bay.
+  accept 96076 @28.5,75.9 era
+
+step Travel to Feralas (1/2)
+  zone map 1434
+  only Alliance
+  tip The way to Feralas: boat to Ratchet, then fly to Feathermoon.
+  goto 26.4,73.6 era "Boat to Ratchet"
+
+step Travel to Feralas (2/2)
+  zone map 1413
+  only Alliance
+  goto 63.1,37.1 era "Ratchet flight master"
+  fly "Feathermoon"
+
+step Travel to Feralas (1/2)
+  zone map 1434
+  only Horde
+  tip The way to Feralas: boat to Ratchet, then fly to Camp Mojache.
+  goto 26.4,73.6 era "Boat to Ratchet"
+
+step Travel to Feralas (2/2)
+  zone map 1413
+  only Horde
+  goto 63.1,37.1 era "Ratchet flight master"
+  fly "Camp Mojache"
+
+step Dire Maul
+  zone map 1444
+  tip A dungeon for five players of about level 56 to 60. Its three wings each hold one of the curiosities.
+  enter "Dire Maul" @59.2,45.1 era
+
+step Alzzin the Wildshaper
+  tip East wing.
+  collect 272020 x1 quest 96076.1 @59.2,45.1 era group 5
+
+step Prince Tortheldrin
+  tip West wing.
+  collect 272021 x1 quest 96076.3 @59.2,45.1 era group 5
+
+step King Gordok
+  tip North wing.
+  collect 272022 x1 quest 96076.2 @59.2,45.1 era group 5
+
+step Travel to Stranglethorn Vale (1/2)
+  zone map 1444
+  only Alliance
+  tip The way to Stranglethorn Vale: fly to Ratchet, then boat to Booty Bay.
+  goto 30.3,43.3 era "Feathermoon flight master"
+  fly "Ratchet"
+
+step Travel to Stranglethorn Vale (2/2)
+  zone map 1413
+  only Alliance
+  goto 63.4,38.5 era "Boat to Booty Bay"
+
+step Travel to Stranglethorn Vale (1/2)
+  zone map 1444
+  only Horde
+  tip The way to Stranglethorn Vale: fly to Ratchet, then boat to Booty Bay.
+  goto 75.4,44.3 era "Camp Mojache flight master"
+  fly "Ratchet"
+
+step Travel to Stranglethorn Vale (2/2)
+  zone map 1413
+  only Horde
+  goto 63.4,38.5 era "Boat to Booty Bay"
+
+step Pix Xizzix
+  zone map 1434
+  turnin 96076 @28.5,75.9 era

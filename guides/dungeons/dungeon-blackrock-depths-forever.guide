@@ -1,0 +1,73 @@
+# From Craphunt's Forever Expansion (craphunt/dungeon-blackrock-depths-forever), merged into Craphunt Forever 0.7.0.
+guide craphunt-forever/dungeon-blackrock-depths-forever
+title Dungeon: Blackrock Depths: Forever's quest
+category Dungeons
+folder Craphunt · Dungeon quests
+faction Horde
+levels 50-56
+zone map 1412
+coords live
+keywords Blackrock Depths, Fragment of the Firelands, Magmus, Alaana Stormwalker, dungeon
+why Forever's new Blackrock Depths quest for the Horde: Magmus's Fragment of the Firelands.
+
+step Alaana Stormwalker
+  tip In Thunder Bluff.
+  accept 97197 @33.4,22.6
+
+step Travel to Searing Gorge (1/5)
+  zone map 1412
+  tip The way to Searing Gorge: walk to Thunder Bluff, then fly to Orgrimmar, then walk to Durotar, then zeppelin to Grom'gol, then fly to Thorium Point.
+  goto 39.0,19.1 era "Walk to Thunder Bluff"
+
+step Travel to Searing Gorge (2/5)
+  zone map 1456
+  goto 46.6,49.9 era "Thunder Bluff flight master"
+  fly "Orgrimmar"
+
+step Travel to Searing Gorge (3/5)
+  zone map 1454
+  goto 52.5,84.4 era "Walk to Durotar"
+
+step Travel to Searing Gorge (4/5)
+  zone map 1411
+  goto 50.7,12.9 era "Zeppelin to Grom'gol"
+
+step Travel to Searing Gorge (5/5)
+  zone map 1434
+  goto 32.5,29.3 era "Grom'gol flight master"
+  fly "Thorium Point"
+
+step Blackrock Depths
+  zone map 1427
+  tip A dungeon for five players of about level 50 to 56, inside Blackrock Mountain.
+  enter "Blackrock Depths" @34.8,85.3 era
+
+step Magmus
+  collect 277129 x1 quest 97197.1 @34.8,85.3 era group 5
+
+step Travel to Mulgore (1/5)
+  zone map 1427
+  tip The way to Mulgore: fly to Grom'gol, then zeppelin to Orgrimmar, then walk to Orgrimmar, then fly to Thunder Bluff, then walk to Mulgore.
+  goto 34.8,30.6 era "Thorium Point flight master"
+  fly "Grom'gol"
+
+step Travel to Mulgore (2/5)
+  zone map 1434
+  goto 31.4,29.9 era "Zeppelin to Orgrimmar"
+
+step Travel to Mulgore (3/5)
+  zone map 1411
+  goto 45.5,12.3 era "Walk to Orgrimmar"
+
+step Travel to Mulgore (4/5)
+  zone map 1454
+  goto 45.3,63.8 era "Orgrimmar flight master"
+  fly "Thunder Bluff"
+
+step Travel to Mulgore (5/5)
+  zone map 1456
+  goto 51.2,31.5 era "Walk to Mulgore"
+
+step Alaana Stormwalker
+  zone map 1412
+  turnin 97197 @33.4,22.6

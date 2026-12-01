@@ -1,0 +1,74 @@
+# Jujus from Witch Doctor Mau'ari in Everlook: Luck Be With You (969, 4 Frostmaul Shards), Cache of Mau'ari
+# (975), then the repeatable E'ko hand-ins, 3 E'ko each: Winterfall E'ko (4802) for Juju Power, Frostmaul
+# E'ko (4806) for Juju Might. Quests, mobs and drop rates from Forever's data. Jujus bind on pickup, E'ko
+# trade: timesaver.gg (raid mats, Nov 2026); the Cache is the Jujus' tool: Wowhead Forever, Juju Power.
+guide craphunt-forever/raid-jujus
+title Jujus: Juju Power and Juju Might (E'ko farm)
+category Miscellaneous
+folder Craphunt · Raid preparation
+levels 55-60
+zone map 1452
+coords live
+keywords juju, juju power, juju might, e'ko, eko, winterfall e'ko, frostmaul e'ko, mau'ari, cache of mau'ari, luck be with you, everlook, winterspring, raid, consumables
+collects 12451, 12460
+reward item 12451
+reward item 12460
+why Juju Power and Juju Might are cheap raid buffs for melee, but they bind on pickup: you make them yourself from E'ko at Witch Doctor Mau'ari in Everlook.
+pitch Unlock Mau'ari, then farm E'ko for Juju Power and Juju Might.
+pro Unlock once, hand in forever
+pro E'ko drop right next to Everlook
+pro E'ko trade: buy them if you like
+con Keep the Cache of Mau'ari in your bags
+
+step To Everlook
+  tip Mau'ari stands in Everlook, in north-eastern Winterspring. Fly to Everlook.
+  fly "Everlook"
+
+step Witch Doctor Mau'ari
+  when available 969
+  tip Witch Doctor Mau'ari stands in the middle of Everlook. Her first quest wants 4 Frostmaul Shards.
+  accept 969 @61.9,38.3 era
+
+step Frostmaul Shards
+  when onquest 969
+  tip The Frostmaul Giants and Preservers stand in the hills far south of Everlook, around 59,68: one in five drops a shard. Kashoch the Reaver, a giant just east of them, always drops one.
+  collect 12334 x4 quest 969.1
+
+step Back to Mau'ari
+  when onquest 969
+  turnin 969 @61.9,38.3 era
+
+step The lucky charm
+  when !turnedin 975
+  tip Take Cache of Mau'ari and wait a moment: Mau'ari finishes the charm and hands it over. That opens her E'ko quests.
+  accept 975 @61.9,38.3 era
+  turnin 975 @61.9,38.3 era
+
+step Keep the Cache of Mau'ari
+  tip The Cache of Mau'ari is the tool for every Juju: without it in your bags you cannot use them. Never sell or delete it. Take both E'ko quests now: each wants 3 E'ko and can be repeated as often as you like.
+  note E'ko are tradeable (the Jujus are not): if you would rather buy than farm, look for Frostmaul E'ko and Winterfall E'ko in the Auction House, then come back to Mau'ari. Players report prices fell to well under a gold each in November.
+  accept 4806 @61.9,38.3 era
+  accept 4802 @61.9,38.3 era
+
+step Frostmaul E'ko loop
+  loop
+  tip The same giants as for the shards: about two kills in five drop a Frostmaul E'ko. Run the loop until you carry 3 (or a multiple of 3 for several turn-ins).
+  goto 58.1,68.7 era
+  goto 58.3,67.5 era
+  goto 59.8,65.3 era
+  goto 60.0,70.2 era
+  collect 12436 x3 quest 4806.1
+
+step Winterfall E'ko loop
+  loop
+  tip Winterfall Village lies just east of Everlook. The Ursas and Shamans drop a Winterfall E'ko about every eighth kill. Killing Winterfall furbolgs also earns Timbermaw Hold reputation.
+  goto 65.1,37.2 era
+  goto 67.4,35.2 era
+  goto 67.6,39.8 era
+  goto 65.8,37.6 era
+  collect 12431 x3 quest 4802.1
+
+step Jujus from Mau'ari
+  tip Hand in 3 E'ko a turn-in: Frostmaul E'ko for Juju Might, Winterfall E'ko for Juju Power. Both quests come back at once: take them again whenever you carry 3 more. The other E'ko (Frostsaber, Shardtooth, Chillwind, Ice Thistle, Wildkin) buy Mau'ari's other Jujus the same way.
+  turnin 4806 @61.9,38.3 era
+  turnin 4802 @61.9,38.3 era

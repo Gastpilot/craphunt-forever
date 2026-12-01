@@ -1,0 +1,86 @@
+# From Craphunt's Forever Expansion (craphunt/dungeon-kroldok-stronghold-horde), merged into Craphunt Forever 0.7.0.
+guide craphunt-forever/dungeon-kroldok-stronghold-horde
+title Dungeon: Krol'dok Stronghold (Horde)
+category Dungeons
+folder Craphunt · Dungeon quests
+faction Horde
+levels 43-47
+zone map 2548
+coords live
+keywords Krol'dok, Krol'dok Stronghold, Riverglades, Rog'mar, Twilight's Shroud, Sunnyglade, Overlord Mugg, Nar'gurk, Tunk, Krom'rosh, Tran'gul, Da'grosh, Kreza Darkthorn, dungeon
+why Every Horde quest of Krol'dok Stronghold in one run, with its hand-ins at Da'grosh and in Rog'mar.
+
+step Da'grosh
+  when available 94975
+  tip In the hills west of Rog'mar, close to the stronghold.
+  accept 94975 @33.4,38
+
+step Da'grosh
+  when available 95278
+  accept 95278 @33.4,38
+
+step Krom'rosh
+  when onquest 95278
+  tip In Rog'mar.
+  turnin 95278 @59.4,45.6
+
+step Krom'rosh
+  when available 94968
+  tip In Rog'mar.
+  accept 94968 @59.4,45.6
+
+step Tran'gul
+  when available 94972
+  tip In Rog'mar, a few steps from Krom'rosh.
+  accept 94972 @59.5,44
+
+step Krol'dok Stronghold
+  when onquest 94968 94972 94975
+  tip A dungeon for five players of level 43 to 47. The way in is the small cave on the hill above Sunnyglade, west of the fortress gates.
+  enter "Krol'dok Stronghold" @37.5,38.2
+
+step Twilight's Hammer
+  when onquest 94975
+  tip The Twilight Grunts, Warlocks, Outriders and Lieutenants drop the ears, and so does Twilight Commander Zarmok.
+  collect 267091 x15 quest 94975.1 @37.5,38.2 group 5
+
+step Nar'gurk
+  when onquest 94972
+  tip Nar'gurk the Corruptor carries the Tome of Twilight.
+  collect 267104 x1 quest 94972.1 @37.5,38.2 group 5
+
+step Overlord Mugg
+  when onquest 94968
+  tip The stronghold's leader. Tunk drops the Krol'dok Moulding on the way: it starts a quest for Kreza Darkthorn in Rog'mar.
+  collect 267086 x1 quest 94968.1 @37.5,38.2 group 5
+  collect 267138 x1 @37.5,38.2 optional group 5 -- Krol'dok Moulding, from Tunk.
+
+step Da'grosh
+  when complete 94975
+  tip Just west of the stronghold.
+  turnin 94975 @33.4,38
+
+step Krom'rosh
+  when complete 94968
+  tip In Rog'mar.
+  turnin 94968 @59.4,45.6
+
+step Tran'gul
+  when complete 94972
+  turnin 94972 @59.5,44
+
+step Kreza Darkthorn
+  when onquest 94973
+  tip In Rog'mar. Her next quest asks for 4 Thick Leather and 12 Iron Bars: buy them or bring them from your bank.
+  turnin 94973 @59.9,46
+  accept 94974 @59.9,46
+
+step Thick Leather and Iron Bars
+  when onquest 94974
+  tip Buy them at an auction house or take them from your bank, then come back here: the arrow points at the quest giver.
+  collect 4304 x4 quest 94974.1 @59.9,46
+  collect 3575 x12 quest 94974.2 @59.9,46
+
+step Kreza Darkthorn
+  when complete 94974
+  turnin 94974 @59.9,46

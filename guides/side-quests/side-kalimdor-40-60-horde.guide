@@ -1,0 +1,647 @@
+# From Craphunt's Forever Expansion (craphunt/side-kalimdor-40-60-horde), merged into Craphunt Forever 0.7.0.
+guide craphunt-forever/side-kalimdor-40-60-horde
+title Kalimdor 40-60: Forever side quests (Horde)
+category Miscellaneous
+folder Craphunt · Side quests: Kalimdor
+faction Horde
+levels 40-60
+zone map 1411
+coords live
+keywords Kalimdor, Forever, side quests, new quests
+why Forever's new quests in Kalimdor (levels 40 to 60) that no other guide takes.
+
+step Greta Mosshoof
+  zone map 1448
+  when available 91952
+  accept 91952 @51.2,82.1 era
+
+step Travel to Thunder Bluff (1/2)
+  zone map 1448
+  when available 1205
+  tip The way to Thunder Bluff: fly to Thunder Bluff, then walk south into Thunder Bluff.
+  goto 34.4,53.9 era "Bloodvenom Post flight master"
+  fly "Thunder Bluff"
+
+step Travel to Thunder Bluff (2/2)
+  zone map 1456
+  when available 1205
+  goto 61.5,80.9 era "Walk south into Thunder Bluff"
+
+step Melor Stonehoof
+  zone map 1456
+  when available 1205
+  accept 1205 @61.5,80.9 era
+
+step Magatha Grimtotem
+  when available 91737
+  accept 91737 @69.8,30.9 era
+
+step Travel to Azshara (1/2)
+  zone map 1456
+  when available 3505
+  tip The way to Azshara: fly to Valormok, then walk north-east into Azshara.
+  goto 46.6,49.9 era "Thunder Bluff flight master"
+  fly "Valormok"
+
+step Travel to Azshara (2/2)
+  zone map 1447
+  when available 3505
+  goto 22.3,51.5 era "Walk north-east into Azshara"
+
+step Ag'tor Bloodfist
+  zone map 1447
+  when available 3505
+  accept 3505 @22.3,51.5 era
+
+step Kurll
+  when available 91488
+  accept 91488 @21.8,52.1 era
+
+step Izvi Gildfizz
+  when available 91568
+  accept 91568 @22.5,51.8 era
+
+step Izvi Gildfizz
+  when available 91569
+  accept 91569 @22.5,51.8 era
+
+step Kurll
+  when available 91611
+  accept 91611 @21.8,52.1 era
+
+step Jediga
+  when onquest 91737
+  turnin 91737 @22.6,51.4 era
+
+step Kurll
+  when available 91608
+  accept 91608 @21.8,52.1 era
+
+step Mosshoof Hide
+  collect 238463 x5 quest 91488.1
+  collect 238503 x5 quest 91608.1
+
+step Kurll
+  when onquest 91488
+  turnin 91488 @21.8,52.1 era
+
+step Kurll
+  when onquest 91608
+  turnin 91608 @21.8,52.1 era
+
+step Highborne Treasure Fragment
+  collect 246684 x10 quest 91568.1
+
+step Izvi Gildfizz
+  when onquest 91568
+  turnin 91568 @22.5,51.8 era
+
+step Mammoth Shark Steak
+  tip Mammoth Shark Steak is elite: grouping up is advised.
+  collect 238507 x1 quest 91611.1 optional group 3
+
+step Sin'dorei Tome of Summoning
+  when available 91497
+  accept 91497 @59.5,31.3 era
+
+step Blood Elf Reclaimer
+  kill 6199 quest 3505.1
+  kill 6198 quest 3505.2
+
+step Kaldorei Tome of Summoning
+  when onquest 3505
+  turnin 3505 @59.5,31.3 era
+
+step Seal of the Warrior
+  collect 246721 quest 91497.2
+
+step Seal of the Warden
+  collect 246725 x1 quest 91497.1
+  collect 246680 x1 quest 91569.1
+
+step Seal of the Ranger
+  collect 246722 quest 91497.3
+
+step Sin'dorei Tome of Summoning
+  when available 91538
+  accept 91538 @59.5,31.3 era
+
+step Sin'dorei Tome of Summoning
+  when onquest 91497
+  turnin 91497 @59.5,31.3 era
+
+step Jediga
+  when available 91547
+  accept 91547 @22.6,51.4 era
+
+step Izvi Gildfizz
+  when available 91685
+  accept 91685 @22.5,51.8 era
+
+step Jediga
+  when onquest 91538
+  turnin 91538 @22.6,51.4 era
+
+step Izvi Gildfizz
+  when onquest 91569
+  turnin 91569 @22.5,51.8 era
+
+step Kurll
+  when complete 91611
+  turnin 91611 @21.8,52.1 era
+
+step Tear of Mennar
+  tip Tear of Mennar is elite: grouping up is advised.
+  collect 246938 x1 quest 91685.1 optional group 3
+
+step Izvi Gildfizz
+  when complete 91685
+  turnin 91685 @22.5,51.8 era
+
+step Travel to Orgrimmar (1/2)
+  zone map 1447
+  when available 91735
+  tip The way to Orgrimmar: fly to Orgrimmar, then walk south into Orgrimmar.
+  goto 21.9,49.7 era "Valormok flight master"
+  fly "Orgrimmar"
+
+step Travel to Orgrimmar (2/2)
+  zone map 1454
+  when available 91735
+  goto 55.5,34.1 era "Walk south into Orgrimmar"
+
+step Jes'rimon
+  zone map 1454
+  when available 91735
+  accept 91735 @55.5,34.1 era
+
+step Zevrost
+  when onquest 91547
+  turnin 91547 @48.5,45.4 era
+
+step Kildar
+  when available 97194
+  accept 97194 @69.4,13.1 era
+
+step Ogunaro Wolfrunner
+  when onquest 97194
+  turnin 97194 @69.4,12.2 era
+
+step Travel to Un'Goro Crater (1/2)
+  zone map 1454
+  when available 92020
+  tip The way to Un'Goro Crater: fly to Marshal's Refuge, then walk south-west into Un'Goro Crater.
+  goto 45.3,63.8 era "Orgrimmar flight master"
+  fly "Marshal's Refuge"
+
+step Travel to Un'Goro Crater (2/2)
+  zone map 1449
+  when available 92020
+  goto 43.9,7.2 era "Walk south-west into Un'Goro Crater"
+
+step Hol'anyee Marshal
+  zone map 1449
+  when available 92020
+  accept 92020 @43.9,7.2 era
+
+step Travel to Thousand Needles (1/2)
+  zone map 1449
+  when available 92102
+  tip The way to Thousand Needles: fly to Freewind Post, then walk north-east into Thousand Needles.
+  goto 45.3,6.0 era "Marshal's Refuge flight master"
+  fly "Freewind Post"
+
+step Travel to Thousand Needles (2/2)
+  zone map 1441
+  when available 92102
+  goto 31.9,24.4 era "Walk north-east into Thousand Needles"
+
+step Veteran of the Third War
+  zone map 1441
+  when available 92102
+  accept 92102 @31.9,24.4 era
+
+step Travel to Winterspring (1/2)
+  zone map 1441
+  when available 92859
+  tip The way to Winterspring: fly to Everlook, then walk north into Winterspring.
+  goto 45.0,49.1 era "Freewind Post flight master"
+  fly "Everlook"
+
+step Travel to Winterspring (2/2)
+  zone map 1452
+  when available 92859
+  goto 60.8,37.8 era "Walk north into Winterspring"
+
+step Evie Whirlbrew
+  zone map 1452
+  when available 92859
+  accept 92859 @60.8,37.8 era
+
+step Innkeeper Vizzie
+  when available 93406
+  accept 93406 @61.4,38.8 era
+
+step Innkeeper Vizzie
+  when available 93269
+  accept 93269 @61.4,38.8 era
+
+step Umaron Stragarelm
+  when available 97490
+  accept 97490 @61.9,38.2 era
+
+step Hailspite Frostmoss
+  tip Hailspite Frostmoss is elite: grouping up is advised.
+  collect 278091 quest 97490.1 optional group 3
+
+step Innkeeper Vizzie
+  when onquest 93406
+  collect 258323 quest 93406.1
+  turnin 93406 @61.4,38.8 era
+
+step Umaron Stragarelm
+  when complete 97490
+  turnin 97490 @61.9,38.2 era
+
+step Winterspring Owl Feather
+  collect 281242 x5 quest 92859.2
+
+step Chillwind Chimaera Fur
+  collect 281241 quest 92859.1
+
+step Evie Whirlbrew
+  when available 98462
+  accept 98462 @60.8,37.8 era
+
+step Evie Whirlbrew
+  when onquest 92859
+  turnin 92859 @60.8,37.8 era
+
+step Winterspring Owl Feather
+  collect 281242 x5 quest 98462.2
+
+step Chillwind Chimaera Fur
+  collect 281241 x5 quest 98462.1
+
+step Evie Whirlbrew
+  when onquest 98462
+  turnin 98462 @60.8,37.8 era
+
+step Travel to Feralas (1/2)
+  zone map 1452
+  when available 92878
+  tip The way to Feralas: fly to Camp Mojache, then walk south-west into Feralas.
+  goto 60.5,36.3 era "Everlook flight master"
+  fly "Camp Mojache"
+
+step Travel to Feralas (2/2)
+  zone map 1444
+  when available 92878
+  goto 74.9,44 era "Walk south-west into Feralas"
+
+step Blaise Montgomery
+  zone map 1444
+  when available 92878
+  accept 92878 @74.9,44 era
+
+step Namida's Hoof
+  tip Namida's Hoof is elite: grouping up is advised.
+  collect 254877 quest 92878.1 optional group 3
+
+step Blaise Montgomery
+  when complete 92878
+  turnin 92878 @74.9,44 era
+
+step Travel to Desolace (1/2)
+  zone map 1444
+  when available 93465
+  tip The way to Desolace: fly to Shadowprey Village, then walk north-west into Desolace.
+  goto 75.4,44.3 era "Camp Mojache flight master"
+  fly "Shadowprey Village"
+
+step Travel to Desolace (2/2)
+  zone map 1443
+  when available 93465
+  goto 38.9,27.2 era "Walk north-west into Desolace"
+
+step Azore Aldamort
+  zone map 1443
+  when available 93465
+  accept 93465 @38.9,27.2 era
+
+step Umarak
+  when available 96222
+  accept 96222 @43.5,79 era
+
+step Maraudine Key Fragment
+  tip Maraudine Key Fragment is elite: grouping up is advised.
+  collect 6077 x1 quest 96222.1 @29.6,52 era optional group 3
+
+step Umarak
+  when complete 96222
+  turnin 96222 @43.5,79 era
+
+step Gimashi's Findings
+  collect 258774 quest 93465.1
+
+step Travel to Tanaris (1/2)
+  zone map 1443
+  when available 95383
+  tip The way to Tanaris: fly to Gadgetzan, then walk south-east into Tanaris.
+  goto 21.6,74.0 era "Shadowprey Village flight master"
+  fly "Gadgetzan"
+
+step Travel to Tanaris (2/2)
+  zone map 1446
+  when available 95383
+  goto 67.6,23.1 era "Walk south-east into Tanaris"
+
+step Wharfmaster Steamfizzle
+  zone map 1446
+  when available 95383
+  accept 95383 @67.6,23.1 era
+
+step Tazzik
+  when available 95312
+  accept 95312 @67.3,24 era
+
+step Tazzik
+  when onquest 95383
+  turnin 95383 @67.3,24 era
+
+step Fizbuz Mithril
+  when available 95321
+  accept 95321 @51.6,27.4 era
+
+step Quinn
+  when available 97534
+  accept 97534 @51.1,27.9 era
+
+step Fizbuz Mithril
+  when onquest 95312
+  turnin 95312 @51.6,27.4 era
+
+step Desert Debris
+  tip Desert Debris: the data does not say where it comes from; the place is where players found it.
+  collect 278191 x7 quest 97534.1 @53,31.1 optional
+
+step Quinn
+  when complete 97534
+  turnin 97534 @51.1,27.9 era
+
+step Odd Totem
+  when available 95753
+  accept 95753 @43,41.3 era
+
+step Reach Old Totem
+  complete 95753
+
+step Odd Totem
+  when onquest 95753
+  turnin 95753 @45.7,37.7 era
+
+step Tazzik
+  when available 95472
+  accept 95472 @67.3,24 era
+
+step Tazzik
+  talk 260857 quest 95321.1 @67.3,24 era
+
+step Tazzik
+  when onquest 95321
+  turnin 95321 @67.3,24 era
+
+step Travel to The Barrens (1/2)
+  zone map 1446
+  when available 96339
+  tip The way to The Barrens: fly to Ratchet, then walk north into The Barrens.
+  goto 51.6,25.5 era "Gadgetzan flight master"
+  fly "Ratchet"
+
+step Travel to The Barrens (2/2)
+  zone map 1413
+  when available 96339
+  goto 62,39.4 era "Walk north into The Barrens"
+
+step Innkeeper Wiley
+  zone map 1413
+  when available 96339
+  accept 96339 @62,39.4 era
+
+step Innkeeper Wiley
+  when onquest 96339
+  turnin 96339 @62,39.4 era
+
+step Krak
+  when available 98192
+  accept 98192 @54.4,69.9 era
+
+step Intact Raptor Hide
+  collect 279601 x8 quest 98192.1
+
+step Krak
+  when onquest 98192
+  turnin 98192 @54.4,69.9 era
+
+step Travel to Mulgore (1/2)
+  zone map 1413
+  when available 96982
+  tip The way to Mulgore: walk to Mulgore, then walk west into Mulgore.
+  goto 41.9,58.6 era "Walk to Mulgore"
+
+step Travel to Mulgore (2/2)
+  zone map 1412
+  when available 96982
+  goto 46.6,62.1 "Walk west into Mulgore"
+
+step Harb Clawhoof
+  zone map 1412
+  when available 96982
+  accept 96982 @46.6,62.1
+
+step Grey Riding Kodo
+  talk 267226 quest 96982.1 @46.9,62
+  talk 267227 quest 96982.2 @46.8,62
+  talk 267216 quest 96982.3 @46.9,62
+
+step Harb Clawhoof
+  when onquest 96982
+  turnin 96982 @46.6,62.1
+
+step Nuara Tremorhoof
+  when available 98477
+  accept 98477 @33.5,22.7
+
+step Oura Stormspinner
+  when available 99196
+  accept 99196 @34.2,22.4
+
+step Oura Stormspinner
+  when available 99197
+  accept 99197 @34.2,22.4
+
+step Oura Stormspinner
+  when available 99198
+  accept 99198 @34.2,22.4
+
+step Silk Cloth
+  collect 4306 quest 99197.1
+  collect 4338 quest 99198.1
+
+step Oura Stormspinner
+  when onquest 99197
+  turnin 99197 @34.2,22.4
+
+step Oura Stormspinner
+  when onquest 99198
+  turnin 99198 @34.2,22.4
+
+step Travel to Azshara (1/3)
+  zone map 1412
+  when onquest 91735
+  tip The way to Azshara: walk to Thunder Bluff, then fly to Valormok, then walk north-east into Azshara.
+  goto 39.0,19.1 era "Walk to Thunder Bluff"
+
+step Travel to Azshara (2/3)
+  zone map 1456
+  when onquest 91735
+  goto 46.6,49.9 era "Thunder Bluff flight master"
+  fly "Valormok"
+
+step Travel to Azshara (3/3)
+  zone map 1447
+  when onquest 91735
+  goto 22.6,51.4 era "Walk north-east into Azshara"
+
+step Jediga
+  zone map 1447
+  when onquest 91735
+  turnin 91735 @22.6,51.4 era
+
+step Mote of Unstable Magic
+  collect 274964 x10 quest 98477.1
+
+step Travel to Desolace (1/3)
+  zone map 1447
+  when available 93678
+  tip The way to Desolace: fly to Sun Rock Retreat, then walk to Desolace, then walk south-west into Desolace.
+  goto 21.9,49.7 era "Valormok flight master"
+  fly "Sun Rock Retreat"
+
+step Travel to Desolace (2/3)
+  zone map 1442
+  when available 93678
+  goto 30.2,75.6 era "Walk to Desolace"
+
+step Travel to Desolace (3/3)
+  zone map 1443
+  when available 93678
+  goto 38.9,27.2 era "Walk south-west into Desolace"
+
+step Azore Aldamort
+  zone map 1443
+  when available 93678
+  accept 93678 @38.9,27.2 era
+
+step Azore Aldamort
+  when onquest 93465
+  turnin 93465 @38.9,27.2 era
+
+step Wool Cloth
+  collect 2592 x60 quest 99196.1
+
+step Travel to Mulgore (1/3)
+  zone map 1443
+  when onquest 98477
+  tip The way to Mulgore: fly to Thunder Bluff, then walk to Mulgore, then walk south into Mulgore.
+  goto 21.6,74.0 era "Shadowprey Village flight master"
+  fly "Thunder Bluff"
+
+step Travel to Mulgore (2/3)
+  zone map 1456
+  when onquest 98477
+  goto 51.2,31.5 era "Walk to Mulgore"
+
+step Travel to Mulgore (3/3)
+  zone map 1412
+  when onquest 98477
+  goto 33.5,22.7 "Walk south into Mulgore"
+
+step Nuara Tremorhoof
+  zone map 1412
+  when onquest 98477
+  turnin 98477 @33.5,22.7
+
+step Oura Stormspinner
+  when onquest 99196
+  turnin 99196 @34.2,22.4
+
+step Travel to Dustwallow Marsh (1/3)
+  zone map 1412
+  tip The way to Dustwallow Marsh: walk to Thunder Bluff, then fly to Brackenwall Village, then walk south-east into Dustwallow Marsh.
+  goto 39.0,19.1 era "Walk to Thunder Bluff"
+
+step Travel to Dustwallow Marsh (2/3)
+  zone map 1456
+  goto 46.6,49.9 era "Thunder Bluff flight master"
+  fly "Brackenwall Village"
+
+step Travel to Dustwallow Marsh (3/3)
+  zone map 1445
+  goto 50.2,52.7 era "Walk south-east into Dustwallow Marsh"
+
+step Deadmire's Tooth
+  zone map 1445
+  collect 5945 x1 quest 1205.1 @50.2,52.7 era
+
+step Travel to Thunder Bluff (1/2)
+  zone map 1445
+  when available 97378
+  tip The way to Thunder Bluff: fly to Thunder Bluff, then walk north-west into Thunder Bluff.
+  goto 35.6,31.8 era "Brackenwall Village flight master"
+  fly "Thunder Bluff"
+
+step Travel to Thunder Bluff (2/2)
+  zone map 1456
+  when available 97378
+  goto 61.5,80.9 era "Walk north-west into Thunder Bluff"
+
+step Melor Stonehoof
+  zone map 1456
+  when available 97378
+  accept 97378 @61.5,80.9 era
+
+step Melor Stonehoof
+  when onquest 1205
+  turnin 1205 @61.5,80.9 era
+
+step Travel to Feralas (1/2)
+  zone map 1456
+  tip The way to Feralas: fly to Camp Mojache, then walk south-west into Feralas.
+  goto 46.6,49.9 era "Thunder Bluff flight master"
+  fly "Camp Mojache"
+
+step Travel to Feralas (2/2)
+  zone map 1444
+  goto 48.3,46.5 era "Walk south-west into Feralas"
+
+step Mirrorscale's Wing
+  zone map 1444
+  collect 277972 quest 97378.1
+
+step Travel to Thunder Bluff (1/2)
+  zone map 1444
+  when onquest 97378
+  tip The way to Thunder Bluff: fly to Thunder Bluff, then walk north-east into Thunder Bluff.
+  goto 75.4,44.3 era "Camp Mojache flight master"
+  fly "Thunder Bluff"
+
+step Travel to Thunder Bluff (2/2)
+  zone map 1456
+  when onquest 97378
+  goto 61.5,80.9 era "Walk north-east into Thunder Bluff"
+
+step Melor Stonehoof
+  zone map 1456
+  when onquest 97378
+  turnin 97378 @61.5,80.9 era

@@ -1,0 +1,143 @@
+# From Craphunt's Forever Expansion (craphunt/dungeon-excavation-site-wetlands-horde), merged into Craphunt Forever 0.7.0.
+guide craphunt-forever/dungeon-excavation-site-wetlands-horde
+title Dungeon: Excavation Site: Wetlands (Horde)
+category Dungeons
+folder Craphunt · Dungeon quests
+faction Horde
+levels 26-32
+zone map 1437
+coords live
+keywords Excavation Site, Excavation Site: Wetlands, Whelgar's Excavation Site, Wetlands, Dragonmaw, Zaruk, Hammerfall, Deathstalker Agent, Borstan, Thicket Raptor Meat, Titan Relic, Bashana Runetotem, Muln Earthfury, dungeon
+why Every Horde quest of the Excavation Site: Wetlands in one run, from Hammerfall and Orgrimmar.
+
+step Borstan
+  zone map 1454
+  tip He sells meat in the Valley of Spirits.
+  accept 95697 @57.2,53.3 era
+
+step Travel to Arathi Highlands (1/3)
+  zone map 1454
+  tip The way to Arathi Highlands: walk to Durotar, then zeppelin to Undercity, then ride the elevator down, then fly to Hammerfall.
+  goto 52.5,84.4 era "Walk to Durotar"
+
+step Travel to Arathi Highlands (2/3)
+  zone map 1411
+  goto 50.8,13.5 era "Zeppelin to Undercity"
+
+step Travel to Arathi Highlands (3/3)
+  zone map 1458
+  goto 65.9,50.7 era "Ride the elevator down"
+  goto 63.1,48.3 era "Undercity flight master"
+  fly "Hammerfall"
+
+step Zaruk
+  zone map 1417
+  tip In Hammerfall.
+  accept 95663 @74.5,35.6 era
+
+step Travel to Wetlands (1/2)
+  zone map 1417
+  tip The way to Wetlands: walk to Wetlands, then walk south into Wetlands.
+  goto 45.5,89.1 era "Walk to Wetlands"
+
+step Travel to Wetlands (2/2)
+  zone map 1437
+  goto 51.4,59.2 era "Walk south into Wetlands"
+
+step Deathstalker Agent
+  zone map 1437
+  tip In the hills above the Dragonmaw camp, close to the excavation site.
+  turnin 95663 @51.4,59.2 era
+  accept 95682 @51.4,59.2 era
+
+step Excavation Site: Wetlands
+  tip A dungeon for five players of about level 26 to 32, in Whelgar's Excavation Site.
+  enter "Excavation Site: Wetlands" @47.8,56.2 era
+
+step The thickets
+  tip The Thicket raptors drop their meat.
+  collect 271100 quest 95697.1 @47.8,56.2 era group 5
+
+step Dragonmaw forces
+  tip The Dragonmaw Thaumaturgist carries the dispatch.
+  kill 275045 quest 95682.1 @47.8,56.2 era group 5
+  kill 275044 quest 95682.2 @47.8,56.2 era group 5
+  collect 284844 x1 quest 95682.3 @47.8,56.2 era group 5
+
+step Relic Guardian
+  tip He drops a Titan Relic: it starts a quest for Bashana Runetotem in Thunder Bluff.
+  collect 270866 x1 @47.8,56.2 era group 5
+  accept 95664 @50.7,61.1
+
+step Deathstalker Agent
+  when complete 95682
+  tip Outside again, in the hills above the Dragonmaw camp.
+  turnin 95682 @51.4,59.2 era
+
+step Travel to Orgrimmar (1/5)
+  zone map 1437
+  when complete 95697
+  tip The way to Orgrimmar: walk to Arathi Highlands, then fly to Undercity, then ride the elevator up, then zeppelin to Orgrimmar, then walk to Orgrimmar.
+  goto 51.1,12.0 era "Walk to Arathi Highlands"
+
+step Travel to Orgrimmar (2/5)
+  zone map 1417
+  when complete 95697
+  goto 73.1,32.6 era "Hammerfall flight master"
+  fly "Undercity"
+
+step Travel to Orgrimmar (3/5)
+  zone map 1458
+  when complete 95697
+  goto 65.9,52.0 era "Ride the elevator up"
+
+step Travel to Orgrimmar (4/5)
+  zone map 1420
+  when complete 95697
+  goto 60.7,58.9 era "Zeppelin to Orgrimmar"
+
+step Travel to Orgrimmar (5/5)
+  zone map 1411
+  when complete 95697
+  goto 45.5,12.3 era "Walk to Orgrimmar"
+
+step Borstan
+  zone map 1454
+  when complete 95697
+  turnin 95697 @57.2,53.3 era
+
+step Travel to Thunder Bluff (1/2)
+  zone map 1454
+  when onquest 95664
+  tip The way to Thunder Bluff: fly to Thunder Bluff, then walk south-west into Thunder Bluff.
+  goto 45.3,63.8 era "Orgrimmar flight master"
+  fly "Thunder Bluff"
+
+step Travel to Thunder Bluff (2/2)
+  zone map 1456
+  when onquest 95664
+  goto 71.1,34.2 era "Walk south-west into Thunder Bluff"
+
+step Bashana Runetotem
+  zone map 1456
+  when onquest 95664
+  tip On Elder Rise.
+  turnin 95664 @71.1,34.2 era
+  accept 98823 @71.1,34.2 era
+
+step Travel to Mulgore (1/2)
+  zone map 1456
+  when onquest 98823
+  tip The way to Mulgore: walk to Mulgore, then walk north-west into Mulgore.
+  goto 51.2,31.5 era "Walk to Mulgore"
+
+step Travel to Mulgore (2/2)
+  zone map 1412
+  when onquest 98823
+  goto 33.4,22.6 "Walk north-west into Mulgore"
+
+step Muln Earthfury
+  zone map 1412
+  when onquest 98823
+  tip In Thunder Bluff.
+  turnin 98823 @33.4,22.6

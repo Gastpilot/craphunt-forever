@@ -1,0 +1,103 @@
+# From Craphunt's Forever Expansion (craphunt/dungeon-alcaz-prison-horde), merged into Craphunt Forever 0.7.0.
+guide craphunt-forever/dungeon-alcaz-prison-horde
+title Dungeon: Alcaz Prison (Horde)
+category Dungeons
+folder Craphunt · Dungeon quests
+faction Horde
+levels 50-55
+zone map 1445
+coords live
+keywords Alcaz, Alcaz Island, Alcaz Prison, Kor'kron, Eitrigg, Nazeer Bloodpike, Sergeant Ulka, Commander Folkar, Varian, Ca'zass, Questioner, Mason Connery, Nazgrel, Thrall, Brackenwall, dungeon
+why Every Horde quest of Alcaz Prison in one run: the missing Kor'kron, the pick-ups, the run and the hand-ins.
+
+step Eitrigg
+  zone map 1454
+  tip In Thrall's chamber in the Valley of Wisdom.
+  accept 95283 @34.3,39.4 era
+
+step Travel to Dustwallow Marsh (1/2)
+  zone map 1454
+  tip The way to Dustwallow Marsh: fly to Brackenwall Village, then walk south into Dustwallow Marsh.
+  goto 45.3,63.8 era "Orgrimmar flight master"
+  fly "Brackenwall Village"
+
+step Travel to Dustwallow Marsh (2/2)
+  zone map 1445
+  goto 35.2,30.7 era "Walk south into Dustwallow Marsh"
+
+step Nazeer Bloodpike
+  zone map 1445
+  tip At Brackenwall Village in the west of Dustwallow Marsh.
+  turnin 95283 @35.2,30.7 era
+  accept 95284 @35.2,30.7 era
+
+step Sergeant Ulka
+  tip The Kor'kron camp on the north-east coast, across from Alcaz Island.
+  turnin 95284 @70.3,18.9 era
+  accept 95285 @70.3,18.9 era
+
+step Sergeant Ulka
+  turnin 95285 @70.3,18.9 era
+  accept 95309 @70.3,18.9 era
+  accept 96332 @70.3,18.9 era
+  accept 96334 @70.3,18.9 era
+
+step To Alcaz Prison
+  tip A dungeon for five players of level 50 to 55. Its entrance is on Alcaz Island, off the north-east coast of Dustwallow Marsh: you need to swim or come by boat.
+  enter "Alcaz Prison" @75.4,13.9 era
+
+step Prison guards
+  tip The human guards drop the bandanas, the naga their kills; their Tidemistress Ca'zass drops her head.
+  collect 274028 x8 quest 96334.1 @75.4,13.9 era group 5
+  kill 255995 quest 96332.1 @75.4,13.9 era group 5
+  kill 255373 quest 96332.2 @75.4,13.9 era group 5
+  collect 273883 x1 quest 96332.3 @75.4,13.9 era group 5
+
+step Mason Connery
+  tip Mason Connery is a prisoner inside: he gives The Man in the Iron Chains. The Questioner drops the Ornate Shackle Key; bring it back to Mason, and he hands you More Valuable Than Gold.
+  collect 274029 x1 @75.4,13.9 era optional group 5 -- Ornate Shackle Key, from the Questioner.
+
+step Commander Folkar
+  tip Find Commander Folkar inside: No Orc Left Behind ends at him, and he gives The Honor of the Kor'kron. Look for King Varian, report back to Folkar (Bad News for Folkar), and take Thrall Needs to Know.
+  turnin 95309 @75.4,13.9 era
+
+step Sergeant Ulka
+  when complete 96332
+  turnin 96332 @70.3,18.9 era
+
+step Travel to Orgrimmar (1/2)
+  zone map 1445
+  when onquest 95483 96334
+  tip The way to Orgrimmar: fly to Orgrimmar, then walk north into Orgrimmar.
+  goto 35.6,31.8 era "Brackenwall Village flight master"
+  fly "Orgrimmar"
+
+step Travel to Orgrimmar (2/2)
+  zone map 1454
+  when onquest 95483 96334
+  goto 31.7,37.8 era "Walk north into Orgrimmar"
+
+step Thrall
+  zone map 1454
+  when onquest 95483 96334
+  tip Eitrigg stands beside Thrall.
+  turnin 95483 @31.7,37.8 era
+  turnin 96334 @34.3,39.4 era
+
+step Connery's Trunk
+  zone map 1436
+  when onquest 96337
+  tip Mason's note leads to his hidden trunk in Westfall, deep in Alliance land.
+  turnin 96337 @43.4,67.9 era
+
+step Nazgrel
+  zone map 1454
+  when available 96376
+  tip In the Valley of Wisdom. The Document Box came out of Connery's trunk.
+  accept 96376 @32.3,35.8 era
+  turnin 96376 @32.3,35.8 era
+
+step Nazgrel
+  zone map 1445
+  when available 96376
+  collect 274041 quest 96376.1 @75.4,13.9

@@ -1,0 +1,165 @@
+# From Craphunt's Forever Expansion (craphunt/dungeon-ruins-of-lordaeron-horde), merged into Craphunt Forever 0.7.0.
+guide craphunt-forever/dungeon-ruins-of-lordaeron-horde
+title Dungeon: Ruins of Lordaeron (Horde)
+category Dungeons
+folder Craphunt · Dungeon quests
+faction Horde
+levels 15-22
+zone map 1420
+coords live
+keywords Ruins of Lordaeron, Lordaeron, Undercity, Brill, Rath'mael, Witherfang, The Baron, Edward Heartweaver, Tabitha Heartweaver, Morbin Lightbane, Deathguard Kristof, Theodore Griffs, Faranell, Crest of Lordaeron, Unending Torment, dungeon
+why Every Horde quest of the Ruins of Lordaeron in one run, with Faranell's Unending Torment after it.
+
+step Tabitha Heartweaver
+  zone map 1421
+  tip At the Sepulcher.
+  accept 92401 @44.5,43 era
+
+step Travel to Tirisfal Glades (1/3)
+  zone map 1421
+  when available 92422
+  tip The way to Tirisfal Glades: fly to Undercity, then ride the elevator up, then walk north-east into Tirisfal Glades.
+  goto 45.6,42.4 era "The Sepulcher flight master"
+  fly "Undercity"
+
+step Travel to Tirisfal Glades (2/3)
+  zone map 1458
+  when available 92422
+  goto 65.9,52.0 era "Ride the elevator up"
+
+step Travel to Tirisfal Glades (3/3)
+  zone map 1420
+  when available 92422
+  goto 65.2,60.2 era "Walk north-east into Tirisfal Glades"
+
+step Deathguard Kristof
+  zone map 1420
+  when available 92422
+  tip In Brill. He gives this once Deathguard Linnea's Rear Guard Patrol is done.
+  accept 92422 @65.2,60.2 era
+
+step Travel to Undercity
+  zone map 1458
+  tip The way to Undercity: ride the elevator down.
+  goto 65.9,50.7 era "Ride the elevator down"
+
+step Morbin Lightbane
+  zone map 1458
+  accept 92421 @58.1,89.5 era
+
+step Theodore Griffs
+  when available 95216
+  tip In the Apothecarium. He gives this after A Recipe For Death.
+  accept 95216 @46.3,71.9 era
+
+step Ruins of Lordaeron
+  zone map 1420
+  tip A dungeon for five players of level 15 to 22, in the ruins above the Undercity.
+  enter "Ruins of Lordaeron" @63.2,67.5 era
+
+step The ruins
+  tip The skeletons, cadavers and ghouls drop the Intact Limbs. Look into what became of Edward Heartweaver as you go. A Crest of Lordaeron lies in the ruins: it starts a quest for Oran Snakewrithe.
+  collect 268580 x25 quest 92421.1 @63.2,67.5 era group 5
+  complete 92401
+  collect 275521 x1 @63.2,67.5 era optional group 5
+
+step Rath'mael
+  when onquest 92422
+  kill 250657 quest 92422.1 @63.2,67.5 era group 5
+
+step Witherfang
+  when onquest 95216
+  collect 275443 x1 quest 95216.1 @63.2,67.5 era group 5
+
+step The Baron
+  tip The Baron drops the Abominable Head: it starts Unending Torment for Master Apothecary Faranell.
+  collect 280438 x1 @63.2,67.5 era optional group 5
+
+step Crest of Lordaeron
+  when has 275521
+  tip Open the crest from your bags to take its quest.
+  accept 95204 @63.2,67.5
+
+step Abominable Head
+  when has 280438
+  tip Open the head from your bags to take its quest.
+  accept 97288 @63.2,67.5
+
+step Deathguard Kristof
+  when complete 92422
+  tip In Brill.
+  turnin 92422 @65.2,60.2 era
+
+step Travel to Undercity
+  zone map 1458
+  when complete 92421
+  tip The way to Undercity: ride the elevator down.
+  goto 65.9,50.7 era "Ride the elevator down"
+
+step Morbin Lightbane
+  zone map 1458
+  when complete 92421
+  turnin 92421 @58.1,89.5 era
+
+step Theodore Griffs
+  when complete 95216
+  turnin 95216 @46.3,71.9 era
+
+step Oran Snakewrithe
+  when onquest 95204
+  turnin 95204 @73.1,32.9 era
+
+step Master Apothecary Faranell
+  when onquest 97288
+  tip In the Apothecarium.
+  turnin 97288 @48.8,69.3 era
+  accept 97289 @48.8,69.3 era
+
+step Unfinished Abomination
+  when onquest 97289
+  turnin 97289 @45.9,61.7 era
+  accept 97290 @45.9,61.7 era
+
+step Master Apothecary Faranell
+  when onquest 97290
+  turnin 97290 @48.8,69.3 era
+  accept 97291 @48.8,69.3 era
+
+step Ingredients
+  when onquest 97291
+  tip Buy the Toxic Skullcap from Tawny Grisette in the Trade Quarter and the Essence of Agony from the poison vendor Ezekiel Graves in the Rogues' Quarter; the Blisterweed grows near the herbalism trainer.
+  collect 281246 x1 quest 97291.1 @65.2,49.8 era -- from Tawny Grisette
+  collect 281300 quest 97291.2 @54,49.3 era
+  collect 8923 quest 97291.3 @75.2,51.2 era -- from Ezekiel Graves
+
+step Master Apothecary Faranell
+  when complete 97291
+  turnin 97291 @48.8,69.3 era
+  accept 97292 @48.8,69.3 era
+
+step Othmar's body
+  when onquest 97292
+  tip Inject the Hissing Serum into the system above Othmar's body.
+  complete 97292
+
+step Master Apothecary Faranell
+  when complete 97292
+  turnin 97292 @48.8,69.3 era
+
+step Travel to Silverpine Forest (1/2)
+  zone map 1458
+  when complete 92401
+  tip The way to Silverpine Forest: fly to The Sepulcher, then walk south-west into Silverpine Forest.
+  goto 63.1,48.3 era "Undercity flight master"
+  fly "The Sepulcher"
+
+step Travel to Silverpine Forest (2/2)
+  zone map 1421
+  when complete 92401
+  goto 44.5,43 era "Walk south-west into Silverpine Forest"
+
+step Tabitha Heartweaver
+  zone map 1421
+  when complete 92401
+  tip At the Sepulcher.
+  turnin 92401 @44.5,43 era

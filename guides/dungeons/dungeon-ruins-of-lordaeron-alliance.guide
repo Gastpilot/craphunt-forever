@@ -1,0 +1,85 @@
+# From Craphunt's Forever Expansion (craphunt/dungeon-ruins-of-lordaeron-alliance), merged into Craphunt Forever 0.7.0.
+guide craphunt-forever/dungeon-ruins-of-lordaeron-alliance
+title Dungeon: Ruins of Lordaeron (Alliance)
+category Dungeons
+folder Craphunt · Dungeon quests
+faction Alliance
+levels 15-22
+zone map 1453
+coords live
+keywords Ruins of Lordaeron, Lordaeron, Captain Truman, The Baron, Bloodied Insignia, Crest of Lordaeron, Edward Heartweaver, Blood-Stained Parchment, Orphan Matron Nightingale, Avette Fellwood, General Marcus Jonathan, Lady Dena Kennedy, dungeon
+why The Alliance's quests from the Ruins of Lordaeron: all of them start inside, and their hand-ins are in Stormwind and Duskwood.
+
+step Ruins of Lordaeron
+  zone map 1420
+  tip A dungeon for five players of level 15 to 22, in the Horde's capital: queue for it in the Group Finder.
+  enter "Ruins of Lordaeron" @63.2,67.5 era
+
+step Captain Truman
+  tip He stands inside the ruins and wants the Baron's head.
+  accept 95250 @63.2,67.5 era
+
+step Bloodied Insignia
+  tip The skeletons, ghouls and cadavers drop Bloodied Insignias: the first one you loot starts the quest.
+  collect 268535 x1 @63.2,67.5 era group 5
+  accept 95195 @63.2,67.5
+
+step The ruins
+  tip Keep looting insignias. Pick up the Crest of Lordaeron and anything of Edward Heartweaver's you find: both start quests (accept them from your bags).
+  collect 268540 x10 quest 95195.1 @63.2,67.5 era group 5
+  collect 268579 x1 @63.2,67.5 era optional group 5
+  collect 251270 x1 @63.2,67.5 era optional group 5
+
+step The Baron
+  collect 268518 x1 quest 95250.1 @63.2,67.5 era group 5
+
+step Captain Truman
+  tip Back to him before you leave the dungeon.
+  turnin 95250 @63.2,67.5 era
+
+step Travel to Stormwind City (1/2)
+  zone map 1422
+  when complete 95195
+  tip The way to Stormwind City: fly to Stormwind, then walk south into Stormwind City.
+  goto 43.0,85.0 era "Chillwind Camp flight master"
+  fly "Stormwind"
+
+step Travel to Stormwind City (2/2)
+  zone map 1453
+  when complete 95195
+  goto 69.2,82.7 "Walk south into Stormwind City"
+
+step General Marcus Jonathan
+  zone map 1453
+  when complete 95195
+  tip By the city gates.
+  turnin 95195 @69.2,82.7
+
+step Crest of Lordaeron
+  zone map 1420
+  when has 268579
+  tip Open the crest from your bags to take its quest.
+  accept 95189 @63.2,67.5
+
+step Lady Dena Kennedy
+  zone map 1453
+  when onquest 95189
+  turnin 95189 @70.2,29.9
+
+step Blood-Stained Parchment
+  zone map 1420
+  when has 251270
+  tip Open the parchment from your bags to take its quest.
+  accept 92415 @63.2,67.5
+
+step Orphan Matron Nightingale
+  zone map 1453
+  when onquest 92415
+  turnin 92415 @56.3,54
+  accept 95161 @56.3,54
+
+step Avette Fellwood
+  zone map 1431
+  when onquest 95161
+  tip In Darkshire.
+  turnin 95161 @73,44.4 era

@@ -1,0 +1,431 @@
+# Onyxia's Lair attunement, Horde: Warlord's Command to Blood of the Black Dragon Champion. Chain and places
+# from Forever's quest data; Forever keeps the attunement (data/codex/attunements.json).
+guide craphunt-forever/onyxia-horde
+title Onyxia attunement (Horde)
+category Dungeons
+folder Craphunt · Keys and attunements
+faction Horde
+levels 55-60
+zone map 1418
+coords live
+keywords onyxia, attunement, drakefire amulet, goretooth, thrall, rexxar, myranda, emberstrife, test of skulls, drakkisath
+collects 16309
+reward item 16309
+why Every raider entering Onyxia's Lair carries the Drakefire Amulet: this is the Horde chain for it.
+pitch The whole Horde chain to the Drakefire Amulet.
+pro One guide from Kargath to Rexxar
+con Needs Blackrock Spire groups and four elite dragons
+
+step Blood and Thunder
+  tip Kargath in the Badlands. If you already carry the Drakefire Amulet, this guide is done. In Forever Goretooth first offers Blood and Thunder: accept it and talk to him to finish it. Only then does he offer Warlord's Command (talk to him again if it does not show).
+  accept 98325
+  turnin 98325
+
+step Warlord Goretooth
+  accept 4903
+
+step Travel to Searing Gorge (1/2)
+  zone map 1418
+  tip The way to Searing Gorge: fly to Thorium Point, then walk south-west into Searing Gorge.
+  goto 4.1,44.9 era "Kargath flight master"
+  fly "Thorium Point"
+
+step Travel to Searing Gorge (2/2)
+  zone map 1427
+  goto 34.8,85.3 era "Walk south-west into Searing Gorge"
+
+step Lower Blackrock Spire
+  zone map 1427
+  tip Overlord Wyrmthalak, Highlord Omokk and War Master Voone are bosses of Lower Blackrock Spire; the Important Blackrock Documents lie inside too.
+  kill 9568 quest 4903.1 @34.8,85.3 era group 5
+  kill 9196 quest 4903.2 @34.8,85.3 era group 5
+  kill 9237 quest 4903.3 @34.8,85.3 era group 5
+  collect 12562 quest 4903.4 @34.8,85.3 era group 5
+
+step Travel to Badlands (1/2)
+  zone map 1427
+  tip The way to Badlands: fly to Kargath, then walk north-east into Badlands.
+  goto 34.8,30.6 era "Thorium Point flight master"
+  fly "Kargath"
+
+step Travel to Badlands (2/2)
+  zone map 1418
+  goto 5.8,47.5 era "Walk north-east into Badlands"
+
+step Warlord Goretooth
+  zone map 1418
+  turnin 4903
+  accept 4941
+
+step Travel to Orgrimmar (1/3)
+  zone map 1418
+  tip The way to Orgrimmar: fly to Grom'gol, then zeppelin to Orgrimmar, then walk to Orgrimmar.
+  goto 4.1,44.9 era "Kargath flight master"
+  fly "Grom'gol"
+
+step Travel to Orgrimmar (2/3)
+  zone map 1434
+  goto 31.4,29.9 era "Zeppelin to Orgrimmar"
+
+step Travel to Orgrimmar (3/3)
+  zone map 1411
+  goto 45.5,12.3 era "Walk to Orgrimmar"
+
+step Thrall
+  zone map 1454
+  tip Grommash Hold in Orgrimmar.
+  complete 4941
+  turnin 4941
+  accept 4974
+
+step Travel to Searing Gorge (1/3)
+  zone map 1454
+  tip The way to Searing Gorge: walk to Durotar, then zeppelin to Grom'gol, then fly to Thorium Point.
+  goto 52.5,84.4 era "Walk to Durotar"
+
+step Travel to Searing Gorge (2/3)
+  zone map 1411
+  goto 50.7,12.9 era "Zeppelin to Grom'gol"
+
+step Travel to Searing Gorge (3/3)
+  zone map 1434
+  goto 32.5,29.3 era "Grom'gol flight master"
+  fly "Thorium Point"
+
+step Rend Blackhand
+  zone map 1427
+  tip Warchief Rend Blackhand in Upper Blackrock Spire.
+  collect 12630 quest 4974.1 @34.8,85.3 era group 10
+
+step Travel to Orgrimmar (1/3)
+  zone map 1427
+  tip The way to Orgrimmar: fly to Grom'gol, then zeppelin to Orgrimmar, then walk to Orgrimmar.
+  goto 34.8,30.6 era "Thorium Point flight master"
+  fly "Grom'gol"
+
+step Travel to Orgrimmar (2/3)
+  zone map 1434
+  goto 31.4,29.9 era "Zeppelin to Orgrimmar"
+
+step Travel to Orgrimmar (3/3)
+  zone map 1411
+  goto 45.5,12.3 era "Walk to Orgrimmar"
+
+step Thrall
+  zone map 1454
+  turnin 4974
+  accept 6566
+  complete 6566
+
+step The Champion of the Horde
+  turnin 6566
+  accept 6567
+
+step Travel to Desolace (1/3)
+  zone map 1454
+  tip The way to Desolace: fly to Sun Rock Retreat, then walk to Desolace, then walk west into Desolace.
+  goto 45.3,63.8 era "Orgrimmar flight master"
+  fly "Sun Rock Retreat"
+
+step Travel to Desolace (2/3)
+  zone map 1442
+  goto 30.2,75.6 era "Walk to Desolace"
+
+step Travel to Desolace (3/3)
+  zone map 1443
+  goto 54,2 era "Walk west into Desolace"
+
+step Rexxar
+  zone map 1443
+  tip Rexxar walks the road through northern Desolace.
+  turnin 6567
+  accept 6568
+
+step Travel to Western Plaguelands (1/5)
+  zone map 1443
+  tip The way to Western Plaguelands: walk to Stonetalon Mountains, then fly to Orgrimmar, then walk to Durotar, then zeppelin to Undercity, then walk to Western Plaguelands.
+  goto 54.0,2.0 era "Walk to Stonetalon Mountains"
+
+step Travel to Western Plaguelands (2/5)
+  zone map 1442
+  goto 45.2,59.9 era "Sun Rock Retreat flight master"
+  fly "Orgrimmar"
+
+step Travel to Western Plaguelands (3/5)
+  zone map 1454
+  goto 52.5,84.4 era "Walk to Durotar"
+
+step Travel to Western Plaguelands (4/5)
+  zone map 1411
+  goto 50.8,13.5 era "Zeppelin to Undercity"
+
+step Travel to Western Plaguelands (5/5)
+  zone map 1420
+  goto 84.1,70.5 era "Walk to Western Plaguelands"
+
+step Myranda the Hag
+  zone map 1422
+  tip Myranda the Hag lives in the south of the Western Plaguelands.
+  turnin 6568
+  accept 6569
+
+step Travel to Searing Gorge (1/3)
+  zone map 1422
+  tip The way to Searing Gorge: walk to Alterac Mountains, then fly to Thorium Point, then walk south into Searing Gorge.
+  goto 44.1,86.2 era "Walk to Alterac Mountains"
+
+step Travel to Searing Gorge (2/3)
+  zone map 1424
+  goto 60.2,18.8 era "Tarren Mill flight master"
+  fly "Thorium Point"
+
+step Travel to Searing Gorge (3/3)
+  zone map 1427
+  goto 34.8,85.3 era "Walk south into Searing Gorge"
+
+step Black Dragonspawn Eyes
+  zone map 1427
+  tip The Rage Talon dragonspawn of Blackrock Spire drop the eyes.
+  collect 16786 x20 quest 6569.1 @34.8,85.3 era group 5
+
+step Travel to Western Plaguelands (1/3)
+  zone map 1427
+  tip The way to Western Plaguelands: fly to Tarren Mill, then walk to Western Plaguelands, then walk north into Western Plaguelands.
+  goto 34.8,30.6 era "Thorium Point flight master"
+  fly "Tarren Mill"
+
+step Travel to Western Plaguelands (2/3)
+  zone map 1416
+  goto 80.7,36.4 era "Walk to Western Plaguelands"
+
+step Travel to Western Plaguelands (3/3)
+  zone map 1422
+  goto 50.8,77.8 era "Walk north into Western Plaguelands"
+
+step Myranda the Hag
+  zone map 1422
+  turnin 6569
+  accept 6570
+
+step Travel to Dustwallow Marsh (1/4)
+  zone map 1422
+  tip The way to Dustwallow Marsh: walk to Tirisfal Glades, then zeppelin to Orgrimmar, then walk to Orgrimmar, then fly to Brackenwall Village.
+  goto 28.6,57.5 era "Walk to Tirisfal Glades"
+
+step Travel to Dustwallow Marsh (2/4)
+  zone map 1420
+  goto 60.7,58.9 era "Zeppelin to Orgrimmar"
+
+step Travel to Dustwallow Marsh (3/4)
+  zone map 1411
+  goto 45.5,12.3 era "Walk to Orgrimmar"
+
+step Travel to Dustwallow Marsh (4/4)
+  zone map 1454
+  goto 45.3,63.8 era "Orgrimmar flight master"
+  fly "Brackenwall Village"
+
+step Emberstrife
+  zone map 1445
+  tip Emberstrife lies in his den in southern Dustwallow Marsh.
+  turnin 6570
+  accept 6582
+  accept 6583
+  accept 6584
+
+step Travel to Winterspring (1/2)
+  zone map 1445
+  tip The way to Winterspring: fly to Everlook, then walk north into Winterspring.
+  goto 35.6,31.8 era "Brackenwall Village flight master"
+  fly "Everlook"
+
+step Travel to Winterspring (2/2)
+  zone map 1452
+  goto 52.7,55.9 era "Walk north into Winterspring"
+
+step Scryer
+  zone map 1452
+  tip Scryer is an elite in Winterspring. Grouping up is advised.
+  collect 16869 quest 6582.1 group 5
+
+step Travel to Swamp of Sorrows (1/4)
+  zone map 1452
+  tip The way to Swamp of Sorrows: fly to Orgrimmar, then walk to Durotar, then zeppelin to Grom'gol, then fly to Stonard.
+  goto 60.5,36.3 era "Everlook flight master"
+  fly "Orgrimmar"
+
+step Travel to Swamp of Sorrows (2/4)
+  zone map 1454
+  goto 52.5,84.4 era "Walk to Durotar"
+
+step Travel to Swamp of Sorrows (3/4)
+  zone map 1411
+  goto 50.7,12.9 era "Zeppelin to Grom'gol"
+
+step Travel to Swamp of Sorrows (4/4)
+  zone map 1434
+  goto 32.5,29.3 era "Grom'gol flight master"
+  fly "Stonard"
+
+step Somnus
+  zone map 1435
+  tip An elite green dragon in the Swamp of Sorrows. Grouping up is advised.
+  collect 16870 quest 6583.1 group 5
+
+step Travel to Tanaris
+  zone map 2548
+  tip The way to Tanaris: walk to Riverglades, then boat to Steamwheedle Port.
+  goto 79.5,52.7 "Boat to Steamwheedle Port"
+
+step Chronalis
+  zone map 1446
+  tip An elite bronze dragon at the Caverns of Time in Tanaris. Grouping up is advised.
+  collect 16871 quest 6584.1 group 5
+
+step Travel to Dustwallow Marsh (1/2)
+  zone map 1446
+  tip The way to Dustwallow Marsh: fly to Brackenwall Village, then walk north into Dustwallow Marsh.
+  goto 51.6,25.5 era "Gadgetzan flight master"
+  fly "Brackenwall Village"
+
+step Travel to Dustwallow Marsh (2/2)
+  zone map 1445
+  goto 56.7,87.7 era "Walk north into Dustwallow Marsh"
+
+step Emberstrife
+  zone map 1445
+  turnin 6582
+  turnin 6583
+  turnin 6584
+  accept 6585
+
+step Travel to Wetlands (1/5)
+  zone map 1445
+  tip The way to Wetlands: fly to Orgrimmar, then walk to Durotar, then zeppelin to Undercity, then ride the elevator down, then fly to Hammerfall, then walk to Wetlands.
+  goto 35.6,31.8 era "Brackenwall Village flight master"
+  fly "Orgrimmar"
+
+step Travel to Wetlands (2/5)
+  zone map 1454
+  goto 52.5,84.4 era "Walk to Durotar"
+
+step Travel to Wetlands (3/5)
+  zone map 1411
+  goto 50.8,13.5 era "Zeppelin to Undercity"
+
+step Travel to Wetlands (4/5)
+  zone map 1458
+  goto 65.9,50.7 era "Ride the elevator down"
+  goto 63.1,48.3 era "Undercity flight master"
+  fly "Hammerfall"
+
+step Travel to Wetlands (5/5)
+  zone map 1417
+  goto 45.5,89.1 era "Walk to Wetlands"
+
+step Axtroz
+  zone map 1437
+  tip An elite red dragon in the Wetlands. Grouping up is advised.
+  collect 16872 quest 6585.1 group 5
+
+step Travel to Dustwallow Marsh (1/6)
+  zone map 1437
+  tip The way to Dustwallow Marsh: walk to Arathi Highlands, then fly to Undercity, then ride the elevator up, then zeppelin to Orgrimmar, then walk to Orgrimmar, then fly to Brackenwall Village.
+  goto 51.1,12.0 era "Walk to Arathi Highlands"
+
+step Travel to Dustwallow Marsh (2/6)
+  zone map 1417
+  goto 73.1,32.6 era "Hammerfall flight master"
+  fly "Undercity"
+
+step Travel to Dustwallow Marsh (3/6)
+  zone map 1458
+  goto 65.9,52.0 era "Ride the elevator up"
+
+step Travel to Dustwallow Marsh (4/6)
+  zone map 1420
+  goto 60.7,58.9 era "Zeppelin to Orgrimmar"
+
+step Travel to Dustwallow Marsh (5/6)
+  zone map 1411
+  goto 45.5,12.3 era "Walk to Orgrimmar"
+
+step Travel to Dustwallow Marsh (6/6)
+  zone map 1454
+  goto 45.3,63.8 era "Orgrimmar flight master"
+  fly "Brackenwall Village"
+
+step Emberstrife
+  zone map 1445
+  turnin 6585
+  accept 6601
+
+step Travel to Desolace (1/3)
+  zone map 1445
+  tip The way to Desolace: fly to Sun Rock Retreat, then walk to Desolace, then walk north-west into Desolace.
+  goto 35.6,31.8 era "Brackenwall Village flight master"
+  fly "Sun Rock Retreat"
+
+step Travel to Desolace (2/3)
+  zone map 1442
+  goto 30.2,75.6 era "Walk to Desolace"
+
+step Travel to Desolace (3/3)
+  zone map 1443
+  goto 54,2 era "Walk north-west into Desolace"
+
+step Rexxar
+  zone map 1443
+  turnin 6601
+  accept 6602
+
+step Travel to Searing Gorge (1/4)
+  zone map 1443
+  tip The way to Searing Gorge: walk to Stonetalon Mountains, then fly to Ratchet, then boat to Booty Bay, then fly to Thorium Point.
+  goto 54.0,2.0 era "Walk to Stonetalon Mountains"
+
+step Travel to Searing Gorge (2/4)
+  zone map 1442
+  goto 45.2,59.9 era "Sun Rock Retreat flight master"
+  fly "Ratchet"
+
+step Travel to Searing Gorge (3/4)
+  zone map 1413
+  goto 63.4,38.5 era "Boat to Booty Bay"
+
+step Travel to Searing Gorge (4/4)
+  zone map 1434
+  goto 26.8,77 era "Booty Bay flight master"
+  fly "Thorium Point"
+
+step Blood of the Black Dragon Champion
+  zone map 1427
+  tip General Drakkisath, the last boss of Upper Blackrock Spire.
+  collect 16663 quest 6602.1 @34.8,85.3 era group 10
+
+step Travel to Desolace (1/5)
+  zone map 1427
+  tip The way to Desolace: fly to Grom'gol, then zeppelin to Orgrimmar, then walk to Orgrimmar, then fly to Sun Rock Retreat, then walk to Desolace.
+  goto 34.8,30.6 era "Thorium Point flight master"
+  fly "Grom'gol"
+
+step Travel to Desolace (2/5)
+  zone map 1434
+  goto 31.4,29.9 era "Zeppelin to Orgrimmar"
+
+step Travel to Desolace (3/5)
+  zone map 1411
+  goto 45.5,12.3 era "Walk to Orgrimmar"
+
+step Travel to Desolace (4/5)
+  zone map 1454
+  goto 45.3,63.8 era "Orgrimmar flight master"
+  fly "Sun Rock Retreat"
+
+step Travel to Desolace (5/5)
+  zone map 1442
+  goto 30.2,75.6 era "Walk to Desolace"
+
+step Rexxar
+  zone map 1443
+  turnin 6602

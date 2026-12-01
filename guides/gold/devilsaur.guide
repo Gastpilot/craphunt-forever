@@ -1,0 +1,27 @@
+# Devilsaur skinning in Un'Goro Crater (Devilsaur, Ironhide and Tyrant Devilsaur, level 54 elites).
+guide craphunt-forever/gold-devilsaur
+title Gold: Devilsaur Leather (Un'Goro)
+category Miscellaneous
+folder Craphunt · Gold making
+levels 58-60
+zone map 1449
+coords live
+keywords gold, farm, devilsaur, leather, skinning, un'goro
+collects 15417
+why The best open-world farm per kill: 1 to 3 Devilsaur Leather from every skin.
+pitch Skin devilsaurs in Un'Goro Crater.
+pro About 1.7 gold per kill from the skins alone
+con Elites, few spawns and lots of competition; needs Skinning
+
+step Devilsaur patrols
+  loop
+  tip The Devilsaur patrols the south and the middle of the crater, the Ironhide and Tyrant Devilsaurs the west. They are elite (level 54): Hunters and Warlocks solo them, other classes go as a pair and split the skins.
+  goto 31.2,36.4
+  goto 34.6,22.4
+  goto 50.1,60.7
+  goto 57.3,61.8
+  goto 74.2,33.0
+  kill 6498 x10 optional
+  kill 6499 optional
+  kill 6500 optional
+  collect 15417 x20 anywhere

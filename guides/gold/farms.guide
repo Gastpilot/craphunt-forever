@@ -1,0 +1,20 @@
+# Level 60 gold farms. Spots, mobs and drops ranked by ConquestCapped's level 60 gold guide (Auction House
+# prices of 15 November 2026, PvP realm; drop rates mostly from Classic Era data, so treat them as a
+# guide). Mob ids and spawn points from Forever's NPC data.
+guide craphunt-forever/gold-farms
+title Gold farms at 60: pick a spot
+category Miscellaneous
+folder Craphunt · Gold making
+levels 58-60
+zone map 1434
+coords live
+keywords gold, farm, devilsaur, frostsaber, essence, elemental, runecloth, felcloth, skinning
+why No experience turns into gold at 60 in Forever: these spots pay the most per kill.
+pitch Pick one of four open-world gold farms.
+pro Ranked by what one kill is worth
+con Prices move: check the Auction House first
+next craphunt-forever/gold-devilsaur, craphunt-forever/gold-frostsabers, craphunt-forever/gold-elementals, craphunt-forever/gold-cloth
+
+step Before you farm
+  tip Check the Auction House first: in Forever prices of essences and leather moved a lot within days of launch. Skinning doubles the value of most beast farms.
+  note Pick one of the farms at the end of this guide.

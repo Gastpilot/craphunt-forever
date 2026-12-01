@@ -1,0 +1,104 @@
+# From Craphunt's Forever Expansion (craphunt/dungeon-zulfarrak-forever), merged into Craphunt Forever 0.7.0.
+guide craphunt-forever/dungeon-zulfarrak-forever
+title Dungeon: Zul'Farrak: Forever's quests
+category Dungeons
+folder Craphunt · Dungeon quests
+levels 42-48
+zone map 1446
+coords live
+keywords Zul'Farrak, Witch Doctor Zum'rah, Zum'rah's Head, The Witch Doctor's Head, Archmage Lan'dalock, Mazu'kon, dungeon
+why Forever's new Zul'Farrak quests: Witch Doctor Zum'rah's head, for Dalaran or for Mulgore.
+
+step Archmage Lan'dalock
+  zone map 1416
+  only Alliance
+  tip In Dalaran.
+  accept 96770 @15.3,73.9 era
+
+step Mazu'kon
+  zone map 1412
+  only Horde
+  tip In Thunder Bluff.
+  accept 96775 @32.5,20.7
+
+step Travel to Tanaris (1/3)
+  zone map 1424
+  only Alliance
+  tip The way to Tanaris: fly to Menethil Harbor, then boat to Theramore, then fly to Gadgetzan.
+  goto 49.4,52.1 era "Southshore flight master"
+  fly "Menethil Harbor"
+
+step Travel to Tanaris (2/3)
+  zone map 1437
+  only Alliance
+  goto 4.7,63.8 era "Boat to Theramore"
+
+step Travel to Tanaris (3/3)
+  zone map 1445
+  only Alliance
+  goto 67.5,51.2 era "Theramore flight master"
+  fly "Gadgetzan"
+
+step Zul'Farrak
+  zone map 1446
+  tip A dungeon for five players of about level 42 to 48, in north-western Tanaris.
+  enter "Zul'Farrak" @38.7,20.1 era
+
+step Witch Doctor Zum'rah
+  only Alliance
+  collect 277112 quest 96770.1 @38.7,20.1 era group 5
+
+step Witch Doctor Zum'rah
+  only Horde
+  collect 277112 quest 96775.1 @38.7,20.1 era group 5
+
+step Travel to Alterac Mountains (1/3)
+  zone map 1446
+  only Alliance
+  tip The way to Alterac Mountains: fly to Theramore, then boat to Menethil Harbor, then fly to Southshore.
+  goto 51.0,29.3 era "Gadgetzan flight master"
+  fly "Theramore"
+
+step Travel to Alterac Mountains (2/3)
+  zone map 1445
+  only Alliance
+  goto 71.7,56.7 era "Boat to Menethil Harbor"
+
+step Travel to Alterac Mountains (3/3)
+  zone map 1437
+  only Alliance
+  goto 9.5,59.7 era "Menethil Harbor flight master"
+  fly "Southshore"
+
+step Travel to Alterac Mountains
+  zone map 1416
+  only Alliance
+  tip The way to Alterac Mountains: walk north-west into Alterac Mountains.
+  goto 15.3,73.9 era "Walk north-west into Alterac Mountains"
+
+step Archmage Lan'dalock
+  zone map 1416
+  only Alliance
+  turnin 96770 @15.3,73.9 era
+
+step Travel to Mulgore (1/3)
+  zone map 1446
+  only Horde
+  tip The way to Mulgore: fly to Thunder Bluff, then walk to Mulgore, then walk north-west into Mulgore.
+  goto 51.6,25.5 era "Gadgetzan flight master"
+  fly "Thunder Bluff"
+
+step Travel to Mulgore (2/3)
+  zone map 1456
+  only Horde
+  goto 51.2,31.5 era "Walk to Mulgore"
+
+step Travel to Mulgore (3/3)
+  zone map 1412
+  only Horde
+  goto 32.5,20.7 "Walk north-west into Mulgore"
+
+step Mazu'kon
+  zone map 1412
+  only Horde
+  turnin 96775 @32.5,20.7

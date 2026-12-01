@@ -1,0 +1,285 @@
+# From Craphunt's Forever Expansion (craphunt/levelup-57-60-2-silithus-horde), merged into Craphunt Forever 0.7.0.
+guide craphunt-forever/levelup-57-60-2-silithus-horde
+title 57-60 (2/2): Azshara, Silithus, Un'Goro (Horde)
+category Leveling
+folder Craphunt · Leveling: 57-60
+faction Horde
+levels 59-60
+zone map 1451
+coords live
+keywords 57-60, 60, level 60, fast leveling, Silithus, Cenarion Hold, Azshara, Duke Hydraxis, Un'Goro, Molten Core
+why The last stretch to 60, all on Kalimdor: Duke Hydraxis's first Molten Core quest, Azshara's and Silithus's best solo quests, then a grind spot if a bar is left.
+pitch Azshara, Silithus and Un'Goro to 60.
+next craphunt-forever/key-molten-core, craphunt-forever/onyxia-horde, craphunt-forever/key-blackwing-lair
+
+step Out of Mount Hyjal
+  zone map 2482
+  when zone "Mount Hyjal"
+  tip Fly from Bluebell at the ancients' outpost in the Tainted Foothills to Everlook, not through the gorge.
+  goto 55,82.8 "Bluebell, the flight mistress"
+  fly "Everlook"
+
+step Fly to Valormok
+  zone map 1452
+  tip From Everlook's flight master to Valormok in Azshara. Duke Hydraxis waits on a small island off Azshara's east coast: from the flight point ride east and swim out. No flight path to Valormok yet? Fly to Astranaar and ride east through Ashenvale into Azshara.
+  goto 60.5,36.3 "Everlook flight master"
+  fly "Valormok"
+
+step Duke Hydraxis
+  zone map 1447
+  accept 6805 @79.3,73.7 era
+
+step Loramus Thalipedes
+  when available 3141
+  accept 3141 @60.8,66.3 era
+
+step Loramus Thalipedes
+  when onquest 3141
+  talk 7783 quest 3141.1 @60.8,66.3 era
+
+step Loramus Thalipedes
+  when onquest 3141
+  turnin 3141 @60.8,66.3 era
+
+step Loramus Thalipedes
+  when available 3508
+  accept 3508 @60.8,66.3 era
+
+step Loramus Thalipedes
+  when onquest 3508
+  turnin 3508 @60.8,66.3 era
+  accept 3509 @60.8,66.3 era
+
+step Lord Arkkoroc
+  when onquest 3509
+  turnin 3509 @77.1,42.8 era
+
+step Ag'tor Bloodfist
+  accept 3505 @22.3,51.5 era
+
+step Blood Elf Reclaimer
+  kill 6199 quest 3505.1
+  kill 6198 quest 3505.2
+
+step Find Magus Rimtori's camp
+  turnin 3505 @59.5,31.3 era
+  accept 3506 @59.5,31.3 era
+  accept 91497 @59.5,31.3 era
+  collect 10597 x1 quest 3506.1 @59.5,31.4 era
+
+step Seal of the Warrior
+  collect 246721 quest 91497.2
+
+step Seal of the Warden
+  collect 246725 x1 quest 91497.1
+
+step Seal of the Ranger
+  collect 246722 quest 91497.3
+
+step Sin'dorei Tome of Summoning
+  turnin 91497 @59.5,31.3 era
+  accept 91500 @59.5,31.3 era
+  collect 10597 quest 91500.1 @59.5,31.4 era
+
+step Ag'tor Bloodfist
+  turnin 3506 @22.3,51.5 era
+  turnin 91500 @22.3,51.5 era
+  accept 3507 @22.3,51.5 era optional -- handed in to Belgrom Rockmaul, outside this zone
+  accept 91531 @22.3,51.5 era optional -- handed in to Belgrom Rockmaul, outside this zone
+
+step Fly to Marshal's Refuge
+  tip Back to the flight master at Valormok and on to Marshal's Refuge in Un'Goro Crater. No flight point there yet? Fly to Gadgetzan and ride west into the crater.
+  goto 21.9,49.7 "Valormok flight master"
+  fly "Marshal's Refuge"
+
+step Krakle
+  zone map 1449
+  accept 974 @30.9,50.4 era
+
+step Fire Plume Ridge Hot Spot
+  interact 148503 quest 974.1 @49.7,45.6 era
+
+step Krakle
+  turnin 974 @30.9,50.4 era
+  accept 980 @30.9,50.4 era optional -- handed in to Donova Snowden, outside this zone
+
+step Layo Starstrike
+  when available 1125
+  accept 1125 @22.9,17.5 era
+
+step Spraggle Frock
+  accept 4492 @43.6,8.5 era
+  accept 4501 @43.5,8.4 era
+
+step Pterrordax
+  kill 9166 quest 4501.1
+
+step Frenzied Pterrordax
+  kill 9167 quest 4501.2
+
+step Spraggle Frock
+  turnin 4501 @43.6,8.5 era
+
+step Ringo
+  turnin 4492 @51.9,49.9 era
+
+step Torwa Pathfinder
+  accept 4290 @71.6,76 era
+  accept 87492 @71.6,76 era
+
+step Damaged Blue Crystal
+  collect 280417 x1 quest 87492.1 @66.3,75.2 era
+
+step Torwa Pathfinder
+  turnin 87492 @71.6,76 era
+
+step Piece of Threshadon Carcass
+  collect 11504 x1 quest 4290.1 @68.7,56.7 era
+
+step Torwa Pathfinder
+  turnin 4290 @71.6,76 era
+  accept 4291 @71.6,76 era
+
+step Ravasaur Pheromone Gland
+  collect 11509 x2 quest 4291.1
+
+step Torwa Pathfinder
+  turnin 4291 @71.6,76 era
+  accept 4292 @71.6,76 era
+
+step Lar'korwi's Head
+  collect 11510 x1 quest 4292.1 @79.7,49.8 era
+
+step Torwa Pathfinder
+  turnin 4292 @71.6,76 era
+
+step Through to Silithus
+  tip The road out of the crater's north-west corner leads into Silithus.
+  goto 29.4,22.4 "Way to Silithus"
+
+step Windcaller Proudhorn
+  zone map 1451
+  when available 8280
+  accept 8280 @51.1,38.3 era
+
+step Beetix Ficklespragg
+  accept 8277 @51.6,38.6 era
+  accept 8284 @49.7,37.5 era
+  collect 20461 x1 -- starts Brann Bronzebeard's Lost Letter
+  accept 8308
+
+step Bor Wildmane
+  accept 8318 @48.6,37.8 era
+  accept 9416 @49,36.7 era
+
+step Stonelash Scorpid Stinger
+  collect 20373 x8 quest 8277.1
+
+step Dredge Striker
+  when onquest 8280
+  kill 11740 quest 8280.1
+
+step Sand Skitterer Fang
+  collect 20376 x8 quest 8277.2
+
+step Encrypted Twilight Text
+  collect 20404 x10 quest 8318.1
+
+step Windcaller Proudhorn
+  when onquest 8280
+  turnin 8280 @51.1,38.3 era
+
+step Beetix Ficklespragg
+  turnin 8277 @51.6,38.6 era
+  turnin 8318 @48.6,37.8 era
+  accept 8278 @51.6,38.6 era
+  accept 8281 @51.1,38.3 era
+
+step Commander Mar'alith
+  accept 8304 @49.2,34.2 era
+
+step Stonelash Pincer Stinger
+  collect 20374 x3 quest 8278.2
+
+step Dredge Crusher
+  kill 11741 quest 8281.1
+
+step Windcaller Proudhorn
+  turnin 8281 @51.1,38.3 era
+
+step Tortured Druid
+  when onquest 1125
+  kill 12178 quest 1125.1
+  kill 12179 quest 1125.2
+
+step Stonelash Flayer Stinger
+  collect 20375 x3 quest 8278.1
+
+step Rock Stalker Fang
+  collect 20377 x3 quest 8278.3
+
+step General Kirika
+  turnin 9416 @50.8,69.5 era
+  accept 9422 @50.8,69.5 era
+  kill 18199 quest 9422.1 @50.9,69.3 era
+  turnin 9422 @50.8,69.5 era
+
+step Rutgar Glyphshaper
+  turnin 8308 @41.3,88.5 era
+  talk 15171 quest 8304.1 @40.8,88.9 era
+  talk 15170 quest 8304.2 @41.3,88.5 era
+
+step Beetix Ficklespragg
+  turnin 8278 @51.6,38.6 era
+  accept 8282 @51.6,38.5 era
+
+step Commander Mar'alith
+  turnin 8304 @49.2,34.2 era
+
+step Twilight Tablet Fragment
+  collect 20378 x8 quest 8284.1
+
+step Dust Stormer
+  kill 11744 quest 6805.1
+
+step Desert Rumbler
+  kill 11746 quest 6805.2
+
+step Geologist Larksbane
+  turnin 8284 @49.7,37.5 era
+  accept 8285 @49.7,37.5 era
+
+step Hermit Ortell
+  turnin 8285 @67.2,69.8 era
+  accept 8279 @67.2,69.8 era
+
+step Noggle's Satchel
+  collect 20379 x1 quest 8282.1 @44.6,91.4 era
+
+step Twilight Lexicon - Chapter 2
+  collect 20395 x1 quest 8279.2 @16.1,86.4 era
+
+step Noggle Ficklespragg
+  turnin 8282 @51.6,38.5 era
+
+step Twilight Lexicon - Chapter 3
+  collect 20396 x1 quest 8279.3 @40.9,42.2 era
+
+step Twilight Lexicon - Chapter 1
+  collect 20394 x1 quest 8279.1 @26.4,36.6 era
+
+step Hermit Ortell
+  turnin 8279 @67.2,69.8 era
+
+step Layo Starstrike
+  when onquest 1125
+  turnin 1125 @81.9,18.9 era
+
+step Level 60
+  when level<60
+  tip Still short of 60? The Twilight Geolords and Avengers at the Twilight camps in Silithus give the best XP for the time here: casters that die fast and stand close together.
+  level 60 grind 11881
+
+step Ready for the raids
+  tip You are 60. Keep Stormers and Rumblers (6805) in your log: Duke Hydraxis in Azshara takes it back together with Poisoned Water, and his chain opens the Molten Core guide that follows. Next, pick a raid attunement: Molten Core, Onyxia (Horde) or Blackwing Lair.
+  level 60

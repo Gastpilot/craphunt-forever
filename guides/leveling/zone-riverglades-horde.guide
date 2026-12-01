@@ -1,0 +1,480 @@
+# From Craphunt's Forever Expansion (craphunt/zone-riverglades-horde), merged into Craphunt Forever 0.7.0.
+guide craphunt-forever/zone-riverglades-horde
+title Riverglades (Horde)
+category Leveling
+folder Craphunt · Leveling: Forever zones
+faction Horde
+levels 36-46
+zone map 2548
+coords live
+keywords Riverglades, Rog'mar, Bolder'ok, Sunnyglade, Twilight's Shroud, Powderfuse Port
+why Forever's Riverglades from Rog'mar, in an order of our own.
+next forever/horde/40-50/02-feralas
+
+step Friz Frazzlespark
+  tip Briny Seafood Stew: the data does not say where it comes from; the place is where players found it.
+  accept 95062 @77.1,52.9
+  accept 95118 @79.5,52.7
+  accept 95120 @78.5,53.9
+  accept 95121 @79,54.2
+  accept 95254 @78.5,53.9
+  accept 95982 @76,52.6
+  collect 274971 x10 quest 95982.1 @78.3,53 optional
+  collect 268345 x6 quest 95121.2
+  collect 268586 x1 quest 95254.1
+  turnin 95254 @79,54.2
+
+step Jasper Geartoggle
+  when complete 95982
+  turnin 95982 @76,52.6
+
+step Krom'rosh
+  tip Makeshift Stickin' Spear: the data does not say where it comes from; the place is where players found it.
+  turnin 95062 @59.4,45.6
+  accept 93786 @59.4,45.6
+  accept 93787 @59.4,45.6
+  accept 93788 @59.9,46
+  accept 95951 @58.1,45.3
+  accept 96107 @60.5,47.9
+  collect 271630 x20 quest 95951.1 @39.6,62.2 optional
+  accept 95955 @58.1,45.3
+  kill 259046 quest 95955.1
+  turnin 95955 @58.1,45.3
+
+step Tan'jani
+  when complete 95951
+  turnin 95951 @58.1,45.3
+
+step Sleebo Fizzlespout
+  accept 96063 @68.2,48.6
+
+step Picked Carcass
+  tip Marsh Gas Vial: the data does not say where it comes from; the place is where players found it.
+  accept 96103 @61.6,58.8
+  collect 271793 x6 quest 96107.1
+  collect 272004 x5 quest 96063.1 optional
+
+step Neza Bloodsnout
+  turnin 96103 @60.5,47.9
+  turnin 96107 @60.5,47.9
+  accept 96104 @60.5,47.9
+  accept 96108 @60.5,47.9
+  collect 271778 x1 quest 96104.1
+  turnin 96104 @60.5,47.9
+  accept 96105 @60.5,47.9
+
+step Sleebo Fizzlespout
+  accept 96067 @68.2,48.6
+  turnin 96067 @68.2,48.6
+
+step Sleebo Fizzlespout
+  when complete 96063
+  turnin 96063 @68.2,48.6
+
+step Glade Viper Venom
+  collect 271776 x4 quest 96108.1
+
+step Neza Bloodsnout
+  turnin 96108 @60.5,47.9
+  accept 96109 @60.5,47.9
+  collect 266888 x6 quest 96109.1
+  turnin 96109 @60.5,47.9
+  accept 94532 @60.5,47.9
+  accept 94533 @60.5,47.9
+  accept 94535 @59.9,46
+
+step Ombassa's Hide
+  tip Ombassa's Hide is elite: grouping up is advised.
+  collect 281052 quest 96105.1 @59.6,53.2 optional group 3
+
+step Neza Bloodsnout
+  when complete 96105
+  turnin 96105 @60.5,47.9
+
+step Fuzzle
+  accept 94961 @47.2,51.2
+  collect 267073 x20 quest 94961.1
+  turnin 94961 @47.2,51.2
+
+step Woodworker's Axe
+  collect 263972 x10 quest 93788.1
+
+step Redridge Mystic
+  kill 255770 quest 94532.1
+  kill 255772 quest 94532.2
+  kill 255769 quest 94532.3
+
+step Stolen Ore
+  collect 265358 x40 quest 94535.1
+
+step Meadowsbrook Farmhand
+  kill 256383 quest 93786.1
+
+step Feed Satchel
+  tip Feed Satchel: the data does not say where it comes from; the place is where players found it.
+  collect 262640 x6 quest 93787.1 optional
+
+step Neza Bloodsnout
+  turnin 94532 @60.5,47.9
+  turnin 94535 @59.9,46
+  turnin 93786 @59.4,45.6
+  turnin 93788 @59.9,46
+  accept 93976 @59.9,46
+  accept 94480 @59.4,45.6
+  turnin 94480 @58.6,44.6
+  accept 94481 @58.6,44.6
+  accept 94483 @59.4,45.6
+
+step Krom'rosh
+  when complete 93787
+  turnin 93787 @59.4,45.6
+
+step Rog'mar Trainee
+  kill 256749 quest 94481.1
+  turnin 94481 @58.6,44.6
+
+step Friz Frazzlespark
+  turnin 93976 @77.1,52.9
+
+step Saltwater Murloc Eye
+  collect 268344 x12 quest 95121.1
+  turnin 95121 @79,54.2
+
+step Murloc Warrior
+  kill 256801 quest 95118.1
+  kill 255898 quest 95118.2
+
+step Wharfmaster Whizzbuzz
+  turnin 95118 @79.5,52.7
+
+step Painted Hide
+  accept 95260 @72.3,61.9
+
+step Farholde Scout Trainee
+  kill 257926 quest 94483.2
+
+step Farholde Priest Initiate
+  kill 270667 quest 94483.1
+
+step Krom'rosh
+  turnin 94483 @59.4,45.6
+  accept 94672 @59.5,44
+  accept 94680 @59.5,44
+
+step Twilight Raider
+  kill 256952 quest 94672.1
+  kill 256798 quest 94672.3
+
+step Twilight Shadowmancer
+  kill 254560 quest 94672.2
+  collect 265745 x3 quest 94680.1
+
+step Tran'gul
+  turnin 94672 @59.5,44
+  turnin 94680 @59.5,44
+  accept 94727 @59.5,44
+
+step Clubtoe
+  talk 260931 quest 94727.1 @50,47
+  turnin 94727 @50,47
+  accept 95417 @50,47
+  turnin 95417 @49.2,46.7
+  accept 95601 @49.2,46.7
+  accept 95602 @50,47
+  kill 261711 quest 95601.1
+  kill 262169 quest 95601.2
+  turnin 95601 @50,47
+
+step Twilight Ritual Circle destroyed
+  complete 95602
+
+step Clubtoe
+  turnin 95602 @50,47
+  accept 95427 @50,47
+
+step Zac's Head
+  tip Zac's Head is elite: grouping up is advised. Chogg's Head is elite: grouping up is advised.
+  collect 265751 x1 quest 95427.1 optional group 3
+  collect 265750 x1 quest 95427.2 optional group 3
+  accept 95418 @50,47
+
+step Clubtoe
+  when complete 95427
+  turnin 95427 @50,47
+
+step Tran'gul
+  turnin 95418 @59.5,44
+  accept 95420 @59.5,44
+
+step Clugfist
+  turnin 95420 @64.2,15.7
+  accept 95424 @64.2,15.7
+  accept 95425 @64.2,15.7
+
+step Twilight Mauler
+  kill 260968 quest 95424.1
+
+step Twilight Firecaller
+  kill 261497 quest 95424.2
+  collect 269257 quest 95425.1
+
+step Clugfist
+  turnin 95424 @64.2,15.7
+  turnin 95425 @64.2,15.7
+  accept 94668 @64.2,15.7
+  accept 95428 @64.2,15.7
+
+step Jezap Jinglesprocket
+  turnin 94668 @65.6,21.4
+  accept 94669 @65.6,21.4
+  turnin 94669 @65.6,21.4
+
+step Krom'rosh
+  turnin 95428 @59.4,45.6
+
+step Argo Brinewhistle
+  turnin 95260 @80,52.5
+  accept 95261 @80,52.5
+  collect 268632 x15 quest 95261.1
+
+step Rot-Covered Harpoon
+  tip Rot-Covered Harpoon is elite: grouping up is advised.
+  collect 268341 quest 95120.1 optional group 3
+
+step Wharfmaster Whizzbuzz
+  when complete 95120
+  turnin 95120 @79.5,52.7
+
+step Rotflesh Mushroom
+  tip Rotflesh Mushroom: the data does not say where it comes from; the place is where players found it.
+  collect 268664 x8 quest 95261.2 optional
+
+step Argo Brinewhistle
+  when complete 95261
+  turnin 95261 @80,52.5
+
+step Gelinda Coppergleam
+  accept 95792 @30.2,69.1
+  accept 95934 @30.2,69.1
+  kill 262473 quest 95792.1
+  kill 262477 quest 95792.2
+  turnin 95792 @30.2,69.1
+
+step Snargl's Snout
+  tip Snargl's Snout is elite: grouping up is advised.
+  collect 265357 x1 quest 94533.1 optional group 3
+
+step Cubic Draconia
+  tip Cubic Draconia: the data does not say where it comes from; the place is where players found it.
+  collect 271611 x1 quest 95934.1 optional
+
+step Gelinda Coppergleam
+  when complete 95934
+  turnin 95934 @30.2,69.1
+
+step Neza Bloodsnout
+  when complete 94533
+  turnin 94533 @60.5,47.9
+
+step Level 38
+  tip The next quests here open at this level: grind the mobs around you, or come back later.
+  level 38
+
+step Krom'rosh
+  accept 94744 @59.4,45.6
+  accept 95882 @59.6,46.9
+  accept 95992 @59.5,47
+
+step Ghostmaw's Fang
+  tip Ghostmaw's Fang is elite: grouping up is advised.
+  collect 271828 quest 95992.1 optional group 3
+
+step Tan'jani
+  when complete 95992
+  turnin 95992 @58.1,45.3
+
+step Na'zok
+  accept 95162 @70.7,28.1
+  accept 95163 @70.7,28.1
+  accept 95183 @69.7,25.9
+
+step Travel to Durotar (1/2)
+  zone map 2548
+  tip The way to Durotar: boat to Steamwheedle Port, then fly to Ratchet.
+  goto 79.5,52.7 "Boat to Steamwheedle Port"
+
+step Travel to Durotar (2/2)
+  zone map 1446
+  goto 51.6,25.5 era "Gadgetzan flight master"
+  fly "Ratchet"
+
+step Travel to Durotar
+  zone map 1411
+  tip The way to Durotar: walk north-east into Durotar.
+  goto 49.6,48.8 era "Walk north-east into Durotar"
+
+step Chunk of Boar Meat
+  zone map 2548
+  tip Chunk of Boar Meat: the data does not say where it comes from; the place is where players found it.
+  collect 769 x10 quest 95162.1 optional
+
+step Travel to Riverglades (1/2)
+  zone map 1413
+  when complete 95162
+  tip The way to Riverglades: fly to Gadgetzan, then boat to Powderfuse Port.
+  goto 63.1,37.1 era "Ratchet flight master"
+  fly "Gadgetzan"
+
+step Travel to Riverglades (2/2)
+  zone map 1446
+  when complete 95162
+  goto 67.6,23.1 era "Boat to Powderfuse Port"
+
+step Na'zok
+  zone map 2548
+  when complete 95162
+  turnin 95162 @70.7,28.1
+
+step Good Rock
+  collect 271892 x10 quest 95183.1
+
+step Hamur
+  tip Heavy Weightstone: the data does not say where it comes from; the place is where players found it.
+  turnin 95183 @67.2,21.8
+  accept 96026 @67.2,21.8
+  collect 3241 x10 quest 96026.1 @67.2,21.7 optional
+
+step Hamur
+  when complete 96026
+  turnin 96026 @67.2,21.8
+
+step Young Paletusk returned
+  complete 95163
+
+step Na'zok
+  turnin 95163 @70.7,28.1
+
+step Scoutmaster's Eye
+  tip Scoutmaster's Eye is elite: grouping up is advised.
+  collect 268581 x1 quest 95882.1 optional group 3
+
+step Wharfmaster Whizzbuzz
+  accept 95119 @79.5,52.7
+  accept 95267 @80,52.5
+  accept 95288 @77.1,52.9
+
+step Smuggled Goods
+  collect 268796 x8 quest 95288.1
+  kill 257901 quest 95119.1
+  kill 257910 quest 95119.2
+
+step Friz Frazzlespark
+  turnin 95288 @77.1,52.9
+  turnin 95119 @79.5,52.7
+  accept 95122 @79.5,52.7
+  accept 95123 @79.5,52.7
+  accept 95293 @77.1,52.9
+
+step Captain Bentcoin
+  turnin 95293 @91.3,39.7
+  accept 95294 @91.2,39.8
+  kill 257915 quest 95122.1
+  kill 257916 quest 95122.2
+
+step Wharfmaster Whizzbuzz
+  turnin 95122 @79.5,52.7
+  turnin 95294 @77.1,52.9
+  accept 95295 @77.1,52.9 optional -- handed in to Caravaneer Ruzzgot, outside this zone
+  accept 95296 @77.1,52.9 optional -- handed in to Wharfmaster Steamfizzle, outside this zone
+
+step Sea Monster's Head
+  collect 268633 x1 quest 95267.1
+
+step Argo Brinewhistle
+  turnin 95267 @80,52.5
+
+step Neza Bloodsnout
+  when complete 95882
+  turnin 95882 @60.5,47.9
+
+step Da'grosh
+  turnin 94744 @33.4,38
+  accept 94745 @33.4,38
+  accept 94748 @33.4,38
+  accept 95431 @33.4,38
+  kill 256795 quest 94745.1
+  kill 256797 quest 94745.2
+  kill 256799 quest 94745.3
+  turnin 94745 @33.4,38
+
+step Crag'rog
+  tip Executioner's Mace is elite: grouping up is advised.
+  turnin 95431 @27.7,36.5
+  accept 95432 @27.7,36.5
+  talk 260995 quest 95432.1 @26.5,35.6
+  turnin 95432 @27.7,36.5
+  accept 95433 @27.7,36.5
+  collect 269351 x1 quest 95433.1 optional group 3
+
+step Rog'mar Scout rescued
+  complete 94748
+
+step Da'grosh
+  turnin 94748 @33.4,38
+  accept 94768 @33.4,38
+
+step Kilgar's Head
+  tip Kilgar's Head is elite: grouping up is advised.
+  collect 265837 quest 94768.1 optional group 3
+
+step Da'grosh
+  accept 95278 @33.4,38
+
+step Da'grosh
+  when complete 94768
+  turnin 94768 @33.4,38
+
+step Krom'rosh
+  turnin 95278 @59.4,45.6
+
+step Eastsea Powder Keg
+  tip Eastsea Powder Keg: the data does not say where it comes from; the place is where players found it.
+  collect 268346 x5 quest 95123.1 optional
+
+step Wharfmaster Whizzbuzz
+  accept 95124 @79.5,52.7
+  accept 95165 @79.5,52.7
+
+step Wharfmaster Whizzbuzz
+  when complete 95123
+  turnin 95123 @79.5,52.7
+
+step Third Ship Charge planted
+  complete 95165
+
+step Admiral Lamora
+  tip Lamora's Loot: the data does not say where it comes from; the place is where players found it.
+  kill 257861 quest 95124.1
+  collect 268506 x1 quest 95124.2 optional
+  complete 95165
+
+step First Ship Charge planted
+  complete 95165
+
+step Wharfmaster Whizzbuzz
+  turnin 95165 @79.5,52.7
+
+step Wharfmaster Whizzbuzz
+  when complete 95124
+  turnin 95124 @79.5,52.7
+
+step Clugfist
+  when complete 95433
+  turnin 95433 @64.2,15.7
+
+step Level 40
+  tip The next quests here open at this level: grind the mobs around you, or come back later.
+  level 40
+
+step Tan'jani
+  accept 95033 @58.1,45.3 optional -- handed in to Witch Doctor Uzer'i, outside this zone

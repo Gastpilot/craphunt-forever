@@ -1,0 +1,877 @@
+# From Craphunt's Forever Expansion (craphunt/t05-rogue-alliance), merged into Craphunt Forever 0.7.0.
+guide craphunt-forever/t05-rogue-alliance
+title Tier 0.5: Darkmantle Armor (Rogue, Alliance)
+category Class
+folder Craphunt · Tier 0.5 set quests
+faction Alliance
+class Rogue
+levels 58-60
+zone map 1455
+coords live
+keywords Tier 0.5, T0.5, Dungeon Set 2, Darkmantle Armor, An Earnest Proposition, Just Compensation, Anthion Harmon, Ysida, Falrin Treeshaper, Theldren, Bodley, Lord Valthalak, Mux Manascrambler, Saving the Best for Last
+why The whole Tier 0.5 chain for Rogues: every Dungeon Set 1 piece upgraded to Darkmantle Armor.
+pitch Dungeon Set 2: the Tier 0.5 chain for your class.
+reward text Darkmantle Armor: the Dungeon Set 2 upgrade of your Dungeon Set 1
+
+step Deliana
+  when available 8910
+  tip Deliana in Ironforge. Forever also has a second Deliana beside the first, with its own An Earnest Proposition (84148-84162): if this one does not offer the quest, take it from the other one and follow on from there.
+  accept 8910 @43.5,52.6 era
+
+step Travel to Winterspring (1/3)
+  zone map 1455
+  tip The way to Winterspring: tram to Stormwind, then boat to Auberdine, then fly to Everlook.
+  goto 78.0,51.4 era "Tram to Stormwind"
+
+step Travel to Winterspring (2/3)
+  zone map 1453
+  goto 2.7,41.9 era "Boat to Auberdine"
+
+step Travel to Winterspring (3/3)
+  zone map 1439
+  goto 36.4,45.6 era "Auberdine flight master"
+  fly "Everlook"
+
+step An Earnest Proposition
+  zone map 1452
+  tip The frostsabers and shardtooth bears of Winterspring give the blood samples. Dungeon Set 1 pieces drop from the bosses of Stratholme, Scholomance, Blackrock Spire and Dire Maul; the auction house often has them. Shadowcraft Bracers is elite: bring a group.
+  collect 21928 x15 quest 8910.1
+
+step Travel to Western Plaguelands (1/3)
+  zone map 1452
+  tip The way to Western Plaguelands: fly to Auberdine, then boat to Menethil Harbor, then fly to Chillwind Camp.
+  goto 62.3,36.6 era "Everlook flight master"
+  fly "Auberdine"
+
+step Travel to Western Plaguelands (2/3)
+  zone map 1439
+  goto 32.3,44.1 era "Boat to Menethil Harbor"
+
+step Travel to Western Plaguelands (3/3)
+  zone map 1437
+  goto 9.5,59.7 era "Menethil Harbor flight master"
+  fly "Chillwind Camp"
+
+step An Earnest Proposition
+  zone map 1422
+  tip The frostsabers and shardtooth bears of Winterspring give the blood samples. Dungeon Set 1 pieces drop from the bosses of Stratholme, Scholomance, Blackrock Spire and Dire Maul; the auction house often has them. Shadowcraft Bracers is elite: bring a group.
+  collect 16710 x1 quest 8910.2 @69,72.8 era group 5
+
+step Travel to Ironforge (1/2)
+  zone map 1422
+  tip The way to Ironforge: fly to Ironforge, then walk south into Ironforge.
+  goto 43.0,85.0 era "Chillwind Camp flight master"
+  fly "Ironforge"
+
+step Travel to Ironforge (2/2)
+  zone map 1455
+  goto 43.5,52.6 era "Walk south into Ironforge"
+
+step Deliana
+  zone map 1455
+  turnin 8910 @43.5,52.6 era
+  accept 8922 @43.5,52.6 era
+
+step Travel to Tanaris (1/3)
+  zone map 1455
+  tip The way to Tanaris: fly to Menethil Harbor, then boat to Theramore, then fly to Gadgetzan.
+  goto 55.9,47.9 era "Ironforge flight master"
+  fly "Menethil Harbor"
+
+step Travel to Tanaris (2/3)
+  zone map 1437
+  goto 4.7,63.8 era "Boat to Theramore"
+
+step Travel to Tanaris (3/3)
+  zone map 1445
+  goto 67.5,51.2 era "Theramore flight master"
+  fly "Gadgetzan"
+
+step Mux Manascrambler
+  zone map 1446
+  tip Mux Manascrambler waits at Gadgetzan in Tanaris.
+  turnin 8922 @52.5,27.2 era
+  accept 8921 @52.5,27.2 era
+
+step Travel to Stormwind City (1/3)
+  zone map 1446
+  tip The way to Stormwind City: fly to Theramore, then boat to Menethil Harbor, then fly to Stormwind.
+  goto 51.0,29.3 era "Gadgetzan flight master"
+  fly "Theramore"
+
+step Travel to Stormwind City (2/3)
+  zone map 1445
+  goto 71.7,56.7 era "Boat to Menethil Harbor"
+
+step Travel to Stormwind City (3/3)
+  zone map 1437
+  goto 9.5,59.7 era "Menethil Harbor flight master"
+  fly "Stormwind"
+
+step The Ectoplasmic Distiller
+  zone map 1453
+  tip The arcanite converter, eternal essences and Stonescale Oil come from crafters or the auction house; the Volcanic Ash from the Burning Steppes.
+  collect 16006 x1 quest 8921.1 @61.2,70.7 -- Auction House, or craft it
+  collect 16203 x4 quest 8921.2 @61.2,70.7 -- Auction House, or craft it
+  collect 13423 x10 quest 8921.3 @61.2,70.7 -- Auction House, or craft it
+
+step Travel to Burning Steppes (1/2)
+  zone map 1453
+  tip The way to Burning Steppes: fly to Morgan's Vigil, then walk east into Burning Steppes.
+  goto 66.3,62.7 era "Stormwind flight master"
+  fly "Morgan's Vigil"
+
+step Travel to Burning Steppes (2/2)
+  zone map 1428
+  goto 57.2,45.7 era "Walk east into Burning Steppes"
+
+step The Ectoplasmic Distiller
+  zone map 1428
+  tip The arcanite converter, eternal essences and Stonescale Oil come from crafters or the auction house; the Volcanic Ash from the Burning Steppes.
+  collect 22338 x25 quest 8921.4
+
+step Travel to Tanaris (1/3)
+  zone map 1428
+  tip The way to Tanaris: fly to Menethil Harbor, then boat to Theramore, then fly to Gadgetzan.
+  goto 84.4,68.3 era "Morgan's Vigil flight master"
+  fly "Menethil Harbor"
+
+step Travel to Tanaris (2/3)
+  zone map 1437
+  goto 4.7,63.8 era "Boat to Theramore"
+
+step Travel to Tanaris (3/3)
+  zone map 1445
+  goto 67.5,51.2 era "Theramore flight master"
+  fly "Gadgetzan"
+
+step Mux Manascrambler
+  zone map 1446
+  turnin 8921 @52.5,27.2 era
+  accept 8924 @52.5,27.2 era
+
+step Travel to Silithus (1/2)
+  zone map 1446
+  tip The way to Silithus: fly to Cenarion Hold, then walk west into Silithus.
+  goto 51.0,29.3 era "Gadgetzan flight master"
+  fly "Cenarion Hold"
+
+step Travel to Silithus (2/2)
+  zone map 1451
+  goto 62.8,53.2 era "Walk west into Silithus"
+
+step Hunting for Ectoplasm
+  zone map 1451
+  tip Ectoplasm from the ghosts of Silithus (scorched), Winterspring (frozen) and the Eastern Plaguelands (stable).
+  collect 21937 x12 quest 8924.1
+
+step Travel to Winterspring (1/2)
+  zone map 1451
+  tip The way to Winterspring: fly to Everlook, then walk north into Winterspring.
+  goto 50.7,34.6 era "Cenarion Hold flight master"
+  fly "Everlook"
+
+step Travel to Winterspring (2/2)
+  zone map 1452
+  goto 52.9,42.8 era "Walk north into Winterspring"
+
+step Hunting for Ectoplasm
+  zone map 1452
+  tip Ectoplasm from the ghosts of Silithus (scorched), Winterspring (frozen) and the Eastern Plaguelands (stable).
+  collect 21936 x12 quest 8924.2
+
+step Travel to Eastern Plaguelands (1/3)
+  zone map 1452
+  tip The way to Eastern Plaguelands: fly to Auberdine, then boat to Menethil Harbor, then fly to Light's Hope Chapel.
+  goto 62.3,36.6 era "Everlook flight master"
+  fly "Auberdine"
+
+step Travel to Eastern Plaguelands (2/3)
+  zone map 1439
+  goto 32.3,44.1 era "Boat to Menethil Harbor"
+
+step Travel to Eastern Plaguelands (3/3)
+  zone map 1437
+  goto 9.5,59.7 era "Menethil Harbor flight master"
+  fly "Light's Hope Chapel"
+
+step Hunting for Ectoplasm
+  zone map 1423
+  tip Ectoplasm from the ghosts of Silithus (scorched), Winterspring (frozen) and the Eastern Plaguelands (stable).
+  collect 21935 x12 quest 8924.3
+
+step Travel to Tanaris (1/3)
+  zone map 1423
+  tip The way to Tanaris: fly to Menethil Harbor, then boat to Theramore, then fly to Gadgetzan.
+  goto 81.5,59.2 era "Light's Hope Chapel flight master"
+  fly "Menethil Harbor"
+
+step Travel to Tanaris (2/3)
+  zone map 1437
+  goto 4.7,63.8 era "Boat to Theramore"
+
+step Travel to Tanaris (3/3)
+  zone map 1445
+  goto 67.5,51.2 era "Theramore flight master"
+  fly "Gadgetzan"
+
+step Mux Manascrambler
+  zone map 1446
+  turnin 8924 @52.5,27.2 era
+  accept 8925 @52.5,27.2 era
+
+step Travel to Burning Steppes (1/4)
+  zone map 1446
+  tip The way to Burning Steppes: fly to Theramore, then boat to Menethil Harbor, then fly to Thorium Point, then walk to Burning Steppes.
+  goto 51.0,29.3 era "Gadgetzan flight master"
+  fly "Theramore"
+
+step Travel to Burning Steppes (2/4)
+  zone map 1445
+  goto 71.7,56.7 era "Boat to Menethil Harbor"
+
+step Travel to Burning Steppes (3/4)
+  zone map 1437
+  goto 9.5,59.7 era "Menethil Harbor flight master"
+  fly "Thorium Point"
+
+step Travel to Burning Steppes (4/4)
+  zone map 1427
+  goto 34.8,83.7 era "Walk to Burning Steppes"
+
+step A Portable Power Source
+  zone map 1428
+  tip The Magma Core: Magma Lord Bokk in the Burning Steppes drops it.
+  collect 21938 x1 quest 8925.1 @35.4,57.8 era
+
+step Travel to Tanaris (1/4)
+  zone map 1428
+  tip The way to Tanaris: walk to Searing Gorge, then fly to Menethil Harbor, then boat to Theramore, then fly to Gadgetzan.
+  goto 31.8,50.4 era "Walk to Searing Gorge"
+
+step Travel to Tanaris (2/4)
+  zone map 1427
+  goto 37.9,30.4 era "Thorium Point flight master"
+  fly "Menethil Harbor"
+
+step Travel to Tanaris (3/4)
+  zone map 1437
+  goto 4.7,63.8 era "Boat to Theramore"
+
+step Travel to Tanaris (4/4)
+  zone map 1445
+  goto 67.5,51.2 era "Theramore flight master"
+  fly "Gadgetzan"
+
+step Mux Manascrambler
+  zone map 1446
+  turnin 8925 @52.5,27.2 era
+  accept 8928 @52.5,27.2 era
+
+step Travel to Stormwind City (1/3)
+  zone map 1446
+  tip The way to Stormwind City: fly to Theramore, then boat to Menethil Harbor, then fly to Stormwind.
+  goto 51.0,29.3 era "Gadgetzan flight master"
+  fly "Theramore"
+
+step Travel to Stormwind City (2/3)
+  zone map 1445
+  goto 71.7,56.7 era "Boat to Menethil Harbor"
+
+step Travel to Stormwind City (3/3)
+  zone map 1437
+  goto 9.5,59.7 era "Menethil Harbor flight master"
+  fly "Stormwind"
+
+step A Shifty Merchant
+  zone map 1453
+  tip The Fel Elemental Rod: Mux tells you who has it.
+  collect 21939 x1 quest 8928.1 @61.2,70.7 -- Auction House, or craft it
+
+step Travel to Tanaris (1/3)
+  zone map 1453
+  tip The way to Tanaris: fly to Booty Bay, then boat to Ratchet, then fly to Gadgetzan.
+  goto 66.3,62.7 era "Stormwind flight master"
+  fly "Booty Bay"
+
+step Travel to Tanaris (2/3)
+  zone map 1434
+  goto 26.4,73.6 era "Boat to Ratchet"
+
+step Travel to Tanaris (3/3)
+  zone map 1413
+  goto 63.1,37.1 era "Ratchet flight master"
+  fly "Gadgetzan"
+
+step Mux Manascrambler
+  zone map 1446
+  turnin 8928 @52.5,27.2 era
+  accept 8977 @52.5,27.2 era
+
+step Travel to Ironforge (1/3)
+  zone map 1446
+  tip The way to Ironforge: fly to Theramore, then boat to Menethil Harbor, then fly to Ironforge.
+  goto 51.0,29.3 era "Gadgetzan flight master"
+  fly "Theramore"
+
+step Travel to Ironforge (2/3)
+  zone map 1445
+  goto 71.7,56.7 era "Boat to Menethil Harbor"
+
+step Travel to Ironforge (3/3)
+  zone map 1437
+  goto 9.5,59.7 era "Menethil Harbor flight master"
+  fly "Ironforge"
+
+step Deliana
+  zone map 1455
+  tip Back to Deliana.
+  turnin 8977 @43.5,52.6 era
+  accept 8935 @43.5,52.6 era
+
+step Travel to Searing Gorge (1/2)
+  zone map 1455
+  tip The way to Searing Gorge: fly to Thorium Point, then walk south into Searing Gorge.
+  goto 55.9,47.9 era "Ironforge flight master"
+  fly "Thorium Point"
+
+step Travel to Searing Gorge (2/2)
+  zone map 1427
+  goto 34.8,85.3 era "Walk south into Searing Gorge"
+
+step Just Compensation
+  zone map 1427
+  tip Dungeon Set 1 pieces drop from the bosses of Stratholme, Scholomance, Blackrock Spire and Dire Maul; the auction house often has them.
+  collect 16712 x1 quest 8935.2 @34.8,85.3 era group 5
+
+step Just Compensation
+  tip Dungeon Set 1 pieces drop from the bosses of Stratholme, Scholomance, Blackrock Spire and Dire Maul; the auction house often has them. Shadowcraft Belt is elite: bring a group.
+  collect 16713 x1 quest 8935.1 @43.3,99.2 era group 5
+
+step Travel to Ironforge (1/2)
+  zone map 1427
+  tip The way to Ironforge: fly to Ironforge, then walk north into Ironforge.
+  goto 37.9,30.4 era "Thorium Point flight master"
+  fly "Ironforge"
+
+step Travel to Ironforge (2/2)
+  zone map 1455
+  goto 43.5,52.6 era "Walk north into Ironforge"
+
+step Deliana
+  zone map 1455
+  turnin 8935 @43.5,52.6 era
+  accept 8929 @43.5,52.6 era
+
+step Travel to Eastern Plaguelands (1/2)
+  zone map 1455
+  tip The way to Eastern Plaguelands: fly to Light's Hope Chapel, then walk north into Eastern Plaguelands.
+  goto 55.9,47.9 era "Ironforge flight master"
+  fly "Light's Hope Chapel"
+
+step Travel to Eastern Plaguelands (2/2)
+  zone map 1423
+  goto 26.1,11.3 "Walk north into Eastern Plaguelands"
+
+step Anthion Harmon
+  zone map 1423
+  tip Anthion Harmon stands at the gates of Stratholme, in the Eastern Plaguelands.
+  turnin 8929 @26.1,11.3
+  accept 8945 @26.1,11.3
+
+step Dead Man's Plea
+  tip Free Ysida Harmon in Stratholme: kill Baron Rivendare before the 45-minute timer runs out. Start the run from the service entrance.
+  kill 16031 quest 8945.1 @26.5,10.4 era group 5
+
+step Ysida Harmon
+  tip Inside Stratholme.
+  turnin 8945 @26.5,10.4 era
+  accept 8946 @26.5,10.4 era
+
+step Anthion Harmon
+  turnin 8946 @26.1,11.3
+  accept 8947 @26.1,11.3
+
+step Travel to Stormwind City (1/2)
+  zone map 1423
+  tip The way to Stormwind City: fly to Stormwind, then walk south into Stormwind City.
+  goto 81.5,59.2 era "Light's Hope Chapel flight master"
+  fly "Stormwind"
+
+step Travel to Stormwind City (2/2)
+  zone map 1453
+  goto 61.2,70.7 "Walk south into Stormwind City"
+
+step Anthion's Strange Request
+  zone map 1453
+  tip Dark Iron Bars, Enchanted Leather, Mooncloth and Cured Rugged Hide: crafters or the auction house.
+  collect 11371 x3 quest 8947.1 @61.2,70.7 -- Auction House, or craft it
+  collect 12810 x20 quest 8947.2 @61.2,70.7 -- Auction House, or craft it
+  collect 14342 x3 quest 8947.3 @61.2,70.7 -- Auction House, or craft it
+  collect 15407 x4 quest 8947.4 @61.2,70.7 -- Auction House, or craft it
+
+step Travel to Eastern Plaguelands (1/3)
+  zone map 1453
+  tip The way to Eastern Plaguelands: tram to Ironforge, then fly to Light's Hope Chapel, then walk north into Eastern Plaguelands.
+  goto 64.5,7.5 era "Tram to Ironforge"
+
+step Travel to Eastern Plaguelands (2/3)
+  zone map 1455
+  goto 55.9,47.9 era "Ironforge flight master"
+  fly "Light's Hope Chapel"
+
+step Travel to Eastern Plaguelands (3/3)
+  zone map 1423
+  goto 26.1,11.3 "Walk north into Eastern Plaguelands"
+
+step Anthion Harmon
+  zone map 1423
+  turnin 8947 @26.1,11.3
+  accept 8948 @26.1,11.3
+
+step Travel to Feralas (1/3)
+  zone map 1423
+  tip The way to Feralas: fly to Menethil Harbor, then boat to Theramore, then fly to Feathermoon.
+  goto 81.5,59.2 era "Light's Hope Chapel flight master"
+  fly "Menethil Harbor"
+
+step Travel to Feralas (2/3)
+  zone map 1437
+  goto 4.7,63.8 era "Boat to Theramore"
+
+step Travel to Feralas (3/3)
+  zone map 1445
+  goto 67.5,51.2 era "Theramore flight master"
+  fly "Feathermoon"
+
+step Falrin Treeshaper
+  zone map 1444
+  tip Falrin Treeshaper is a ghost inside Dire Maul.
+  turnin 8948 @59.2,45.1 era
+  accept 8949 @59.2,45.1 era
+
+step Falrin's Vendetta
+  tip The Gordok ogres around and inside Dire Maul drop the warbeads, and so do the Spirestone ogres of Lower Blackrock Spire. Ogre Warbeads is elite: bring a group.
+  collect 21982 x25 quest 8949.1 group 5
+
+step Falrin Treeshaper
+  tip Inside Dire Maul.
+  turnin 8949 @59.2,45.1 era
+  accept 8950 @59.2,45.1 era
+
+step The Instigator's Enchantment
+  tip The Jeering Spectre's Essence from the Eldreth ghosts of Dire Maul, Dark Runes from Scholomance's necromancers and bosses; Large Brilliant Shards from enchanters or the auction house.
+  collect 22224 x1 quest 8950.1 @59.2,45.1 era group 5
+
+step Travel to Western Plaguelands (1/3)
+  zone map 1444
+  tip The way to Western Plaguelands: fly to Theramore, then boat to Menethil Harbor, then fly to Chillwind Camp.
+  goto 30.3,43.3 era "Feathermoon flight master"
+  fly "Theramore"
+
+step Travel to Western Plaguelands (2/3)
+  zone map 1445
+  goto 71.7,56.7 era "Boat to Menethil Harbor"
+
+step Travel to Western Plaguelands (3/3)
+  zone map 1437
+  goto 9.5,59.7 era "Menethil Harbor flight master"
+  fly "Chillwind Camp"
+
+step The Instigator's Enchantment
+  zone map 1422
+  tip The Jeering Spectre's Essence from the Eldreth ghosts of Dire Maul, Dark Runes from Scholomance's necromancers and bosses; Large Brilliant Shards from enchanters or the auction house.
+  collect 20520 x4 quest 8950.2 @69.7,73.2 era group 5
+  collect 14344 x8 quest 8950.3 @69.7,73.2 era group 5
+
+step Travel to Feralas (1/3)
+  zone map 1422
+  tip The way to Feralas: fly to Menethil Harbor, then boat to Theramore, then fly to Feathermoon.
+  goto 43.0,85.0 era "Chillwind Camp flight master"
+  fly "Menethil Harbor"
+
+step Travel to Feralas (2/3)
+  zone map 1437
+  goto 4.7,63.8 era "Boat to Theramore"
+
+step Travel to Feralas (3/3)
+  zone map 1445
+  goto 67.5,51.2 era "Theramore flight master"
+  fly "Feathermoon"
+
+step Falrin Treeshaper
+  zone map 1444
+  tip Inside Dire Maul.
+  turnin 8950 @59.2,45.1 era
+  accept 9015 @59.2,45.1 era
+
+step Travel to Searing Gorge (1/3)
+  zone map 1444
+  tip The way to Searing Gorge: fly to Theramore, then boat to Menethil Harbor, then fly to Thorium Point.
+  goto 30.3,43.3 era "Feathermoon flight master"
+  fly "Theramore"
+
+step Travel to Searing Gorge (2/3)
+  zone map 1445
+  goto 71.7,56.7 era "Boat to Menethil Harbor"
+
+step Travel to Searing Gorge (3/3)
+  zone map 1437
+  goto 9.5,59.7 era "Menethil Harbor flight master"
+  fly "Thorium Point"
+
+step The Challenge
+  zone map 1427
+  tip Plant the Banner of Provocation in the Ring of Law in Blackrock Depths: Theldren and his team come out. The top piece of the amulet drops.
+  kill 16059 quest 9015.1 @34.8,85.3 era group 5
+  collect 22047 x1 quest 9015.2 @34.8,85.3 era group 5
+
+step Travel to Eastern Plaguelands (1/2)
+  zone map 1427
+  tip The way to Eastern Plaguelands: fly to Light's Hope Chapel, then walk north into Eastern Plaguelands.
+  goto 37.9,30.4 era "Thorium Point flight master"
+  fly "Light's Hope Chapel"
+
+step Travel to Eastern Plaguelands (2/2)
+  zone map 1423
+  goto 26.1,11.3 "Walk north into Eastern Plaguelands"
+
+step Anthion Harmon
+  zone map 1423
+  tip Back to Anthion at Stratholme's gates.
+  turnin 9015 @26.1,11.3
+  accept 8956 @26.1,11.3
+
+step Travel to Western Plaguelands (1/2)
+  zone map 1423
+  tip The way to Western Plaguelands: walk to Western Plaguelands, then walk south into Western Plaguelands.
+  goto 8.8,66.2 era "Walk to Western Plaguelands"
+
+step Travel to Western Plaguelands (2/2)
+  zone map 1422
+  goto 69.7,73.2 era "Walk south into Western Plaguelands"
+
+step Anthion's Parting Words
+  zone map 1422
+  tip Dungeon Set 1 pieces drop from the bosses of Stratholme, Scholomance, Blackrock Spire and Dire Maul; the auction house often has them.
+  collect 16711 x1 quest 8956.1 @69.7,73.2 era group 5
+
+step Travel to Eastern Plaguelands (1/2)
+  zone map 1422
+  tip The way to Eastern Plaguelands: walk to Eastern Plaguelands, then walk north into Eastern Plaguelands.
+  goto 69.7,50.2 era "Walk to Eastern Plaguelands"
+
+step Travel to Eastern Plaguelands (2/2)
+  zone map 1423
+  goto 26.5,10.4 era "Walk north into Eastern Plaguelands"
+
+step Anthion's Parting Words
+  zone map 1423
+  tip Dungeon Set 1 pieces drop from the bosses of Stratholme, Scholomance, Blackrock Spire and Dire Maul; the auction house often has them.
+  collect 16709 x1 quest 8956.2 @26.5,10.4 era group 5
+  collect 16708 x1 quest 8956.3 @26.5,10.4 era group 5
+
+step Travel to Ironforge (1/2)
+  zone map 1423
+  tip The way to Ironforge: fly to Ironforge, then walk south into Ironforge.
+  goto 81.5,59.2 era "Light's Hope Chapel flight master"
+  fly "Ironforge"
+
+step Travel to Ironforge (2/2)
+  zone map 1455
+  goto 43.5,52.6 era "Walk south into Ironforge"
+
+step Deliana
+  zone map 1455
+  turnin 8956 @43.5,52.6 era
+
+step Deliana
+  tip Deliana in Ironforge.
+  accept 8960 @43.5,52.6 era
+
+step Travel to Searing Gorge (1/2)
+  zone map 1455
+  tip The way to Searing Gorge: fly to Thorium Point, then walk south into Searing Gorge.
+  goto 55.9,47.9 era "Ironforge flight master"
+  fly "Thorium Point"
+
+step Travel to Searing Gorge (2/2)
+  zone map 1427
+  goto 39.8,96.5 era "Walk south into Searing Gorge"
+
+step Bodley
+  zone map 1427
+  tip Bodley is a ghost in Blackrock Mountain: you see him with the Extra-Dimensional Ghost Revealer.
+  turnin 8960 @39.8,96.5 era
+  accept 8961 @39.8,96.5 era
+
+step Three Kings of Flame
+  tip Lord Incendius in Blackrock Depths, Pyroguard Emberseer in Upper Blackrock Spire and the Duke of Cynders, an elite in Silithus. The data has no source for the Hallowed Brazier: see the quest text.
+  collect 21987 x1 quest 8961.1 @34.8,85.3 era group 5
+
+step Three Kings of Flame
+  tip Lord Incendius in Blackrock Depths, Pyroguard Emberseer in Upper Blackrock Spire and the Duke of Cynders, an elite in Silithus. The data has no source for the Hallowed Brazier: see the quest text.
+  collect 21988 x1 quest 8961.2 @34.8,85.3 era group 5
+  collect 22014 x1 quest 8961.4 @34.8,85.3 era group 5
+
+step Travel to Silithus (1/3)
+  zone map 1427
+  tip The way to Silithus: fly to Menethil Harbor, then boat to Theramore, then fly to Cenarion Hold.
+  goto 37.9,30.4 era "Thorium Point flight master"
+  fly "Menethil Harbor"
+
+step Travel to Silithus (2/3)
+  zone map 1437
+  goto 4.7,63.8 era "Boat to Theramore"
+
+step Travel to Silithus (3/3)
+  zone map 1445
+  goto 67.5,51.2 era "Theramore flight master"
+  fly "Cenarion Hold"
+
+step Three Kings of Flame
+  zone map 1451
+  tip Lord Incendius in Blackrock Depths, Pyroguard Emberseer in Upper Blackrock Spire and the Duke of Cynders, an elite in Silithus. The data has no source for the Hallowed Brazier: see the quest text. Cinder of Cynders is elite: bring a group.
+  collect 21989 x1 quest 8961.3 group 5
+
+step Travel to Searing Gorge (1/3)
+  zone map 1451
+  tip The way to Searing Gorge: fly to Theramore, then boat to Menethil Harbor, then fly to Thorium Point.
+  goto 50.7,34.6 era "Cenarion Hold flight master"
+  fly "Theramore"
+
+step Travel to Searing Gorge (2/3)
+  zone map 1445
+  goto 71.7,56.7 era "Boat to Menethil Harbor"
+
+step Travel to Searing Gorge (3/3)
+  zone map 1437
+  goto 9.5,59.7 era "Menethil Harbor flight master"
+  fly "Thorium Point"
+
+step Bodley
+  zone map 1427
+  turnin 8961 @39.8,96.5 era
+  accept 8962 @39.8,96.5 era
+
+step Travel to Silithus (1/3)
+  zone map 1427
+  tip The way to Silithus: fly to Menethil Harbor, then boat to Theramore, then fly to Cenarion Hold.
+  goto 37.9,30.4 era "Thorium Point flight master"
+  fly "Menethil Harbor"
+
+step Travel to Silithus (2/3)
+  zone map 1437
+  goto 4.7,63.8 era "Boat to Theramore"
+
+step Travel to Silithus (3/3)
+  zone map 1445
+  goto 67.5,51.2 era "Theramore flight master"
+  fly "Cenarion Hold"
+
+step Components of Importance
+  zone map 1451
+  tip The Druidical Remains: the elite Hive'Regal silithids of Silithus drop them. Druidical Remains is elite: bring a group.
+  collect 22226 x1 quest 8962.1 group 5
+
+step Travel to Searing Gorge (1/3)
+  zone map 1451
+  tip The way to Searing Gorge: fly to Theramore, then boat to Menethil Harbor, then fly to Thorium Point.
+  goto 50.7,34.6 era "Cenarion Hold flight master"
+  fly "Theramore"
+
+step Travel to Searing Gorge (2/3)
+  zone map 1445
+  goto 71.7,56.7 era "Boat to Menethil Harbor"
+
+step Travel to Searing Gorge (3/3)
+  zone map 1437
+  goto 9.5,59.7 era "Menethil Harbor flight master"
+  fly "Thorium Point"
+
+step Bodley
+  zone map 1427
+  turnin 8962 @39.8,96.5 era
+  accept 8966 @39.8,96.5 era
+
+step The Left Piece of Lord Valthalak's Amulet
+  tip Light the Brazier of Beckoning in Lower Blackrock Spire to summon Mor Grayhoof.
+  kill 16080 quest 8966.1 @34.8,85.3 era group 5
+  collect 21984 x1 quest 8966.2 @34.8,85.3 era group 5
+
+step Bodley
+  turnin 8966 @39.8,96.5 era
+  accept 8970 @39.8,96.5 era
+
+step Travel to Dustwallow Marsh (1/2)
+  zone map 1427
+  tip The way to Dustwallow Marsh: fly to Menethil Harbor, then boat to Theramore.
+  goto 37.9,30.4 era "Thorium Point flight master"
+  fly "Menethil Harbor"
+
+step Travel to Dustwallow Marsh (2/2)
+  zone map 1437
+  goto 4.7,63.8 era "Boat to Theramore"
+
+step I See Alcaz Island In Your Future...
+  zone map 1445
+  tip Bloodkelp from the naga of Alcaz Island, Dustwallow Marsh.
+  collect 22094 x20 quest 8970.1
+
+step Travel to Searing Gorge (1/2)
+  zone map 1445
+  tip The way to Searing Gorge: boat to Menethil Harbor, then fly to Thorium Point.
+  goto 71.7,56.7 era "Boat to Menethil Harbor"
+
+step Travel to Searing Gorge (2/2)
+  zone map 1437
+  goto 9.5,59.7 era "Menethil Harbor flight master"
+  fly "Thorium Point"
+
+step Bodley
+  zone map 1427
+  turnin 8970 @39.8,96.5 era
+  accept 8986 @39.8,96.5 era
+
+step Travel to Silithus (1/3)
+  zone map 1427
+  tip The way to Silithus: fly to Menethil Harbor, then boat to Theramore, then fly to Cenarion Hold.
+  goto 37.9,30.4 era "Thorium Point flight master"
+  fly "Menethil Harbor"
+
+step Travel to Silithus (2/3)
+  zone map 1437
+  goto 4.7,63.8 era "Boat to Theramore"
+
+step Travel to Silithus (3/3)
+  zone map 1445
+  goto 67.5,51.2 era "Theramore flight master"
+  fly "Cenarion Hold"
+
+step More Components of Importance
+  zone map 1451
+  tip The Druidical Remains again, from the Hive'Regal silithids of Silithus. Druidical Remains is elite: bring a group.
+  collect 22226 x1 quest 8986.1 group 5
+
+step Travel to Searing Gorge (1/3)
+  zone map 1451
+  tip The way to Searing Gorge: fly to Theramore, then boat to Menethil Harbor, then fly to Thorium Point.
+  goto 50.7,34.6 era "Cenarion Hold flight master"
+  fly "Theramore"
+
+step Travel to Searing Gorge (2/3)
+  zone map 1445
+  goto 71.7,56.7 era "Boat to Menethil Harbor"
+
+step Travel to Searing Gorge (3/3)
+  zone map 1437
+  goto 9.5,59.7 era "Menethil Harbor flight master"
+  fly "Thorium Point"
+
+step Bodley
+  zone map 1427
+  turnin 8986 @39.8,96.5 era
+  accept 8989 @39.8,96.5 era
+
+step The Right Piece of Lord Valthalak's Amulet
+  tip Summon Mor Grayhoof in Lower Blackrock Spire again.
+  kill 16080 quest 8989.1 @34.8,85.3 era group 5
+  collect 22048 x1 quest 8989.2 @34.8,85.3 era group 5
+
+step Bodley
+  turnin 8989 @39.8,96.5 era
+  accept 8994 @39.8,96.5 era
+
+step Final Preparations
+  tip Forty Blackrock Bracers from the Scarshield orcs of Blackrock Spire and the Scarshield Sentries in Blackrock Mountain; a Flask of Supreme Power from an alchemist or the auction house. Blackrock Bracer is elite: bring a group.
+  collect 22138 x40 quest 8994.1 group 5
+
+step Travel to Stormwind City (1/2)
+  zone map 1427
+  tip The way to Stormwind City: fly to Stormwind, then walk south-west into Stormwind City.
+  goto 37.9,30.4 era "Thorium Point flight master"
+  fly "Stormwind"
+
+step Travel to Stormwind City (2/2)
+  zone map 1453
+  goto 61.2,70.7 "Walk south-west into Stormwind City"
+
+step Final Preparations
+  zone map 1453
+  tip Forty Blackrock Bracers from the Scarshield orcs of Blackrock Spire and the Scarshield Sentries in Blackrock Mountain; a Flask of Supreme Power from an alchemist or the auction house. Blackrock Bracer is elite: bring a group.
+  collect 13512 x1 quest 8994.2 @61.2,70.7 -- Auction House, or craft it
+
+step Travel to Searing Gorge (1/2)
+  zone map 1453
+  tip The way to Searing Gorge: fly to Thorium Point, then walk north-east into Searing Gorge.
+  goto 66.3,62.7 era "Stormwind flight master"
+  fly "Thorium Point"
+
+step Travel to Searing Gorge (2/2)
+  zone map 1427
+  goto 39.8,96.5 era "Walk north-east into Searing Gorge"
+
+step Bodley
+  zone map 1427
+  turnin 8994 @39.8,96.5 era
+  accept 8995 @39.8,96.5 era
+
+step Mea Culpa, Lord Valthalak
+  tip Light the brazier in Upper Blackrock Spire to summon Lord Valthalak.
+  kill 16042 quest 8995.1 @34.8,85.3 era group 5
+  collect 22048 x1 quest 8995.2 @34.8,85.3 era group 5
+
+step Spirit of Lord Valthalak
+  tip Inside Blackrock Spire.
+  turnin 8995 @34.8,85.3 era
+  accept 8996 @34.8,85.3 era
+
+step Bodley
+  turnin 8996 @39.8,96.5 era
+  accept 8997 @39.8,96.5 era
+
+step Travel to Ironforge (1/2)
+  zone map 1427
+  tip The way to Ironforge: fly to Ironforge, then walk north into Ironforge.
+  goto 37.9,30.4 era "Thorium Point flight master"
+  fly "Ironforge"
+
+step Travel to Ironforge (2/2)
+  zone map 1455
+  goto 43.5,52.6 era "Walk north into Ironforge"
+
+step Deliana
+  zone map 1455
+  tip Back to Deliana in Ironforge.
+  turnin 8997 @43.5,52.6 era
+  accept 9004 @43.5,52.6 era
+
+step Travel to Searing Gorge (1/2)
+  zone map 1455
+  tip The way to Searing Gorge: fly to Thorium Point, then walk south into Searing Gorge.
+  goto 55.9,47.9 era "Ironforge flight master"
+  fly "Thorium Point"
+
+step Travel to Searing Gorge (2/2)
+  zone map 1427
+  goto 34.8,85.3 era "Walk south into Searing Gorge"
+
+step Saving the Best for Last
+  zone map 1427
+  tip Dungeon Set 1 pieces drop from the bosses of Stratholme, Scholomance, Blackrock Spire and Dire Maul; the auction house often has them.
+  collect 16707 x1 quest 9004.1 @34.8,85.3 era group 5
+  collect 16721 x1 quest 9004.2 @34.8,85.3 era group 5
+
+step Travel to Ironforge (1/2)
+  zone map 1427
+  tip The way to Ironforge: fly to Ironforge, then walk north into Ironforge.
+  goto 37.9,30.4 era "Thorium Point flight master"
+  fly "Ironforge"
+
+step Travel to Ironforge (2/2)
+  zone map 1455
+  goto 43.5,52.6 era "Walk north into Ironforge"
+
+step Deliana
+  zone map 1455
+  turnin 9004 @43.5,52.6 era

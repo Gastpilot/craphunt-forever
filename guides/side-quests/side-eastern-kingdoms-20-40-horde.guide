@@ -1,0 +1,247 @@
+# From Craphunt's Forever Expansion (craphunt/side-eastern-kingdoms-20-40-horde), merged into Craphunt Forever 0.7.0.
+guide craphunt-forever/side-eastern-kingdoms-20-40-horde
+title Eastern Kingdoms 20-40: Forever side quests (Horde)
+category Miscellaneous
+folder Craphunt · Side quests: Eastern Kingdoms
+faction Horde
+levels 20-40
+zone map 1416
+coords live
+keywords Eastern Kingdoms, Forever, side quests, new quests
+why Forever's new quests in Eastern Kingdoms (levels 20 to 40) that no other guide takes.
+
+step Caravaneer Ruzzgot
+  zone map 1434
+  when available 95322
+  accept 95322 @27.4,74.1 era
+
+step Caravaneer Ruzzgot
+  when available 95325
+  accept 95325 @27.4,74.1 era
+
+step Caravaneer Ruzzgot
+  when onquest 95322
+  turnin 95322 @27.4,74.1 era
+
+step Gemmil
+  when available 97453
+  accept 97453 @32.8,28.4 era
+
+step Carnivorous Weed
+  kill 269175 quest 97453.1
+
+step Nerrist
+  when onquest 97453
+  turnin 97453 @32.7,29.2 era
+
+step Venture Co. Ledger
+  when available 95326
+  accept 95326 @42.8,18.5 era
+
+step Ruzzgot's Shipment
+  collect 268810 quest 95326.1
+
+step Venture Co. Ledger
+  when onquest 95325
+  turnin 95325 @42.8,18.5 era
+
+step Caravaneer Ruzzgot
+  when onquest 95326
+  turnin 95326 @27.4,74.1 era
+
+step Travel to Silverpine Forest (1/3)
+  zone map 1434
+  when available 421
+  tip The way to Silverpine Forest: fly to Grom'gol, then zeppelin to Undercity, then ride the elevator down, then fly to The Sepulcher, then walk north into Silverpine Forest.
+  goto 26.8,77 era "Booty Bay flight master"
+  fly "Grom'gol"
+  goto 31.5,29.4 era "Zeppelin to Undercity"
+
+step Travel to Silverpine Forest (2/3)
+  zone map 1458
+  when available 421
+  goto 65.9,50.7 era "Ride the elevator down"
+  goto 63.1,48.3 era "Undercity flight master"
+  fly "The Sepulcher"
+
+step Travel to Silverpine Forest (3/3)
+  zone map 1421
+  when available 421
+  goto 44.2,39.8 era "Walk north into Silverpine Forest"
+
+step Dalar Dawnweaver
+  zone map 1421
+  when available 421
+  accept 421 @44.2,39.8 era
+
+step Moonrage Whitescalp
+  kill 1769 quest 421.1
+
+step Dalar Dawnweaver
+  when available 422
+  accept 422 @44.2,39.8 era
+
+step Dalar Dawnweaver
+  when onquest 421
+  turnin 421 @44.2,39.8 era
+
+step Remedy of Arugal
+  collect 3155 x1 quest 422.1 @52.8,28.6 era
+
+step Dalar Dawnweaver
+  when available 423
+  accept 423 @44.2,39.8 era
+
+step Dalar Dawnweaver
+  when onquest 422
+  turnin 422 @44.2,39.8 era
+
+step Glutton Shackle
+  collect 3156 x6 quest 423.1
+  collect 3157 x3 quest 423.2
+
+step Dalar Dawnweaver
+  when available 424
+  accept 424 @44.2,39.8 era
+
+step Dalar Dawnweaver
+  when onquest 423
+  turnin 423 @44.2,39.8 era
+
+step Head of Grimson
+  collect 3634 x1 quest 424.1 @58.6,44.9 era
+
+step Dalar Dawnweaver
+  when available 99
+  accept 99 @44.2,39.8 era
+
+step Dalar Dawnweaver
+  when onquest 424
+  turnin 424 @44.2,39.8 era
+
+step Pyrewood Shackle
+  tip Pyrewood Shackle is elite: grouping up is advised.
+  collect 3218 x6 quest 99.1 optional group 3
+
+step Dalar Dawnweaver
+  when available 98299
+  accept 98299 @44.2,39.8 era
+
+step Dalar Dawnweaver
+  when complete 99
+  turnin 99 @44.2,39.8 era
+
+step Haggard Refugee
+  kill 2053 quest 98299.1
+  kill 2054 quest 98299.2
+
+step Dalar Dawnweaver
+  when onquest 98299
+  turnin 98299 @44.2,39.8 era
+
+step Travel to Alterac Mountains (1/2)
+  zone map 1421
+  when available 527
+  tip The way to Alterac Mountains: fly to Tarren Mill, then walk east into Alterac Mountains.
+  goto 45.6,42.4 era "The Sepulcher flight master"
+  fly "Tarren Mill"
+
+step Travel to Alterac Mountains (2/2)
+  zone map 1416
+  when available 527
+  goto 61.1,82.1 era "Walk east into Alterac Mountains"
+
+step High Executor Darthalia
+  zone map 1416
+  when available 527
+  accept 527 @61.1,82.1 era
+
+step Singed Note
+  when available 95534
+  collect 213421 x1
+  accept 95534
+
+step Hillsbrad Farmer
+  kill 2266 quest 527.1
+  kill 2360 quest 527.2 @26.3,99.1 era
+  kill 232 quest 527.3 @27.8,98.7 era
+
+step Travel to Arathi Highlands (1/2)
+  zone map 1424
+  when available 95143
+  tip The way to Arathi Highlands: fly to Hammerfall, then walk east into Arathi Highlands.
+  goto 60.2,18.8 era "Tarren Mill flight master"
+  fly "Hammerfall"
+
+step Travel to Arathi Highlands (2/2)
+  zone map 1417
+  when available 95143
+  goto 74.7,36.3 era "Walk east into Arathi Highlands"
+
+step Tor'gan
+  zone map 1417
+  when available 95143
+  accept 95143 @74.7,36.3 era
+
+step Travel to Hillsbrad Foothills (1/2)
+  zone map 1417
+  when onquest 95534
+  tip The way to Hillsbrad Foothills: fly to Tarren Mill, then walk west into Hillsbrad Foothills.
+  goto 73.1,32.6 era "Hammerfall flight master"
+  fly "Tarren Mill"
+
+step Travel to Hillsbrad Foothills (2/2)
+  zone map 1424
+  when onquest 95534
+  goto 48.6,59 era "Walk west into Hillsbrad Foothills"
+
+step Kundric Zanden
+  zone map 1424
+  when onquest 95534
+  complete 95534 @60.03,45.65 -- Discover the fiery mystery of Strahnbrad
+  turnin 95534 @48.6,59 era
+
+step Farmer Getz
+  kill 2403 quest 527.4
+
+step High Executor Darthalia
+  when available 528
+  accept 528 @62.3,20.4 era
+
+step High Executor Darthalia
+  when onquest 527
+  turnin 527 @62.3,20.4 era
+
+step Hillsbrad Peasant
+  kill 2267 quest 528.1
+
+step High Executor Darthalia
+  when available 98094
+  accept 98094 @62.3,20.4 era
+
+step High Executor Darthalia
+  when onquest 528
+  turnin 528 @62.3,20.4 era
+
+step Deathstalker Masoj
+  when available 98095
+  accept 98095 @63.6,53.1 era
+
+step Deathstalker Masoj
+  when onquest 98094
+  turnin 98094 @63.6,53.1 era
+
+step Southern vial placed
+  complete 98095
+
+step Northern vial placed
+  complete 98095
+
+step Western vial placed
+  zone map 1416
+  complete 98095
+
+step Deathstalker Masoj
+  zone map 1424
+  when onquest 98095
+  turnin 98095 @63.6,53.1 era

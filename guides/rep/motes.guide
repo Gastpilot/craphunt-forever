@@ -1,0 +1,244 @@
+# Kirin Tor (Alliance, Dalaran) and Earthen Ring (Horde, Mulgore): Unstable Magic gives the Arcane
+# Censer, then More Unstable Magic takes 5 Motes of Unstable Magic for 150 reputation and 65 silver
+# (players report it stops at Honored). Quests from Forever's quest data; farm spots and drop rates from
+# ConquestCapped's Earthen Ring guide (Wowhead data, few kills recorded).
+guide craphunt-forever/rep-motes
+title Kirin Tor / Earthen Ring: mote farm
+category Reputation
+folder Craphunt · Reputation farms
+levels 58-60
+zone map 1427
+coords live
+keywords kirin tor, earthen ring, motes, unstable magic, arcane censer, dalaran, azure, cloudy, searing gorge
+collects 274964
+why Motes of Unstable Magic are the repeatable way to Honored with the Kirin Tor or the Earthen Ring.
+pitch Farm Motes of Unstable Magic in Searing Gorge and hand them in, 5 at a time.
+pro Pays 65 silver per hand-in on top of the reputation
+con Motes only drop while the Arcane Censer burns (two hours)
+
+step Archmage Celindra
+  only Alliance
+  zone map 1416
+  tip Archmage Celindra is in the Violet Citadel of Dalaran, in the Alterac Mountains.
+  accept 96603
+
+step Nuara Tremorhoof
+  only Horde
+  zone map 1412
+  tip Nuara Tremorhoof stands at the Earthen Ring camp on Skywatcher Plateau, north-west Mulgore.
+  accept 98477
+
+step Travel to Searing Gorge (1/2)
+  zone map 1424
+  only Alliance
+  tip The way to Searing Gorge: fly to Thorium Point, then walk south into Searing Gorge.
+  goto 49.4,52.1 era "Southshore flight master"
+  fly "Thorium Point"
+
+step Travel to Searing Gorge (2/2)
+  zone map 1427
+  only Alliance
+  goto 25.2,75.2 "Walk south into Searing Gorge"
+
+step Travel to Searing Gorge (1/5)
+  zone map 1412
+  only Horde
+  tip The way to Searing Gorge: walk to Thunder Bluff, then fly to Orgrimmar, then walk to Durotar, then zeppelin to Grom'gol, then fly to Thorium Point.
+  goto 39.0,19.1 era "Walk to Thunder Bluff"
+
+step Travel to Searing Gorge (2/5)
+  zone map 1456
+  only Horde
+  goto 46.6,49.9 era "Thunder Bluff flight master"
+  fly "Orgrimmar"
+
+step Travel to Searing Gorge (3/5)
+  zone map 1454
+  only Horde
+  goto 52.5,84.4 era "Walk to Durotar"
+
+step Travel to Searing Gorge (4/5)
+  zone map 1411
+  only Horde
+  goto 50.7,12.9 era "Zeppelin to Grom'gol"
+
+step Travel to Searing Gorge (5/5)
+  zone map 1434
+  only Horde
+  goto 32.5,29.3 era "Grom'gol flight master"
+  fly "Thorium Point"
+
+step Mote farm: Searing Gorge
+  zone map 1427
+  loop
+  tip Unstable Magic gives you the Arcane Censer: motes only drop while its two-hour buff is on you, so light it first. The Anvilrage Overseers (level 48 elites) in the south-west of Searing Gorge drop motes about every third kill. Other spots from the same data: outside Blackmaw Hold in Azshara, Blackmaw Hold itself and Blackrock Spire. Motes are bind on pickup since 20 November.
+  goto 25.2,75.2
+  use 275730 @25.2,75.2
+  goto 24.7,80.5
+  goto 24.7,87.1
+  collect 274964 x10
+
+step Travel to Alterac Mountains (1/2)
+  zone map 1427
+  only Alliance
+  tip The way to Alterac Mountains: fly to Southshore, then walk north into Alterac Mountains.
+  goto 37.9,30.4 era "Thorium Point flight master"
+  fly "Southshore"
+
+step Travel to Alterac Mountains (2/2)
+  zone map 1416
+  only Alliance
+  goto 14.2,60.0 era "Walk north into Alterac Mountains"
+
+step Unstable Magic
+  only Alliance
+  zone map 1416
+  turnin 96603
+
+step Travel to Mulgore (1/5)
+  zone map 1427
+  only Horde
+  tip The way to Mulgore: fly to Grom'gol, then zeppelin to Orgrimmar, then walk to Orgrimmar, then fly to Thunder Bluff, then walk to Mulgore.
+  goto 34.8,30.6 era "Thorium Point flight master"
+  fly "Grom'gol"
+
+step Travel to Mulgore (2/5)
+  zone map 1434
+  only Horde
+  goto 31.4,29.9 era "Zeppelin to Orgrimmar"
+
+step Travel to Mulgore (3/5)
+  zone map 1411
+  only Horde
+  goto 45.5,12.3 era "Walk to Orgrimmar"
+
+step Travel to Mulgore (4/5)
+  zone map 1454
+  only Horde
+  goto 45.3,63.8 era "Orgrimmar flight master"
+  fly "Thunder Bluff"
+
+step Travel to Mulgore (5/5)
+  zone map 1456
+  only Horde
+  goto 51.2,31.5 era "Walk to Mulgore"
+
+step Unstable Magic
+  only Horde
+  zone map 1412
+  turnin 98477
+
+step Travel to Searing Gorge (1/2)
+  zone map 1424
+  only Alliance
+  tip The way to Searing Gorge: fly to Thorium Point, then walk south into Searing Gorge.
+  goto 49.4,52.1 era "Southshore flight master"
+  fly "Thorium Point"
+
+step Travel to Searing Gorge (2/2)
+  zone map 1427
+  only Alliance
+  goto 25.2,75.2 "Walk south into Searing Gorge"
+
+step Travel to Searing Gorge (1/5)
+  zone map 1412
+  only Horde
+  tip The way to Searing Gorge: walk to Thunder Bluff, then fly to Orgrimmar, then walk to Durotar, then zeppelin to Grom'gol, then fly to Thorium Point.
+  goto 39.0,19.1 era "Walk to Thunder Bluff"
+
+step Travel to Searing Gorge (2/5)
+  zone map 1456
+  only Horde
+  goto 46.6,49.9 era "Thunder Bluff flight master"
+  fly "Orgrimmar"
+
+step Travel to Searing Gorge (3/5)
+  zone map 1454
+  only Horde
+  goto 52.5,84.4 era "Walk to Durotar"
+
+step Travel to Searing Gorge (4/5)
+  zone map 1411
+  only Horde
+  goto 50.7,12.9 era "Zeppelin to Grom'gol"
+
+step Travel to Searing Gorge (5/5)
+  zone map 1434
+  only Horde
+  goto 32.5,29.3 era "Grom'gol flight master"
+  fly "Thorium Point"
+
+step More motes
+  zone map 1427
+  loop
+  tip Five motes per hand-in. Light the censer again when its buff runs out.
+  goto 25.2,75.2
+  goto 24.7,80.5
+  goto 24.7,87.1
+  collect 274964 x5
+
+step Travel to Alterac Mountains (1/2)
+  zone map 1427
+  only Alliance
+  tip The way to Alterac Mountains: fly to Southshore, then walk north into Alterac Mountains.
+  goto 37.9,30.4 era "Thorium Point flight master"
+  fly "Southshore"
+
+step Travel to Alterac Mountains (2/2)
+  zone map 1416
+  only Alliance
+  goto 14.2,60.0 era "Walk north into Alterac Mountains"
+
+step More Unstable Magic
+  only Alliance
+  zone map 1416
+  tip Hand in again whenever you carry five motes: players report the quest stops at Honored.
+  accept 96602
+  turnin 96602
+
+step Travel to Mulgore (1/5)
+  zone map 1427
+  only Horde
+  tip The way to Mulgore: fly to Grom'gol, then zeppelin to Orgrimmar, then walk to Orgrimmar, then fly to Thunder Bluff, then walk to Mulgore.
+  goto 34.8,30.6 era "Thorium Point flight master"
+  fly "Grom'gol"
+
+step Travel to Mulgore (2/5)
+  zone map 1434
+  only Horde
+  goto 31.4,29.9 era "Zeppelin to Orgrimmar"
+
+step Travel to Mulgore (3/5)
+  zone map 1411
+  only Horde
+  goto 45.5,12.3 era "Walk to Orgrimmar"
+
+step Travel to Mulgore (4/5)
+  zone map 1454
+  only Horde
+  goto 45.3,63.8 era "Orgrimmar flight master"
+  fly "Thunder Bluff"
+
+step Travel to Mulgore (5/5)
+  zone map 1456
+  only Horde
+  goto 51.2,31.5 era "Walk to Mulgore"
+
+step More Unstable Magic
+  only Horde
+  zone map 1412
+  tip Hand in again whenever you carry five motes: players report the quest stops at Honored.
+  accept 98476
+  turnin 98476
+
+step Azure recipes
+  only Alliance
+  zone map 1416
+  tip At Friendly, Archmage Alvareaux in the Violet Citadel sells the eight Azure recipes (Blacksmithing, Leatherworking, Tailoring; skill 175).
+  talk 32287 optional
+
+step Cloudy recipes
+  only Horde
+  zone map 1412
+  tip At Friendly, Sutara Plainstalker at the Earthen Ring camp sells the eight Cloudy recipes (Blacksmithing, Leatherworking, Tailoring; skill 175).
+  talk 264078 optional

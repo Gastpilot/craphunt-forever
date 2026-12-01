@@ -1,0 +1,261 @@
+# Onyxia's Lair attunement, Alliance: Dragonkin Menace to the Drakefire Amulet. Chain and places from
+# Forever's quest data; Forever keeps the attunement (data/codex/attunements.json: every raid member
+# carries the Drakefire Amulet). Marshal Windsor and the Jail Break are inside Blackrock Depths.
+guide craphunt-forever/onyxia-alliance
+title Onyxia attunement (Alliance)
+category Dungeons
+folder Craphunt · Keys and attunements
+faction Alliance
+levels 54-60
+zone map 1428
+coords live
+keywords onyxia, attunement, drakefire amulet, windsor, dragonkin menace, true masters, masquerade, drakkisath, haleh
+collects 16309
+reward item 16309
+why Every raider entering Onyxia's Lair carries the Drakefire Amulet: this is the Alliance chain for it.
+pitch The whole Alliance chain to the Drakefire Amulet.
+pro One guide from Morgan's Vigil to Haleh
+con Needs Blackrock Depths and Upper Blackrock Spire groups and elite dragonkin
+
+step Helendis Riverhorn
+  tip Morgan's Vigil in the Burning Steppes. If you already carry the Drakefire Amulet, this guide is done.
+  accept 4182
+
+step Dragonkin Menace
+  tip The dragonspawn, drakes and wyrmkin are elite: bring a friend or two.
+  kill 7047 x15 quest 4182.1
+  kill 7040 x10 quest 4182.2 group 3
+  kill 7044 quest 4182.3 group 3
+  kill 7041 x4 quest 4182.4 group 3
+
+step Helendis Riverhorn
+  turnin 4182
+  accept 4183
+
+step Travel to Redridge Mountains (1/2)
+  zone map 1428
+  tip The way to Redridge Mountains: fly to Lakeshire, then walk south-west into Redridge Mountains.
+  goto 84.4,68.3 era "Morgan's Vigil flight master"
+  fly "Lakeshire"
+
+step Travel to Redridge Mountains (2/2)
+  zone map 1433
+  goto 24.9,44.5 "Walk south-west into Redridge Mountains"
+
+step Magistrate Solomon
+  zone map 1433
+  tip Lakeshire town hall, Redridge Mountains.
+  turnin 4183
+  accept 4184
+
+step Travel to Stormwind City (1/2)
+  zone map 1433
+  tip The way to Stormwind City: fly to Stormwind, then walk west into Stormwind City.
+  goto 30.4,59.0 era "Lakeshire flight master"
+  fly "Stormwind"
+
+step Travel to Stormwind City (2/2)
+  zone map 1453
+  goto 80.2,38.4 "Walk west into Stormwind City"
+
+step Highlord Bolvar Fordragon
+  zone map 1453
+  tip Stormwind Keep.
+  turnin 4184
+  accept 4185
+  talk 1749 quest 4185.1
+
+step Bolvar again
+  turnin 4185
+  accept 4186
+
+step Travel to Redridge Mountains (1/2)
+  zone map 1453
+  tip The way to Redridge Mountains: fly to Lakeshire, then walk east into Redridge Mountains.
+  goto 66.3,62.7 era "Stormwind flight master"
+  fly "Lakeshire"
+
+step Travel to Redridge Mountains (2/2)
+  zone map 1433
+  goto 24.9,44.5 "Walk east into Redridge Mountains"
+
+step Magistrate Solomon
+  zone map 1433
+  turnin 4186
+  accept 4223
+
+step Travel to Burning Steppes (1/2)
+  zone map 1433
+  tip The way to Burning Steppes: fly to Morgan's Vigil, then walk north-east into Burning Steppes.
+  goto 30.4,59.0 era "Lakeshire flight master"
+  fly "Morgan's Vigil"
+
+step Travel to Burning Steppes (2/2)
+  zone map 1428
+  goto 84.7,69.0 era "Walk north-east into Burning Steppes"
+
+step Marshal Maxwell
+  zone map 1428
+  tip Morgan's Vigil.
+  turnin 4223
+  accept 4224
+
+step Ragged John
+  tip Ragged John lives in the north of the Burning Steppes.
+  talk 9563 quest 4224.1
+
+step Marshal Maxwell
+  turnin 4224
+  accept 4241
+
+step Travel to Searing Gorge (1/2)
+  zone map 1428
+  tip The way to Searing Gorge: fly to Thorium Point, then walk north-west into Searing Gorge.
+  goto 84.4,68.3 era "Morgan's Vigil flight master"
+  fly "Thorium Point"
+
+step Travel to Searing Gorge (2/2)
+  zone map 1427
+  goto 34.8,85.3 era "Walk north-west into Searing Gorge"
+
+step Marshal Windsor
+  zone map 1427
+  tip Inside Blackrock Depths: Marshal Windsor sits in the prison. In the same run, look for A Crumpled Up Note from the Anvilrage guards (it starts its quest), and take the Lost Information from General Angerforge and Golem Lord Argelmach.
+  turnin 4241 @34.8,85.3 era
+  accept 4242 @34.8,85.3 era
+
+step Travel to Burning Steppes (1/2)
+  zone map 1427
+  tip The way to Burning Steppes: fly to Morgan's Vigil, then walk south-east into Burning Steppes.
+  goto 37.9,30.4 era "Thorium Point flight master"
+  fly "Morgan's Vigil"
+
+step Travel to Burning Steppes (2/2)
+  zone map 1428
+  goto 84.7,69.0 era "Walk south-east into Burning Steppes"
+
+step Marshal Maxwell
+  zone map 1428
+  turnin 4242
+
+step Travel to Searing Gorge (1/2)
+  zone map 1428
+  tip The way to Searing Gorge: fly to Thorium Point, then walk north-west into Searing Gorge.
+  goto 84.4,68.3 era "Morgan's Vigil flight master"
+  fly "Thorium Point"
+
+step Travel to Searing Gorge (2/2)
+  zone map 1427
+  goto 34.8,85.3 era "Walk north-west into Searing Gorge"
+
+step A Crumpled Up Note
+  zone map 1427
+  tip Back in Blackrock Depths.
+  collect 11446 @34.8,85.3 era group 5
+  accept 4264
+  turnin 4264 @34.8,85.3 era
+  accept 4282 @34.8,85.3 era
+
+step A Shred of Hope
+  collect 11464 quest 4282.1 @34.8,85.3 era group 5
+  collect 11465 quest 4282.2 @34.8,85.3 era group 5
+  turnin 4282 @34.8,85.3 era
+  accept 4322 @34.8,85.3 era
+
+step Jail Break!
+  tip Escort Marshal Windsor out of Blackrock Depths.
+  complete 4322 @34.8,85.3 era group 5
+
+step Travel to Burning Steppes (1/2)
+  zone map 1427
+  tip The way to Burning Steppes: fly to Morgan's Vigil, then walk south-east into Burning Steppes.
+  goto 37.9,30.4 era "Thorium Point flight master"
+  fly "Morgan's Vigil"
+
+step Travel to Burning Steppes (2/2)
+  zone map 1428
+  goto 84.7,69.0 era "Walk south-east into Burning Steppes"
+
+step Marshal Maxwell
+  zone map 1428
+  turnin 4322
+  accept 6402
+
+step Travel to Stormwind City (1/2)
+  zone map 1428
+  tip The way to Stormwind City: fly to Stormwind, then walk west into Stormwind City.
+  goto 84.4,68.3 era "Morgan's Vigil flight master"
+  fly "Stormwind"
+
+step Travel to Stormwind City (2/2)
+  zone map 1453
+  goto 73.6,91.0 "Walk west into Stormwind City"
+
+step Reginald Windsor
+  zone map 1453
+  tip At the gates of Stormwind.
+  turnin 6402
+  accept 6403
+
+step The Great Masquerade
+  tip Follow Reginald Windsor to Stormwind Keep and keep him alive.
+  complete 6403
+
+step Highlord Bolvar Fordragon
+  turnin 6403
+  accept 6501
+
+step Travel to Winterspring (1/2)
+  zone map 1453
+  tip The way to Winterspring: boat to Auberdine, then fly to Everlook.
+  goto 2.7,41.9 era "Boat to Auberdine"
+
+step Travel to Winterspring (2/2)
+  zone map 1439
+  goto 36.4,45.6 era "Auberdine flight master"
+  fly "Everlook"
+
+step Haleh
+  zone map 1452
+  tip Haleh is at the top of Mazthoril in Winterspring.
+  turnin 6501
+  accept 6502
+
+step Travel to Searing Gorge (1/3)
+  zone map 1452
+  tip The way to Searing Gorge: fly to Auberdine, then boat to Menethil Harbor, then fly to Thorium Point.
+  goto 62.3,36.6 era "Everlook flight master"
+  fly "Auberdine"
+
+step Travel to Searing Gorge (2/3)
+  zone map 1439
+  goto 32.3,44.1 era "Boat to Menethil Harbor"
+
+step Travel to Searing Gorge (3/3)
+  zone map 1437
+  goto 9.5,59.7 era "Menethil Harbor flight master"
+  fly "Thorium Point"
+
+step Blood of the Black Dragon Champion
+  zone map 1427
+  tip General Drakkisath, the last boss of Upper Blackrock Spire.
+  collect 16663 quest 6502.1 @34.8,85.3 era group 10
+
+step Travel to Winterspring (1/3)
+  zone map 1427
+  tip The way to Winterspring: fly to Stormwind, then boat to Auberdine, then fly to Everlook.
+  goto 37.9,30.4 era "Thorium Point flight master"
+  fly "Stormwind"
+
+step Travel to Winterspring (2/3)
+  zone map 1453
+  goto 2.7,41.9 era "Boat to Auberdine"
+
+step Travel to Winterspring (3/3)
+  zone map 1439
+  goto 36.4,45.6 era "Auberdine flight master"
+  fly "Everlook"
+
+step The Drakefire Amulet
+  zone map 1452
+  turnin 6502

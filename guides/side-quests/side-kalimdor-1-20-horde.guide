@@ -1,0 +1,115 @@
+# From Craphunt's Forever Expansion (craphunt/side-kalimdor-1-20-horde), merged into Craphunt Forever 0.7.0.
+guide craphunt-forever/side-kalimdor-1-20-horde
+title Kalimdor 1-20: Forever side quests (Horde)
+category Miscellaneous
+folder Craphunt · Side quests: Kalimdor
+faction Horde
+levels 1-20
+zone map 1411
+coords live
+keywords Kalimdor, Forever, side quests, new quests
+why Forever's new quests in Kalimdor (levels 1 to 20) that no other guide takes.
+
+step Ukor's Lost Pack
+  when available 96876
+  collect 275722 x1
+  accept 96876
+
+step Ukor
+  when onquest 96876
+  turnin 96876 @52.1,68.3 era
+
+step Halikor's Hoof
+  when available 96877
+  collect 275723 x1
+  accept 96877
+
+step Travel to Orgrimmar (1/2)
+  zone map 1411
+  when onquest 96877
+  tip The way to Orgrimmar: walk to Orgrimmar, then walk north into Orgrimmar.
+  goto 45.5,12.3 era "Walk to Orgrimmar"
+
+step Travel to Orgrimmar (2/2)
+  zone map 1454
+  when onquest 96877
+  goto 63.3,44.8 era "Walk north into Orgrimmar"
+
+step Kamari
+  zone map 1454
+  when onquest 96877
+  turnin 96877 @63.3,44.8 era
+
+step Level 48
+  tip The next quests here open at this level: grind the mobs around you, or come back later.
+  level 48
+
+step Travel to Mulgore (1/3)
+  zone map 1454
+  when available 98477
+  tip The way to Mulgore: fly to Thunder Bluff, then walk to Mulgore, then walk south-west into Mulgore.
+  goto 45.3,63.8 era "Orgrimmar flight master"
+  fly "Thunder Bluff"
+
+step Travel to Mulgore (2/3)
+  zone map 1456
+  when available 98477
+  goto 51.2,31.5 era "Walk to Mulgore"
+
+step Travel to Mulgore (3/3)
+  zone map 1412
+  when available 98477
+  goto 33.5,22.7 "Walk south-west into Mulgore"
+
+step Nuara Tremorhoof
+  zone map 1412
+  when available 98477
+  accept 98477 @33.5,22.7
+
+step Travel to Un'Goro Crater (1/3)
+  zone map 1412
+  tip The way to Un'Goro Crater: walk to Thunder Bluff, then fly to Marshal's Refuge, then walk south into Un'Goro Crater.
+  goto 39.0,19.1 era "Walk to Thunder Bluff"
+
+step Travel to Un'Goro Crater (2/3)
+  zone map 1456
+  goto 46.6,49.9 era "Thunder Bluff flight master"
+  fly "Marshal's Refuge"
+
+step Travel to Un'Goro Crater (3/3)
+  zone map 1449
+  goto 38,75.5 era "Walk south into Un'Goro Crater"
+
+step Mote of Unstable Magic
+  zone map 1449
+  collect 274964 x10 quest 98477.1 @38,75.5 era
+
+step Travel to Mulgore (1/3)
+  zone map 1449
+  when available 98476
+  tip The way to Mulgore: fly to Thunder Bluff, then walk to Mulgore, then walk north into Mulgore.
+  goto 45.3,6.0 era "Marshal's Refuge flight master"
+  fly "Thunder Bluff"
+
+step Travel to Mulgore (2/3)
+  zone map 1456
+  when available 98476
+  goto 51.2,31.5 era "Walk to Mulgore"
+
+step Travel to Mulgore (3/3)
+  zone map 1412
+  when available 98476
+  goto 33.5,22.7 "Walk north into Mulgore"
+
+step Nuara Tremorhoof
+  zone map 1412
+  when available 98476
+  accept 98476 @33.5,22.7
+
+step Nuara Tremorhoof
+  when onquest 98477
+  turnin 98477 @33.5,22.7
+
+step Nuara Tremorhoof
+  when onquest 98476
+  turnin 98476 @33.5,22.7

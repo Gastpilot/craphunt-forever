@@ -1,0 +1,136 @@
+# From Craphunt's Forever Expansion (craphunt/dungeon-excavation-site-wetlands-alliance), merged into Craphunt Forever 0.7.0.
+guide craphunt-forever/dungeon-excavation-site-wetlands-alliance
+title Dungeon: Excavation Site: Wetlands (Alliance)
+category Dungeons
+folder Craphunt · Dungeon quests
+faction Alliance
+levels 26-32
+zone map 1437
+coords live
+keywords Excavation Site, Excavation Site: Wetlands, Whelgar's Excavation Site, Wetlands, Menethil Harbor, Caitlin Grassman, Ardin Grassman, Daewyn Songblade, Dorin Songblade, Rethiel, James Halloran, Prospector Whelgar, Titan Relic, Magellas, Highland Horror, Thicket Raptor, dungeon
+why Every Alliance quest of the Excavation Site: Wetlands in one run, from Menethil Harbor and the Wetlands.
+
+step Dorin Songblade
+  zone map 1433
+  tip In Lakeshire. His brother went missing in the excavation site: take this if you pass by.
+  accept 95772 @25.8,46.4 optional
+
+step Travel to Wetlands (1/2)
+  zone map 1433
+  tip The way to Wetlands: fly to Menethil Harbor, then walk north into Wetlands.
+  goto 30.4,59.0 era "Lakeshire flight master"
+  fly "Menethil Harbor"
+
+step Travel to Wetlands (2/2)
+  zone map 1437
+  goto 11.9,58.8 era "Walk north into Wetlands"
+
+step Caitlin Grassman
+  zone map 1437
+  tip In Menethil Harbor.
+  accept 95647 @11.9,58.8 era
+
+step Caitlin Grassman
+  when onquest 95737
+  turnin 95737 @11.9,58.8 era
+
+step James Halloran
+  when available 98815
+  tip The tanner in Menethil Harbor. He gives this after Young Crocolisk Skins.
+  accept 98815 @8.6,55.7 era
+
+step Rethiel the Greenwarden
+  when available 95646
+  tip He gives this after Blisters on the Land.
+  accept 95646 @56.4,40.4 era
+
+step Excavation Site: Wetlands
+  tip A dungeon for five players of about level 26 to 32, in Whelgar's Excavation Site.
+  enter "Excavation Site: Wetlands" @47.8,56.2 era
+
+step Thicket raptors
+  when onquest 98815
+  tip The Thicket raptors drop the hides.
+  collect 284845 x4 quest 98815.1 @47.8,56.2 era group 5
+
+step Highland Horror
+  when onquest 95646
+  tip A Highland Horror drops the root core.
+  collect 270180 quest 95646.1 group 5
+
+step Ardin Grassman
+  when onquest 95647
+  tip Ardin Grassman and Daewyn Songblade are somewhere inside.
+  talk 262681 quest 95647.1 @47.8,56.2 era group 5
+
+step Ardin Grassman
+  when onquest 95647
+  tip Inside, where you found him.
+  turnin 95647 @47.8,56.2 era
+  accept 95809 @47.8,56.2 era
+
+step Daewyn Songblade
+  when onquest 95772
+  tip Inside the excavation site.
+  turnin 95772 @47.8,56.2 era
+  accept 95795 @47.8,56.2 era
+
+step Relic Guardian
+  tip He drops a Titan Relic: it starts a quest for Prospector Whelgar.
+  collect 270865 x1 @47.8,56.2 era group 5
+  accept 95810 @50.7,61.1
+
+step Prospector Whelgar
+  when onquest 95810
+  tip At his camp in the Wetlands, west of the dig.
+  turnin 95810 @38.8,52.4 era
+  accept 98824 @38.8,52.4 era
+
+step Rethiel the Greenwarden
+  when complete 95646
+  turnin 95646 @56.4,40.4 era
+
+step Caitlin Grassman
+  when onquest 95809
+  tip In Menethil Harbor.
+  turnin 95809 @11.9,58.8 era
+
+step James Halloran
+  when complete 98815
+  turnin 98815 @8.6,55.7 era
+
+step Travel to Ironforge (1/2)
+  zone map 1437
+  when onquest 98824
+  tip The way to Ironforge: fly to Ironforge, then walk south-east into Ironforge.
+  goto 9.5,59.7 era "Menethil Harbor flight master"
+  fly "Ironforge"
+
+step Travel to Ironforge (2/2)
+  zone map 1455
+  when onquest 98824
+  goto 69.9,18.6 era "Walk south-east into Ironforge"
+
+step High Explorer Magellas
+  zone map 1455
+  when onquest 98824
+  tip In the Hall of Explorers.
+  turnin 98824 @69.9,18.6 era
+
+step Travel to Redridge Mountains (1/2)
+  zone map 1455
+  when onquest 95795
+  tip The way to Redridge Mountains: fly to Lakeshire, then walk south into Redridge Mountains.
+  goto 55.9,47.9 era "Ironforge flight master"
+  fly "Lakeshire"
+
+step Travel to Redridge Mountains (2/2)
+  zone map 1433
+  when onquest 95795
+  goto 25.8,46.4 "Walk south into Redridge Mountains"
+
+step Dorin Songblade
+  zone map 1433
+  when onquest 95795
+  tip In Lakeshire.
+  turnin 95795 @25.8,46.4

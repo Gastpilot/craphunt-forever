@@ -1,0 +1,122 @@
+# Everlook -> Darkwhisper Gorge -> Mount Hyjal, flight masters, and the Hyjal Postal Satchel chain.
+# Gorge waypoints: computed from Forever's NPC spawns (Hederine elites), see tools/gorge_path.py.
+guide craphunt-forever/hyjal-arrival
+title Getting to Mount Hyjal
+category Miscellaneous
+folder Craphunt · Mount Hyjal at 60
+levels 56-60
+zone map 1452
+coords live
+keywords hyjal, darkwhisper, gorge, everlook, mail, postal satchel, flight path
+collects 260307
+reward item 260307
+why The only road into Mount Hyjal, both of its flight masters, and an 18-slot bag on the way.
+pitch Walk into Mount Hyjal through Darkwhisper Gorge and learn its flight paths.
+pro An 18-slot bag from the mail chain
+con The gorge holds level 57-60 elites
+next craphunt-forever/hyjal-guardians, craphunt-forever/hyjal-barkskin
+
+step Everlook
+  tip Last stop before Hyjal: repair, empty your bags and set your hearthstone here. Hyjal has no inn of your faction until its outposts.
+  sethome "Everlook"
+  vendor nearest
+
+step Into Darkwhisper Gorge
+  tip Leave Everlook south along the road. The gorge holds Hederine elites (level 57-60): these waypoints keep the most distance from their spawn points, but the data knows nothing about walls, so follow the path on the ground.
+  goto 58.5,75.9 "Gorge mouth"
+  goto 57.9,78.2
+  goto 60.4,81.1
+  goto 57.2,82.7
+
+step Through the gorge
+  tip Keep to the middle of the path. A demon pack of level 60 stands near the far end: pass it on the edge, mounted.
+  goto 54.5,83.6
+  goto 51.9,83.3
+  goto 50.5,82.8 "Way into Mount Hyjal"
+
+step Mount Hyjal
+  zone map 2482
+  tip The gorge opens onto the Tainted Foothills of Mount Hyjal.
+  enter "Mount Hyjal" @85.5,73.2
+
+step Tainted Foothills flight master
+  tip Learn this flight path: Bluebell is neutral, so both factions use it.
+  talk 260626 -- Bluebell, flight master of the Tainted Foothills
+
+step Up to the summit camp
+  tip Follow the road north-west up the mountain to the druid camp on the Summit of Eternity.
+  goto 68.8,50.6 "Summit camp" r 30
+
+step Summit flight master
+  talk 41861 -- Fayran Elthas, flight master of the summit camp
+
+step Sebelia's mail
+  tip Sebelia is the summit camp's innkeeper. Her mail chain ends with the Hyjal Postal Satchel (18 slots) and the Hyjal Postal Clasp.
+  accept 93197
+
+step Travel to Winterspring (1/2)
+  zone map 1447
+  only Alliance
+  tip The way to Winterspring: fly to Everlook, then walk north-east into Winterspring.
+  goto 11.9,77.5 era "Talrendis Point flight master"
+  fly "Everlook"
+
+step Travel to Winterspring (2/2)
+  zone map 1452
+  only Alliance
+  goto 61.4,38.8 era "Walk north-east into Winterspring"
+
+step Travel to Winterspring (1/2)
+  zone map 1447
+  only Horde
+  tip The way to Winterspring: fly to Everlook, then walk north-east into Winterspring.
+  goto 21.9,49.7 era "Valormok flight master"
+  fly "Everlook"
+
+step Travel to Winterspring (2/2)
+  zone map 1452
+  only Horde
+  goto 61.4,38.8 era "Walk north-east into Winterspring"
+
+step Back to Everlook
+  zone map 1452
+  tip Fly back from the summit (the flight master knows Everlook once you have both), or walk back through the gorge.
+  turnin 93197
+  accept 93406
+
+step Missing mail
+  tip The mail lies with the Ice Thistle yetis in the hills north of Everlook.
+  collect 258323 x4 quest 93406.1
+
+step Innkeeper Vizzie
+  turnin 93406
+  accept 93269
+
+step Travel to Mount Hyjal (1/2)
+  zone map 1452
+  only Alliance
+  tip The way to Mount Hyjal: fly to Talrendis Point, then walk south-west into Mount Hyjal.
+  goto 62.3,36.6 era "Everlook flight master"
+  fly "Talrendis Point"
+
+step Travel to Mount Hyjal (2/2)
+  zone map 2482
+  only Alliance
+  goto 70.9,51.5 "Walk south-west into Mount Hyjal"
+
+step Travel to Mount Hyjal (1/2)
+  zone map 1452
+  only Horde
+  tip The way to Mount Hyjal: fly to Valormok, then walk south-west into Mount Hyjal.
+  goto 60.5,36.3 era "Everlook flight master"
+  fly "Valormok"
+
+step Travel to Mount Hyjal (2/2)
+  zone map 2482
+  only Horde
+  goto 70.9,51.5 "Walk south-west into Mount Hyjal"
+
+step Mail for the summit
+  zone map 2482
+  tip Fly to the summit camp, or walk the gorge again.
+  turnin 93269

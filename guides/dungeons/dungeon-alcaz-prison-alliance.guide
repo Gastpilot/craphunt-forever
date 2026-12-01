@@ -1,0 +1,169 @@
+# From Craphunt's Forever Expansion (craphunt/dungeon-alcaz-prison-alliance), merged into Craphunt Forever 0.7.0.
+guide craphunt-forever/dungeon-alcaz-prison-alliance
+title Dungeon: Alcaz Prison (Alliance)
+category Dungeons
+folder Craphunt · Dungeon quests
+faction Alliance
+levels 50-55
+zone map 1445
+coords live
+keywords Alcaz, Alcaz Island, Alcaz Prison, Sully McCleary, Mathias Shaw, Theramore, SI:7, Varian, Ca'zass, Questioner, Mason Connery, Zarla, Blazeroar, Lan'dalock, Renzik, dungeon
+why Every Alliance quest of Alcaz Prison in one run: SI:7's lead-in, the pick-ups, the run and the hand-ins.
+
+step Master Mathias Shaw
+  zone map 1453
+  tip In SI:7's building in Old Town.
+  accept 95194 @78.3,70.7
+
+step Travel to Dustwallow Marsh (1/3)
+  zone map 1453
+  tip The way to Dustwallow Marsh: fly to Booty Bay, then boat to Ratchet, then fly to Theramore.
+  goto 66.3,62.7 era "Stormwind flight master"
+  fly "Booty Bay"
+
+step Travel to Dustwallow Marsh (2/3)
+  zone map 1434
+  goto 26.4,73.6 era "Boat to Ratchet"
+
+step Travel to Dustwallow Marsh (3/3)
+  zone map 1413
+  goto 63.1,37.1 era "Ratchet flight master"
+  fly "Theramore"
+
+step Sully McCleary
+  zone map 1445
+  tip On the road into Theramore.
+  turnin 95194 @66.2,45.1 era
+  accept 95196 @66.2,45.1 era
+
+step Sully McCleary
+  tip He waits for you a little further in.
+  turnin 95196 @63.5,42.3 era
+  accept 95198 @63.5,42.3 era
+
+step Theramore mage tower
+  when onquest 95198
+  tip Use the SI:7 Disguise Kit near the mage tower and listen to Jaina and her inner circle.
+  goto 66.3,49 "Theramore mage tower" era r 30
+
+step Sully McCleary
+  turnin 95198 @63.5,42.3 era
+  accept 95262 @63.5,42.3 era
+  accept 96381 @63.5,42.3 era
+
+step Travel to Alterac Mountains (1/2)
+  zone map 1445
+  tip The way to Alterac Mountains: boat to Menethil Harbor, then fly to Southshore.
+  goto 71.7,56.7 era "Boat to Menethil Harbor"
+
+step Travel to Alterac Mountains (2/2)
+  zone map 1437
+  goto 9.5,59.7 era "Menethil Harbor flight master"
+  fly "Southshore"
+
+step Travel to Alterac Mountains
+  zone map 1416
+  tip The way to Alterac Mountains: walk north-west into Alterac Mountains.
+  goto 15.3,73.9 era "Walk north-west into Alterac Mountains"
+
+step Archmage Lan'dalock
+  zone map 1416
+  tip In Dalaran. He offers it from level 46.
+  accept 96772 @15.3,73.9 era
+
+step Travel to Dustwallow Marsh (1/2)
+  zone map 1424
+  tip The way to Dustwallow Marsh: fly to Menethil Harbor, then boat to Theramore.
+  goto 49.4,52.1 era "Southshore flight master"
+  fly "Menethil Harbor"
+
+step Travel to Dustwallow Marsh (2/2)
+  zone map 1437
+  goto 4.7,63.8 era "Boat to Theramore"
+
+step To Alcaz Prison
+  zone map 1445
+  tip A dungeon for five players of level 50 to 55. Its entrance is on Alcaz Island, off the north-east coast of Dustwallow Marsh: you need to swim or come by boat.
+  enter "Alcaz Prison" @75.4,13.9 era
+
+step Strashaz naga
+  tip The naga guards and their Tidemistress are spread through the prison. Their kills count wherever you meet them.
+  kill 255995 quest 96381.1 @75.4,13.9 era group 5
+  kill 255373 quest 96381.2 @75.4,13.9 era group 5
+  collect 273883 x1 quest 96381.3 @75.4,13.9 era group 5 -- Tidemistress Ca'zass drops her head.
+
+step Mason Connery
+  tip Mason Connery is a prisoner inside: he gives The Man in the Iron Chains. The Questioner drops the Ornate Shackle Key; bring it back to Mason, and he hands you More Valuable Than Gold.
+  collect 274029 x1 @75.4,13.9 era optional group 5 -- Ornate Shackle Key, from the Questioner.
+
+step Blazeroar
+  collect 276890 quest 96772.1 @75.4,13.9 era group 5
+
+step The King of Stormwind
+  tip Search the prison's depths for the King: The Secret Prison ends inside, and Somber News starts there.
+  turnin 95262 @75.4,13.9 era -- It ends inside, where you find what became of the King.
+
+step Sully McCleary
+  when onquest 95263 96381
+  turnin 96381 @63.5,42.3 era
+  turnin 95263 @63.5,42.3 era
+  accept 95264 @63.5,42.3 era
+
+step Travel to Alterac Mountains (1/2)
+  zone map 1445
+  when complete 96772
+  tip The way to Alterac Mountains: boat to Menethil Harbor, then fly to Southshore.
+  goto 71.7,56.7 era "Boat to Menethil Harbor"
+
+step Travel to Alterac Mountains (2/2)
+  zone map 1437
+  when complete 96772
+  goto 9.5,59.7 era "Menethil Harbor flight master"
+  fly "Southshore"
+
+step Travel to Alterac Mountains
+  zone map 1416
+  when complete 96772
+  tip The way to Alterac Mountains: walk north-west into Alterac Mountains.
+  goto 15.3,73.9 era "Walk north-west into Alterac Mountains"
+
+step Archmage Lan'dalock
+  zone map 1416
+  when complete 96772
+  tip In Dalaran.
+  turnin 96772 @15.3,73.9 era
+
+step Travel to Stormwind City (1/2)
+  zone map 1424
+  when onquest 95264
+  tip The way to Stormwind City: fly to Stormwind, then walk south into Stormwind City.
+  goto 49.4,52.1 era "Southshore flight master"
+  fly "Stormwind"
+
+step Travel to Stormwind City (2/2)
+  zone map 1453
+  when onquest 95264
+  goto 78.3,70.7 "Walk south into Stormwind City"
+
+step Master Mathias Shaw
+  zone map 1453
+  when onquest 95264
+  turnin 95264 @78.3,70.7
+
+step Connery's Trunk
+  zone map 1436
+  when onquest 96337
+  tip Mason's note leads to his hidden trunk in Westfall.
+  turnin 96337 @43.4,67.9 era
+
+step Renzik "The Shiv"
+  zone map 1453
+  when available 96377
+  tip In SI:7, beside Master Shaw. The Document Box came out of Connery's trunk.
+  accept 96377 @78.3,71.1
+  turnin 96377 @78.3,71.1
+
+step Renzik "The Shiv"
+  zone map 1445
+  when available 96377
+  collect 274041 quest 96377.1 @75.4,13.9

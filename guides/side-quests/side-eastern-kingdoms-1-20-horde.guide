@@ -1,0 +1,219 @@
+# From Craphunt's Forever Expansion (craphunt/side-eastern-kingdoms-1-20-horde), merged into Craphunt Forever 0.7.0.
+guide craphunt-forever/side-eastern-kingdoms-1-20-horde
+title Eastern Kingdoms 1-20: Forever side quests (Horde)
+category Miscellaneous
+folder Craphunt · Side quests: Eastern Kingdoms
+faction Horde
+levels 1-20
+zone map 1416
+coords live
+keywords Eastern Kingdoms, Forever, side quests, new quests
+why Forever's new quests in Eastern Kingdoms (levels 1 to 20) that no other guide takes.
+
+step Rix Xizzix
+  zone map 1434
+  when available 96379
+  accept 96379 @28.5,75.8 era
+
+step Rix Xizzix
+  when onquest 96379
+  turnin 96379 @28.5,75.8 era
+
+step Travel to Tirisfal Glades (1/2)
+  zone map 1434
+  when available 356
+  tip The way to Tirisfal Glades: fly to Grom'gol, then zeppelin to Undercity, then walk north into Tirisfal Glades.
+  goto 26.8,77 era "Booty Bay flight master"
+  fly "Grom'gol"
+  goto 31.5,29.4 era "Zeppelin to Undercity"
+
+step Travel to Tirisfal Glades (2/2)
+  zone map 1420
+  when available 356
+  goto 65.5,60.2 era "Walk north into Tirisfal Glades"
+
+step Deathguard Linnea
+  zone map 1420
+  when available 356
+  accept 356 @65.5,60.2 era
+
+step Deathguard Terrence
+  when available 96895
+  accept 96895 @61.4,53.4 era
+
+step Hadric Harlson
+  when available 96897
+  accept 96897 @65.9,61.1 era
+
+step Hadric Harlson
+  when available 96898
+  accept 96898 @65.9,61.1 era
+
+step Hadric Harlson
+  when available 96899
+  accept 96899 @65.9,61.1 era
+
+step Dark Neophyte
+  kill 267006 quest 96897.1
+  kill 275437 quest 96897.2
+  collect 275851 x12 quest 96898.1
+
+step Hadric Harlson
+  when onquest 96895
+  turnin 96895 @65.9,61.1 era
+
+step Hadric Harlson
+  when onquest 96897
+  turnin 96897 @65.9,61.1 era
+
+step Hadric Harlson
+  when onquest 96898
+  turnin 96898 @65.9,61.1 era
+
+step Bleeding Horror
+  kill 1529 quest 356.1
+  kill 1532 quest 356.2
+
+step Deathguard Linnea
+  when available 99156
+  accept 99156 @65.5,60.2 era
+
+step Deathguard Linnea
+  when onquest 356
+  turnin 356 @65.5,60.2 era
+
+step Riptear's Heart
+  tip Riptear's Heart is elite: grouping up is advised.
+  collect 286326 quest 99156.1 optional group 3
+
+step Deathguard Linnea
+  when complete 99156
+  turnin 99156 @65.5,60.2 era
+
+step Leonid Barthalomew the Revered
+  when available 96896
+  accept 96896 @22,44.7 era
+
+step Leonid Barthalomew the Revered
+  when available 98545
+  accept 98545 @22,44.7 era
+
+step Leonid Barthalomew the Revered
+  when onquest 96899
+  turnin 96899 @22,44.7 era
+
+step Leonid Barthalomew the Revered
+  when onquest 96896
+  turnin 96896 @22,44.7 era
+
+step Whispering Horror Residue
+  when available 95328
+  collect 268812 x1 @8.7,60.1 era
+  accept 95328
+
+step Whispering Horror Residue
+  tip Whispering Horror Residue is elite: grouping up is advised.
+  collect 268812 quest 95328.1 @8.7,60.1 era optional group 3
+
+step Travel to Silverpine Forest (1/2)
+  zone map 1458
+  when available 421
+  tip The way to Silverpine Forest: ride the elevator down, then fly to The Sepulcher, then walk south-east into Silverpine Forest.
+  goto 65.9,50.7 era "Ride the elevator down"
+  goto 63.1,48.3 era "Undercity flight master"
+  fly "The Sepulcher"
+
+step Travel to Silverpine Forest (2/2)
+  zone map 1421
+  when available 421
+  goto 44.2,39.8 era "Walk south-east into Silverpine Forest"
+
+step Dalar Dawnweaver
+  zone map 1421
+  when available 421
+  accept 421 @44.2,39.8 era
+
+step Moonrage Whitescalp
+  kill 1769 quest 421.1
+
+step Dalar Dawnweaver
+  when available 422
+  accept 422 @44.2,39.8 era
+
+step Dalar Dawnweaver
+  when onquest 421
+  turnin 421 @44.2,39.8 era
+
+step Remedy of Arugal
+  collect 3155 x1 quest 422.1 @52.8,28.6 era
+
+step Dalar Dawnweaver
+  when available 423
+  accept 423 @44.2,39.8 era
+
+step Dalar Dawnweaver
+  when onquest 422
+  turnin 422 @44.2,39.8 era
+
+step Glutton Shackle
+  collect 3156 x6 quest 423.1
+  collect 3157 x3 quest 423.2
+
+step Dalar Dawnweaver
+  when available 424
+  accept 424 @44.2,39.8 era
+
+step Dalar Dawnweaver
+  when onquest 423
+  turnin 423 @44.2,39.8 era
+
+step Head of Grimson
+  collect 3634 x1 quest 424.1 @58.6,44.9 era
+
+step Dalar Dawnweaver
+  when available 99
+  accept 99 @44.2,39.8 era
+
+step Dalar Dawnweaver
+  when onquest 424
+  turnin 424 @44.2,39.8 era
+
+step Pyrewood Shackle
+  tip Pyrewood Shackle is elite: grouping up is advised.
+  collect 3218 x6 quest 99.1 optional group 3
+
+step Dalar Dawnweaver
+  when available 98298
+  accept 98298 @44.2,39.8 era
+
+step Dalar Dawnweaver
+  when complete 99
+  turnin 99 @44.2,39.8 era
+
+step Worgen Bits
+  collect 280375 x6 quest 98298.1
+
+step Dalar Dawnweaver
+  when onquest 98298
+  turnin 98298 @44.2,39.8 era
+
+step Travel to Undercity (1/2)
+  zone map 1421
+  when complete 95328
+  tip The way to Undercity: fly to Undercity, then walk north-east into Undercity.
+  goto 45.6,42.4 era "The Sepulcher flight master"
+  fly "Undercity"
+
+step Travel to Undercity (2/2)
+  zone map 1458
+  when complete 95328
+  goto 49.1,14.6 era "Walk north-east into Undercity"
+
+step Father Lankester
+  zone map 1458
+  when complete 95328
+  turnin 95328 @49.1,14.6 era
+
+step Glix Xizzix
+  when onquest 98545
+  turnin 98545 @70,47.3 era

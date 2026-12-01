@@ -1,0 +1,103 @@
+# From Craphunt's Forever Expansion (craphunt/dungeon-city-of-dalaran-alliance), merged into Craphunt Forever 0.7.0.
+guide craphunt-forever/dungeon-city-of-dalaran-alliance
+title Dungeon: City of Dalaran (Alliance)
+category Dungeons
+folder Craphunt · Dungeon quests
+faction Alliance
+levels 30-36
+zone map 1453
+coords live
+keywords City of Dalaran, Dalaran, Cantrips & Crows, Archmage Modera, Emissary Jacques, Archmage Celindra, Shylamiir, High Sorcerer Andromath, Arcane Mote, Fel Infused Blossom, Arcanic Enigma, Seeking Remnant, Saturated Remnant, Mana Echo, Kirin Tor, dungeon
+why Every Alliance quest of the City of Dalaran in one run: Stormwind's two, Modera's chain and the Kirin Tor at the end.
+
+step Shylamiir
+  tip In the Mage Quarter.
+  accept 92456 @31.5,62.6
+
+step High Sorcerer Andromath
+  tip In the Mage Quarter's tower.
+  accept 92489 @48.7,87.6
+
+step Travel to Hillsbrad Foothills (1/3)
+  zone map 1453
+  tip The way to Hillsbrad Foothills: tram to Ironforge, then fly to Southshore, then walk north into Hillsbrad Foothills.
+  goto 64.5,7.5 era "Tram to Ironforge"
+
+step Travel to Hillsbrad Foothills (2/3)
+  zone map 1455
+  goto 55.9,47.9 era "Ironforge flight master"
+  fly "Southshore"
+
+step Travel to Hillsbrad Foothills (3/3)
+  zone map 1424
+  goto 48.3,60 era "Walk north into Hillsbrad Foothills"
+
+step Emissary Jacques
+  zone map 1424
+  tip In Southshore.
+  accept 92432 @48.3,60 era
+
+step Travel to Silverpine Forest (1/2)
+  zone map 1424
+  tip The way to Silverpine Forest: walk to Silverpine Forest, then walk north-west into Silverpine Forest.
+  goto 14.3,46.2 era "Walk to Silverpine Forest"
+
+step Travel to Silverpine Forest (2/2)
+  zone map 1421
+  goto 68.6,45.2 era "Walk north-west into Silverpine Forest"
+
+step Image of Archmage Modera
+  zone map 1421
+  tip On the shore of Lordamere Lake, outside Dalaran's walls.
+  turnin 92432 @68.6,45.2 era
+  accept 92457 @68.6,45.2 era
+  accept 92458 @68.6,45.2 era
+
+step City of Dalaran
+  zone map 1416
+  tip A dungeon for five players of about level 30 to 36. The Alliance goes in through the sewer pipe in Cantrips & Crows, inside Dalaran.
+  enter "City of Dalaran" @14.7,63 era
+
+step The streets of Dalaran
+  tip The Seeking and Saturated Remnants and the Mana Echoes roam the ruined city. The Fel Infused Blossom grows inside; the Shade of the Archmage carries the Arcane Mote.
+  kill 247003 quest 92457.1 @14.7,63 era group 5
+  kill 247001 quest 92457.2 group 5
+  kill 246600 quest 92457.3 group 5
+  collect 251983 x1 quest 92456.1 @14.7,63 era group 5
+  collect 251961 x1 quest 92458.1 @15.4,56.5 era group 5
+
+step Arcanic Enigma
+  tip The mana elemental Andromath wants slain.
+  kill 246016 quest 92489.1 group 5
+
+step Image of Archmage Modera
+  zone map 1421
+  turnin 92457 @68.6,45.2 era
+  turnin 92458 @68.6,45.2 era
+  accept 92459 @68.6,45.2 era
+
+step Archmage Celindra
+  zone map 1416
+  tip In Dalaran.
+  turnin 92459 @14.2,60 era
+
+step Travel to Stormwind City (1/3)
+  zone map 1424
+  tip The way to Stormwind City: fly to Ironforge, then tram to Stormwind, then walk south into Stormwind City.
+  goto 49.4,52.1 era "Southshore flight master"
+  fly "Ironforge"
+
+step Travel to Stormwind City (2/3)
+  zone map 1455
+  goto 78.0,51.4 era "Tram to Stormwind"
+
+step Travel to Stormwind City (3/3)
+  zone map 1453
+  goto 31.5,62.6 "Walk south into Stormwind City"
+
+step Shylamiir
+  zone map 1453
+  turnin 92456 @31.5,62.6
+
+step High Sorcerer Andromath
+  turnin 92489 @48.7,87.6

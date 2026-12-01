@@ -1,0 +1,37 @@
+# From Craphunt's Forever Expansion (craphunt/dungeon-gnomeregan-forever), merged into Craphunt Forever 0.7.0.
+guide craphunt-forever/dungeon-gnomeregan-forever
+title Dungeon: Gnomeregan: Forever's quest
+category Dungeons
+folder Craphunt · Dungeon quests
+faction Alliance
+levels 24-32
+zone map 1455
+coords live
+keywords Gnomeregan, Data Hoarders, Jemma Quikswitch, Gnomeregan Archival Data, dungeon
+why Forever's new Gnomeregan quest: seven data cards for Jemma Quikswitch in Ironforge.
+
+step Jemma Quikswitch
+  tip In Tinker Town.
+  accept 95041 @67.7,44.2 era
+
+step Gnomeregan
+  zone map 1426
+  tip A dungeon for five players of about level 24 to 32, down the elevator in western Dun Morogh.
+  enter "Gnomeregan" @24.3,39.8 era
+
+step Archival data
+  tip The data cards lie around Gnomeregan: pick them up as you clear it.
+  collect 267413 x7 quest 95041.1 group 5
+
+step Travel to Ironforge (1/2)
+  zone map 1426
+  tip The way to Ironforge: walk to Ironforge, then walk east into Ironforge.
+  goto 53.4,35.0 era "Walk to Ironforge"
+
+step Travel to Ironforge (2/2)
+  zone map 1455
+  goto 67.7,44.2 era "Walk east into Ironforge"
+
+step Jemma Quikswitch
+  zone map 1455
+  turnin 95041 @67.7,44.2 era

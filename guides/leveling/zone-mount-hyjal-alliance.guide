@@ -1,0 +1,433 @@
+# From Craphunt's Forever Expansion (craphunt/zone-mount-hyjal-alliance), merged into Craphunt Forever 0.7.0.
+guide craphunt-forever/zone-mount-hyjal-alliance
+title Mount Hyjal (Alliance)
+category Leveling
+folder Craphunt · Leveling: Forever zones
+faction Alliance
+levels 55-60
+zone map 2482
+coords live
+keywords Mount Hyjal, Hyjal, Elderwild, Nordrassil, Dae'gun, Shrine of Aviana, Mourning's Rest
+why Forever's Mount Hyjal, in an order of our own.
+pitch Forever's level 55-60 zone, quest by quest.
+
+step Loose Cog
+  accept 94479 @75.3,77.4
+
+step Ketharas
+  when available 92171
+  accept 92171 @73.3,81.9
+
+step Ketharas
+  when available 96930
+  accept 96930 @73.3,81.9
+
+step Ketharas
+  tip Untainted Seed: the data does not say where it comes from; the place is where players found it.
+  turnin 94479 @73.3,81.9
+  accept 95568 @73.3,81.9
+  accept 96796 @73.3,81.9
+  collect 260176 x10 quest 95568.1 @77.2,75.8 optional
+  accept 93747 @73.3,81.9
+  complete 93747 -- reclaim the Ruined Ballista, the Ruined Catapult and the Ruined Flying Machine
+  turnin 93747 @73.3,81.9
+
+step Ketharas
+  when complete 95568
+  turnin 95568 @73.3,81.9
+
+step Quintus Wainworth
+  accept 96833 @79.8,70.7
+
+step Ketharas
+  turnin 96833 @73.3,81.9
+
+step Hyacinth
+  accept 91755 @54,84.4
+  accept 91923 @54.8,84.6
+
+step Verdant Leaves
+  collect 247892 x12 quest 91755.1
+  turnin 91755 @54,84.4
+
+step Curious Crow
+  accept 95317 @48.3,85.7
+  accept 95320 @48.3,85.7
+  accept 96931 @48.3,85.7
+
+step Curious Crow
+  when onquest 96930
+  turnin 96930 @48.3,85.7
+
+step Fel Ash Experimentation Notes
+  collect 274396 x12 quest 95317.1
+
+step Curious Crow
+  turnin 95317 @48.3,85.7
+  accept 95380 @48.3,85.7
+  accept 96262 @48.3,85.7
+  collect 273008 x8 quest 95380.1
+  turnin 95380 @48.3,85.7
+
+step Prickly Pinecone
+  tip Prickly Pinecone: the data does not say where it comes from; the place is where players found it.
+  collect 273304 x10 quest 96262.1 @48.2,87.9 optional
+  accept 95316 @48.3,85.7
+  turnin 95316 @48.3,85.7
+  accept 91881 @48.3,85.7
+
+step Curious Crow
+  when complete 96262
+  turnin 96262 @48.3,85.7
+
+step Felflick
+  turnin 95320 @48.6,73.5
+  accept 95318 @48.6,73.5
+  kill 260422 quest 95318.1
+  turnin 95318 @48.6,73.5
+
+step Kaylaena Springwhisper
+  turnin 96796 @60.1,61.2
+  accept 92008 @60.1,61.2
+  accept 92594 @60.1,61.2
+
+step Tainted Shrubbery
+  kill 248395 quest 92594.1
+  turnin 92594 @60.1,61.2
+
+step Broken Frond of Celastrus
+  tip Broken Frond of Celastrus is elite: grouping up is advised.
+  collect 282028 quest 91923.1 optional group 3
+
+step Skylord Omnuron
+  accept 91883 @54.3,64
+  accept 92147 @54.5,63.9
+  collect 268997 quest 92147.1
+  turnin 92147 @54.5,63.9
+
+step Skylord Omnuron
+  when onquest 92171
+  turnin 92171 @54.3,64
+
+step Omnuron's Spear
+  collect 268998 quest 91883.1
+  turnin 91883 @54.3,64
+
+step Corrupted Growth
+  accept 96296 @48.5,56.4
+  interact 651409 quest 96296.1 @48.5,56.4
+
+step Lisbael Highfeather
+  accept 96145 @42.1,52.1
+
+step Johun "Punchy" Dillas
+  accept 92015 @43.9,37.8
+  complete 92015 @43.6,36.7 -- shoo the skunks away from Johun\'s equipment without killing them
+  turnin 92015 @43.9,37.8
+  accept 92014 @43.9,37.8
+  collect 274586 x9 quest 92014.1
+  turnin 92014 @43.9,37.8
+
+step Jereman
+  turnin 96931 @41.3,45.3
+  accept 96939 @41.3,45.3
+  accept 96964 @41.3,45.3
+  accept 96978 @41.3,45.3
+
+step Shalla'kal
+  accept 93615 @31.3,50.3
+  talk 255685 quest 93615.1 -- Solstice
+  talk 255771 quest 93615.2 -- Whisperfur
+  talk 255773 quest 93615.3 -- Brie
+  turnin 93615 @31.3,50.3
+
+step Galvinquam Leafsyre
+  accept 96979 @32.9,54.4
+  turnin 96979 @32.9,54.4
+  accept 96991 @32.9,54.4
+
+step Barkskin Matriarch
+  accept 91696 @31.5,58.6
+  accept 91698 @31.5,58.6
+  collect 272936 x1 quest 91698.1
+  turnin 91698 @31.5,58.6
+
+step Sefira Everbright
+  turnin 91881 @15.7,54.7
+  accept 92449 @15.7,54.7
+  accept 95027 @15.6,50
+  accept 96674 @15.9,52.7
+  kill 265962 quest 96674.1
+  turnin 96674 @15.9,52.7
+
+step Eluneth
+  accept 90865 @18.8,62
+  kill 249247 quest 92449.1
+  kill 249228 quest 92449.2
+  collect 253341 quest 95027.1
+
+step Veteran of the Third War
+  accept 92100 @20.4,59.4
+
+step Watcher's Eye
+  collect 273322 x8 quest 90865.1
+
+step Hnaz Blunderflame
+  turnin 95027 @15.6,50
+
+step Sefira Everbright
+  turnin 92449 @15.7,54.7
+  accept 90750 @15.7,54.7
+  turnin 90750 @15.6,52.1
+  accept 95218 @15.6,52.1
+  turnin 95218 @15.7,54.7
+  accept 94832 @15.7,54.7
+  turnin 94832 @15.6,52.1
+  accept 96077 @15.6,52.1 optional -- handed in to Michelle Belle, outside this zone
+
+step Eluneth
+  turnin 90865 @18.8,62
+
+step Brerufa
+  turnin 91696 @20.6,71.7
+  accept 93952 @20.6,71.7
+
+step Deadwood Den Guardian
+  kill 252063 quest 93952.1
+
+step Brerufa
+  turnin 93952 @20.6,71.7
+  accept 92111 @20.6,71.7
+  accept 93925 @20.6,71.7
+  turnin 93925 @20.6,71.7
+
+step Osi Mistpaw
+  turnin 92111 @21.1,80.2
+  accept 93828 @20.2,78
+  turnin 93828 @20.2,78
+  accept 93830 @20.2,78
+  turnin 93830 @20.2,78
+  accept 93833 @21.8,79.4
+  accept 93834 @21,78.6
+  accept 94504 @21.8,79
+  turnin 94504 @21.8,79
+  accept 96666 @21.8,79.4
+  turnin 96666 @21.8,79.4
+  collect 262803 x6 quest 93834.1
+  turnin 93834 @21,78.6
+
+step Intact Owl Body
+  collect 262816 x5 quest 93833.1
+
+step Elder Pinespeaker
+  turnin 93833 @21.8,79.4
+
+step Velician
+  accept 96321 @36.7,78.3
+
+step Curious Crow
+  turnin 96321 @48.3,85.7
+  accept 96131 @48.3,85.7
+
+step Thylaen
+  when complete 91923
+  turnin 91923 @54.8,84.6
+
+step Ketharas
+  turnin 96131 @73.3,81.9
+  accept 92612 @73.3,81.9 optional -- handed in to Dendrite Starblaze, outside this zone
+
+step Phoebe Highfeather
+  turnin 96145 @54.5,63.9
+  turnin 96296 @54.5,63.9
+
+step Tiala Whitemane
+  accept 93127 @68.8,50.6
+  turnin 93127 @68.8,50.6
+  accept 93197 @70.9,51.5
+  accept 93422 @70.7,51.2
+  accept 93584 @69,50
+  accept 99670 @68.8,50.6
+
+step Marn Euhorn
+  turnin 96991 @68.3,46.7
+  accept 92017 @68.3,46.7
+  accept 92533 @68.9,48.4
+  accept 93444 @68.7,46.8
+  turnin 93444 @68.7,46.8
+  accept 96301 @68.3,46.7
+  kill 249551 quest 93584.1
+  collect 273832 x1 quest 92533.1
+
+step Grand Hippogryph Feather
+  collect 274287 x5 quest 92017.1
+
+step Oily Chimaera Hair
+  collect 274288 x3 quest 92017.2
+
+step Marn Euhorn
+  turnin 92017 @68.3,46.7
+  accept 92016 @68.3,46.7
+  accept 96302 @68.3,46.7
+  turnin 96302 @68.3,46.7
+
+step Renalard
+  turnin 96964 @60,49.4
+
+step Blackthorne Adept
+  kill 264570 quest 93584.2
+  collect 273828 x1 quest 92533.2
+  turnin 92533 @68.9,48.4
+
+step Thisalee Crow
+  turnin 93584 @69,50
+  accept 96303 @69,50
+  turnin 96303 @69,50
+
+step Blackthorne Courier
+  tip Blackthorne Courier is elite: grouping up is advised. Blackthorne Intelligence is elite: grouping up is advised.
+  kill 264508 quest 93422.1 optional group 3
+  collect 273772 quest 93422.2 optional group 3
+
+step Rhylin Stonethorn
+  when complete 93422
+  turnin 93422 @70.7,51.2
+
+step Well of Eternity entered with the chimaera heart
+  complete 96301
+
+step Bookshelf
+  accept 93521 @76.9,35.4
+  complete 92016
+
+step Maerion Thaelemaches
+  accept 97009 @63.3,25.9
+  collect 276100 x12 quest 97009.1
+  turnin 97009 @63.3,25.9
+  accept 97010 @63.3,25.9
+  turnin 97010 @63.3,25.9
+
+step Yashiro
+  accept 96959 @49.3,32.6
+  turnin 96959 @49.3,32.6
+  accept 96983 @49.3,32.6
+  kill 267439 quest 96983.1
+  turnin 96983 @49.3,32.6
+
+step Elaena Moonwhisper
+  accept 92960 @43.8,32.2
+  accept 95793 @43.7,31.9
+  kill 249229 quest 95793.1
+  turnin 95793 @43.7,31.9
+
+step Ephemeral Essence
+  collect 271220 x6 quest 92960.1
+
+step Elaena Moonwhisper
+  turnin 92960 @43.8,32.2
+  accept 96003 @43.8,32.2
+
+step Kala'th
+  turnin 96978 @28.7,43
+  accept 93617 @28.7,43
+  kill 256809 quest 93617.1
+  turnin 93617 @28.7,43
+
+step Marrosis
+  turnin 96939 @27.1,50
+  accept 92317 @27.1,50
+  accept 93567 @27.5,50.9
+  turnin 93567 @27.5,50.9
+  accept 96558 @27.5,50.9
+  collect 272973 x1 quest 92317.1
+
+step Unmarked Grave
+  accept 90702 @22.5,48.7
+  collect 273642 quest 90702.1
+
+step Sefira Everbright
+  turnin 90702 @15.7,54.7
+
+step Embroidered Scabbard
+  turnin 92100 @8.8,46.5
+  accept 96550 @8.8,46.5
+  turnin 96550 @8.8,46.5
+
+step Battle Cache
+  turnin 96558 @29,52.8
+
+step Jereman
+  turnin 99670 @41.3,45.3
+
+step Mazzogore
+  tip Mazzogore is elite: grouping up is advised.
+  kill 252457 quest 96003.2 optional group 3
+
+step Bethra'zel the Feeble
+  kill 263394 quest 96003.1
+
+step Elaena Moonwhisper
+  accept 96025 @43.8,32.2
+
+step Elaena Moonwhisper
+  when complete 96003
+  turnin 96003 @43.8,32.2
+
+step Tiala Whitemane
+  turnin 93521 @68.8,50.6
+  turnin 96025 @69,50
+
+step Marn Euhorn
+  turnin 96301 @68.3,46.7
+  turnin 92016 @68.3,46.7
+
+step Ketharas
+  turnin 92317 @73.3,81.9
+
+step Travel to Winterspring (1/2)
+  zone map 1447
+  tip The way to Winterspring: fly to Everlook, then walk north-east into Winterspring.
+  goto 11.9,77.5 era "Talrendis Point flight master"
+  fly "Everlook"
+
+step Travel to Winterspring (2/2)
+  zone map 1452
+  goto 61.4,38.8 era "Walk north-east into Winterspring"
+
+step Innkeeper Vizzie
+  zone map 1452
+  turnin 93197 @61.4,38.8 era
+  turnin 92008 @61.3,36.9 era
+  accept 92009 @61.3,36.9 era
+
+step Travel to Mount Hyjal (1/2)
+  zone map 1452
+  tip The way to Mount Hyjal: fly to Talonbranch Glade, then walk south-west into Mount Hyjal.
+  goto 62.3,36.6 era "Everlook flight master"
+  fly "Talonbranch Glade"
+
+step Travel to Mount Hyjal (2/2)
+  zone map 2482
+  goto 60.1,61.2 "Walk south-west into Mount Hyjal"
+
+step Shipment delivered to Mount Hyjal before it expires
+  zone map 2482
+  complete 92009
+  turnin 92009 @60.1,61.2
+
+step Level 57
+  tip The next quests here open at this level: grind the mobs around you, or come back later.
+  level 57
+
+step Sefira Everbright
+  accept 92591 @15.7,54.7
+
+step Reanimator's Amulet
+  collect 268573 x1 quest 92591.1
+
+step Sefira Everbright
+  turnin 92591 @15.7,54.7
+  accept 91688 @15.7,54.7
+
+step Thisalee Crow
+  turnin 91688 @69,50

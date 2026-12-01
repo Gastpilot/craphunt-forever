@@ -1,0 +1,99 @@
+# From Craphunt's Forever Expansion (craphunt/dungeon-maraudon-forever), merged into Craphunt Forever 0.7.0.
+guide craphunt-forever/dungeon-maraudon-forever
+title Dungeon: Maraudon: Forever's quests
+category Dungeons
+folder Craphunt · Dungeon quests
+levels 46-52
+zone map 1443
+coords live
+keywords Maraudon, Rot and Regret, Vial of Earth Song Water, Woodwyrd, Forlorn Gardens, Shen'dralas, An'she's Radiance, Olana Brighthoof, dungeon
+why Forever's new Maraudon quests: Woodwyrd's Earth Song Water for both factions, An'she's Radiance for the Horde.
+
+step Woodwyrd
+  zone map 2652
+  when available 93404
+  tip At the Forlorn Gardens in Shen'dralas. She gives this after Mithera's Word of the Woods.
+  accept 93404 @69.7,71.8
+
+step Travel to Mulgore
+  zone map 1412
+  only Horde
+  tip The way to Mulgore: walk north into Mulgore.
+  goto 32.6,24.2 "Walk north into Mulgore"
+
+step Olana Brighthoof
+  zone map 1412
+  only Horde
+  tip In Thunder Bluff.
+  accept 96776 @32.6,24.2
+
+step Maraudon
+  zone map 1443
+  tip A dungeon for five players of about level 45 to 52, through the cave in the Valley of Spears.
+  enter "Maraudon" @29.1,62.5 era
+
+step Vial of Earth Song Water
+  when onquest 93404
+  collect 258296 x1 quest 93404.2 @29.1,62.5 era group 5
+
+step An'she's Radiance
+  only Horde
+  collect 277140 quest 96776.1 @29.1,62.5 era group 5
+
+step Travel to Shen'dralas (1/3)
+  zone map 1443
+  only Alliance
+  when onquest 93404
+  tip The way to Shen'dralas: fly to Ratchet, then walk to Mulgore, then walk south-east into Shen'dralas.
+  goto 64.7,10.4 era "Nijel's Point flight master"
+  fly "Ratchet"
+
+step Travel to Shen'dralas (2/3)
+  zone map 1413
+  only Alliance
+  when onquest 93404
+  goto 41.9,58.6 era "Walk to Mulgore"
+
+step Travel to Shen'dralas (3/3)
+  zone map 2652
+  only Alliance
+  when onquest 93404
+  goto 69.7,71.8 "Walk south-east into Shen'dralas"
+
+step Travel to Shen'dralas (1/3)
+  zone map 1443
+  only Horde
+  when onquest 93404
+  tip The way to Shen'dralas: fly to Thunder Bluff, then walk to Mulgore, then walk south-east into Shen'dralas.
+  goto 21.6,74.0 era "Shadowprey Village flight master"
+  fly "Thunder Bluff"
+
+step Travel to Shen'dralas (2/3)
+  zone map 1456
+  only Horde
+  when onquest 93404
+  goto 35.7,63.1 era "Walk to Mulgore"
+
+step Travel to Shen'dralas (3/3)
+  zone map 2652
+  only Horde
+  when onquest 93404
+  goto 69.7,71.8 "Walk south-east into Shen'dralas"
+
+step Woodwyrd
+  zone map 2652
+  when onquest 93404
+  talk 254674 quest 93404.1 @69.7,71.8
+  turnin 93404 @69.7,71.8
+  accept 93601 @69.7,71.8 optional -- Passing the Blame leads to Kog'thug and Razorfen Downs: see that guide.
+
+step Travel to Mulgore
+  zone map 1412
+  only Horde
+  tip The way to Mulgore: walk north into Mulgore.
+  goto 32.6,24.2 "Walk north into Mulgore"
+
+step Olana Brighthoof
+  zone map 1412
+  only Horde
+  turnin 96776 @32.6,24.2

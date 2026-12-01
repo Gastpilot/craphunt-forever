@@ -1,0 +1,319 @@
+# From Craphunt's Forever Expansion (craphunt/side-eastern-kingdoms-1-20-alliance), merged into Craphunt Forever 0.7.0.
+guide craphunt-forever/side-eastern-kingdoms-1-20-alliance
+title Eastern Kingdoms 1-20: Forever side quests (Alliance)
+category Miscellaneous
+folder Craphunt · Side quests: Eastern Kingdoms
+faction Alliance
+levels 1-20
+zone map 1416
+coords live
+keywords Eastern Kingdoms, Forever, side quests, new quests
+why Forever's new quests in Eastern Kingdoms (levels 1 to 20) that no other guide takes.
+
+step Rix Xizzix
+  zone map 1434
+  when available 96379
+  accept 96379 @28.5,75.8 era
+
+step Rix Xizzix
+  when onquest 96379
+  turnin 96379 @28.5,75.8 era
+
+step Travel to Elwynn Forest (1/2)
+  zone map 1434
+  when available 91746
+  tip The way to Elwynn Forest: fly to Darkshire, then walk north into Elwynn Forest.
+  goto 27.5,77.7 era "Booty Bay flight master"
+  fly "Darkshire"
+
+step Travel to Elwynn Forest (2/2)
+  zone map 1429
+  when available 91746
+  goto 79.8,65.1 era "Walk north into Elwynn Forest"
+
+step Elmpaw's Head
+  zone map 1429
+  when available 91746
+  collect 247862 x1
+  accept 91746
+
+step Helene Peltskinner
+  when onquest 91746
+  turnin 91746 @46.2,62.2 era
+
+step Travel to Westfall (1/3)
+  zone map 1429
+  when available 92742
+  tip The way to Westfall: walk to Stormwind City, then fly to Sentinel Hill, then walk south-west into Westfall.
+  goto 32.3,49.9 era "Walk to Stormwind City"
+
+step Travel to Westfall (2/3)
+  zone map 1453
+  when available 92742
+  goto 66.3,62.7 era "Stormwind flight master"
+  fly "Sentinel Hill"
+
+step Travel to Westfall (3/3)
+  zone map 1436
+  when available 92742
+  goto 52.5,53 era "Walk south-west into Westfall"
+
+step Alba Fairmoon
+  zone map 1436
+  when available 92742
+  accept 92742 @52.5,53 era
+
+step Alba Fairmoon
+  when available 92744
+  accept 92744 @52.5,53 era
+
+step Mouse
+  when available 93928
+  accept 93928 @51.8,53.9 era
+
+step Molsen Farm Water Sample
+  collect 254547 quest 92742.2 @46.1,38.1 era
+
+step Longshore Murloc Gill
+  collect 254548 x7 quest 92744.1
+
+step Alba Fairmoon
+  when onquest 92744
+  turnin 92744 @52.5,53 era
+
+step Jansen Stead Water Sample
+  collect 254546 quest 92742.1 @56.6,18.7 era
+
+step Alba Fairmoon
+  when available 92745
+  accept 92745 @52.5,53 era
+
+step Alba Fairmoon
+  when onquest 92742
+  turnin 92742 @52.5,53 era
+
+step Riverpaw Miner
+  kill 1426 quest 92745.2
+
+step Kobold Digger
+  kill 1236 quest 92745.1
+
+step Alba Fairmoon
+  when available 92747
+  accept 92747 @52.5,53 era
+
+step Alba Fairmoon
+  when onquest 92745
+  turnin 92745 @52.5,53 era
+
+step Suspicious Industrial Supplies
+  collect 254676 x8 quest 92747.1
+
+step Alba Fairmoon
+  when available 92748
+  accept 92748 @52.5,53 era
+
+step Alba Fairmoon
+  when onquest 92747
+  turnin 92747 @52.5,53 era
+
+step Travel to Alterac Mountains (1/2)
+  zone map 1436
+  when available 94947
+  tip The way to Alterac Mountains: fly to Southshore, then walk north into Alterac Mountains.
+  goto 56.6,52.7 era "Sentinel Hill flight master"
+  fly "Southshore"
+
+step Travel to Alterac Mountains (2/2)
+  zone map 1416
+  when available 94947
+  goto 12.3,56.3 era "Walk north into Alterac Mountains"
+
+step Denaaris Stargale
+  zone map 1416
+  when available 94947
+  accept 94947 @12.3,56.3 era
+
+step Skyborne Portal to Stormwind
+  interact 631299 quest 94947.1 @12,56.2 era
+
+step Travel to Stormwind City (1/3)
+  zone map 1424
+  when available 97234
+  tip The way to Stormwind City: fly to Ironforge, then tram to Stormwind, then walk south into Stormwind City.
+  goto 49.4,52.1 era "Southshore flight master"
+  fly "Ironforge"
+
+step Travel to Stormwind City (2/3)
+  zone map 1455
+  when available 97234
+  goto 78.0,51.4 era "Tram to Stormwind"
+
+step Travel to Stormwind City (3/3)
+  zone map 1453
+  when available 97234
+  goto 38.8,62.4 "Walk south into Stormwind City"
+
+step Roy Lewells
+  zone map 1453
+  when available 97234
+  accept 97234 @38.8,62.4
+
+step Sprite Jumpsprocket
+  when available 92749
+  accept 92749 @61.9,30.6
+
+step Sprite Jumpsprocket
+  when available 92750
+  accept 92750 @61.9,30.6
+
+step Rough Dynamite
+  tip Rough Dynamite: the data does not say where it comes from; the place is where players found it.
+  collect 4358 x10 quest 92749.1 @61.7,70.6 optional
+
+step Sprite Jumpsprocket
+  when onquest 92748
+  turnin 92748 @61.9,30.6
+
+step Sprite Jumpsprocket
+  when complete 92749
+  turnin 92749 @61.9,30.6
+
+step Donyal Tovald
+  when available 97237
+  accept 97237 @75,30.1
+
+step Field Accounts of Horde Razings
+  collect 277196 quest 97237.1 @76,31
+  collect 277194 quest 97237.2 @75.6,30.5
+  collect 277195 quest 97237.3 @76.5,30.4
+
+step Donyal Tovald
+  when onquest 97234
+  turnin 97234 @75,30.1
+
+step Cycles of Morality
+  collect 277197 quest 97237.4 @76.2,29.2
+
+step Highlord Bolvar Fordragon
+  when onquest 94947
+  turnin 94947 @80.2,38.4
+
+step Jasper Fel
+  when available 92751
+  accept 92751 @80.3,70.1
+
+step Jasper Fel
+  when onquest 92750
+  turnin 92750 @80.3,70.1
+
+step Roy Lewells
+  when onquest 97237
+  turnin 97237 @38.8,62.4
+
+step Sprite Jumpsprocket
+  when available 92752
+  accept 92752 @61.9,30.6
+
+step Sprite Jumpsprocket
+  when onquest 92751
+  turnin 92751 @61.9,30.6
+
+step Travel to Stranglethorn Vale (1/3)
+  zone map 1453
+  when onquest 93928
+  tip The way to Stranglethorn Vale: fly to Sentinel Hill, then walk to Stranglethorn Vale, then walk south into Stranglethorn Vale.
+  goto 66.3,62.7 era "Stormwind flight master"
+  fly "Sentinel Hill"
+
+step Travel to Stranglethorn Vale (2/3)
+  zone map 1436
+  when onquest 93928
+  goto 73.0,77.1 era "Walk to Stranglethorn Vale"
+
+step Travel to Stranglethorn Vale (3/3)
+  zone map 1434
+  when onquest 93928
+  goto 35.7,10.8 era "Walk south into Stranglethorn Vale"
+
+step Hemet Nesingwary
+  zone map 1434
+  when onquest 93928
+  turnin 93928 @35.7,10.8 era
+
+step Travel to Westfall (1/2)
+  zone map 1434
+  when onquest 92752
+  tip The way to Westfall: walk to Westfall, then walk north-west into Westfall.
+  goto 28.1,0.8 era "Walk to Westfall"
+
+step Travel to Westfall (2/2)
+  zone map 1436
+  when onquest 92752
+  goto 52.5,53 era "Walk north-west into Westfall"
+
+step Alba Fairmoon
+  zone map 1436
+  when onquest 92752
+  turnin 92752 @52.5,53 era
+
+step Level 48
+  tip The next quests here open at this level: grind the mobs around you, or come back later.
+  level 48
+
+step Travel to Alterac Mountains (1/2)
+  zone map 1436
+  when available 96603
+  tip The way to Alterac Mountains: fly to Southshore, then walk north into Alterac Mountains.
+  goto 56.6,52.7 era "Sentinel Hill flight master"
+  fly "Southshore"
+
+step Travel to Alterac Mountains (2/2)
+  zone map 1416
+  when available 96603
+  goto 14.2,60 era "Walk north into Alterac Mountains"
+
+step Archmage Celindra
+  zone map 1416
+  when available 96603
+  accept 96603 @14.2,60 era
+
+step Travel to Western Plaguelands (1/2)
+  zone map 1424
+  tip The way to Western Plaguelands: fly to Chillwind Camp, then walk north-east into Western Plaguelands.
+  goto 49.4,52.1 era "Southshore flight master"
+  fly "Chillwind Camp"
+
+step Travel to Western Plaguelands (2/2)
+  zone map 1422
+  goto 44.0,68.4 era "Walk north-east into Western Plaguelands"
+
+step Mote of Unstable Magic
+  zone map 1422
+  tip Mote of Unstable Magic is elite: grouping up is advised.
+  collect 274964 x10 quest 96603.1 optional group 3
+
+step Travel to Alterac Mountains (1/2)
+  zone map 1422
+  when available 96602
+  tip The way to Alterac Mountains: fly to Southshore, then walk south-west into Alterac Mountains.
+  goto 43.0,85.0 era "Chillwind Camp flight master"
+  fly "Southshore"
+
+step Travel to Alterac Mountains (2/2)
+  zone map 1416
+  when available 96602
+  goto 14.2,60 era "Walk south-west into Alterac Mountains"
+
+step Archmage Celindra
+  zone map 1416
+  when available 96602
+  accept 96602 @14.2,60 era
+
+step Archmage Celindra
+  when complete 96603
+  turnin 96603 @14.2,60 era
+
+step Archmage Celindra
+  when onquest 96602
+  turnin 96602 @14.2,60 era

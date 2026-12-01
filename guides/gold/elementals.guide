@@ -1,0 +1,66 @@
+# Elemental essences: Cyclone Warriors and Desert Ragers in Silithus, Scorching Elementals in Un'Goro.
+guide craphunt-forever/gold-elementals
+title Gold: elemental essences (Silithus, Un'Goro)
+category Miscellaneous
+folder Craphunt · Gold making
+levels 58-60
+zone map 1451
+coords live
+keywords gold, farm, essence of air, essence of earth, essence of fire, elemental, silithus, un'goro, cyclone
+collects 7082
+why The best farms without Skinning: Essence of Air, Earth and Fire.
+pitch Farm essences from elementals in Silithus and Un'Goro.
+pro No gathering profession needed
+con Low drop rates: the value comes from the rare essence
+
+step Cyclone Warriors
+  loop
+  tip The Cyclone Warriors in the middle of Silithus drop Essence of Air (about 4.5%).
+  goto 36.4,59.6
+  goto 41.0,58.0
+  goto 32.1,83.2
+  kill 11745 x20
+  collect 7082 x2 anywhere optional
+
+step Desert Ragers
+  loop
+  tip The few Desert Ragers in the south drop Essence of Earth (about 3%).
+  goto 38.9,67.6
+  goto 41.0,79.0
+  goto 24.2,90.0
+  kill 11747 x10
+  collect 7076 x1 anywhere optional
+
+step Travel to Un'Goro Crater (1/2)
+  zone map 1451
+  only Alliance
+  tip The way to Un'Goro Crater: fly to Marshal's Refuge, then walk east into Un'Goro Crater.
+  goto 50.7,34.6 era "Cenarion Hold flight master"
+  fly "Marshal's Refuge"
+
+step Travel to Un'Goro Crater (2/2)
+  zone map 1449
+  only Alliance
+  goto 45.7,51.6 "Walk east into Un'Goro Crater"
+
+step Travel to Un'Goro Crater (1/2)
+  zone map 1451
+  only Horde
+  tip The way to Un'Goro Crater: fly to Marshal's Refuge, then walk east into Un'Goro Crater.
+  goto 48.8,36.7 era "Cenarion Hold flight master"
+  fly "Marshal's Refuge"
+
+step Travel to Un'Goro Crater (2/2)
+  zone map 1449
+  only Horde
+  goto 45.7,51.6 "Walk east into Un'Goro Crater"
+
+step Scorching Elementals
+  zone map 1449
+  loop
+  tip Fire Plume Ridge in Un'Goro Crater: Essence of Fire (about 6%), Heart of Fire and Elemental Fire.
+  goto 45.7,51.6
+  goto 46.7,53.9
+  goto 50.0,50.0
+  kill 6520 x30
+  collect 7078 x2 anywhere optional

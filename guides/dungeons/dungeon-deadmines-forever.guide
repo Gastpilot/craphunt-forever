@@ -1,0 +1,40 @@
+# From Craphunt's Forever Expansion (craphunt/dungeon-deadmines-forever), merged into Craphunt Forever 0.7.0.
+guide craphunt-forever/dungeon-deadmines-forever
+title Dungeon: The Deadmines: Forever's quest
+category Dungeons
+folder Craphunt · Dungeon quests
+faction Alliance
+levels 17-24
+zone map 1436
+coords live
+keywords Deadmines, Destruction in Deadmines, Alba Fairmoon, Extra-Destructive Explosives, Detonator, Moonbrook, Westfall, dungeon
+why Forever's new Deadmines quest: plant Alba Fairmoon's explosives by the hidden forge and set them off.
+
+step Alba Fairmoon
+  when available 92753
+  tip She gives this once her Westfall chain is done, up to Explosive Consultation.
+  accept 92753 @52.5,53 era
+
+step The Deadmines
+  when onquest 92753
+  tip A dungeon for five players of level 17 to 26, under Moonbrook.
+  enter "The Deadmines" @42.5,71.7 era
+
+step The hidden forge
+  when onquest 92753
+  tip Plant the Extra-Destructive Explosives near the goblins' forge inside, then leave by the Deadmines' exit.
+  complete 92753
+
+step Alba Fairmoon
+  when complete 92753
+  tip At the Deadmines' exit on the coast.
+  turnin 92753 @38.7,83.7 era
+  accept 92819 @38.7,83.7 era
+
+step Detonator
+  when onquest 92819
+  interact 581792 quest 92819.1 @38.7,83.6 era
+
+step Alba Fairmoon
+  when complete 92819
+  turnin 92819 @38.7,83.7 era

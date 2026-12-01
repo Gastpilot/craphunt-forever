@@ -1,0 +1,560 @@
+# From Craphunt's Forever Expansion (craphunt/explore60-eastern-kingdoms-horde), merged into Craphunt Forever 0.7.0.
+guide craphunt-forever/explore60-eastern-kingdoms-horde
+title Explore Eastern Kingdoms: level 60 sweep (Horde)
+category Exploration
+folder Craphunt · Exploration at 60
+faction Horde
+levels 60-60
+zone map 1458
+coords live
+keywords Exploration, explore, world map, Legacy, Explore the world, Eastern Kingdoms, discover, level 60, sweep
+why Every discoverable area of Eastern Kingdoms (314) in one sweep for a level 60 character: the shortest way per zone, flights and boats between them.
+pitch Every unexplored area of the continent at 60.
+
+step Boat to Auberdine
+  zone map 1438
+  tip Take the boat from Rut'theran Village to Auberdine. Both docks stand in the other side's towns: mind the guards.
+  goto 54.8,97.2 "boat to Auberdine" era
+
+step Boat to Southshore
+  zone map 1439
+  tip Take the boat from Auberdine to Southshore. Both docks stand in the other side's towns: mind the guards.
+  goto 32.3,44.1 "boat to Southshore" era
+
+step Through Hillsbrad Foothills to Alterac Mountains
+  zone map 1424
+  goto 50.7,70.4 "Way to Alterac Mountains" era
+
+step Through Alterac Mountains to Silverpine Forest
+  zone map 1416
+  goto 28,42.9 "Way to Silverpine Forest" era
+
+step Through Silverpine Forest to Tirisfal Glades
+  zone map 1421
+  goto 67.6,5.5 "Way to Tirisfal Glades" era
+
+step Through Tirisfal Glades to Undercity
+  zone map 1420
+  goto 61.9,65 "Way to Undercity" era
+
+step Undercity flight point
+  zone map 1458
+  tip Talk to the flight master once, so the flight path counts as known.
+  getfp "Undercity"
+
+step Through Undercity to Tirisfal Glades
+  goto 66.3,4.5 "Way to Tirisfal Glades" era
+
+step Through Tirisfal Glades to Silverpine Forest
+  zone map 1420
+  goto 54.1,75.8 "Way to Silverpine Forest" era
+
+step Silverpine Forest
+  zone map 1421
+  tip Pick up the flight point on the way.
+  getfp "The Sepulcher"
+  explore 71.9,28.8 "Fenris Isle" era
+  explore 63.4,62.9 "Ambermill" era
+  explore 58.9,72.2 "Beren's Peril" era
+  explore 46.4,86.1 "The Greymane Wall" era
+  explore 44.9,73.7 "Pyrewood Village" era
+  explore 44.2,66.2 "Shadowfang Keep" era
+  explore 46.9,53.9 "Olsen's Farthing" era
+  explore 56.1,48.3 "Deep Elem Mine" era
+  explore 55.4,36.3 "The Decrepit Ferry" era
+  explore 44.7,40.8 "The Sepulcher" era
+  explore 40.4,28.4 "North Tide's Hollow" era
+  explore 46.4,21.7 "The Dead Field" era
+  explore 54.1,22.8 "The Shining Strand" era
+  explore 56.6,10.5 "Malden's Orchard" era
+  explore 37.4,15.7 "The Skittering Dark" era
+
+step Through Silverpine Forest to Alterac Mountains
+  goto 80.9,36.4 "Way to Alterac Mountains" era
+
+step Alterac Mountains
+  zone map 1416
+  explore 15.2,65.9 "Dalaran" era
+  explore 20.5,85 "Lordamere Internment Camp" era
+  explore 30.7,85.7 "Gavin's Naze" era
+  explore 38.9,90.2 "The Headland" era
+  explore 48.2,83.8 "Corrahn's Dagger" era
+  explore 39.7,69.2 "Growless Cave" era
+  explore 50.1,58.8 "Gallows' Corner" era
+  explore 39.9,53.5 "Ruins of Alterac" era
+  explore 28.2,37.8 "Misty Shore" era
+  explore 40.4,17.2 "Dandred's Fold" era
+  explore 48.4,41.9 "Crushridge Hold / Slaughter Hollow" era
+  explore 56.4,27.3 "The Uplands" era
+  explore 63.4,45.3 "Strahnbrad" era
+  explore 58.4,68.9 "Sofera's Naze" era
+  explore 82.1,66.6 "Chillwind Point / Ravenholdt Manor" era
+
+step Through Alterac Mountains to Hillsbrad Foothills
+  goto 82.1,66.6 "Way to Hillsbrad Foothills" era
+
+step Hillsbrad Foothills
+  zone map 1424
+  tip Pick up the flight point on the way.
+  getfp "Tarren Mill"
+  explore 76.8,40.8 "Durnholde Keep" era
+  explore 72.1,71.5 "Dun Garok" era
+  explore 61.9,74.5 "Eastern Strand" era
+  explore 63.9,55.4 "Nethander Stead" era
+  explore 61.1,25.8 "Tarren Mill" era
+  explore 50.9,33.7 "Darrow Hill" era
+  explore 49.7,55.4 "Southshore" era
+  explore 34.9,44.9 "Hillsbrad Fields" era
+  explore 26.2,57.3 "Azurelode Mine" era
+  explore 35.7,68.1 "Western Strand" era
+  explore 17.2,79.7 "Purgation Isle" era
+  explore 15.5,46 "Southpoint Tower" era
+
+step Through Hillsbrad Foothills to Arathi Highlands
+  goto 82,56.9 "Way to Arathi Highlands" era
+
+step Arathi Highlands
+  zone map 1417
+  tip Pick up the flight point on the way.
+  getfp "Hammerfall"
+  explore 17.7,37.8 "Thoradin's Wall" era
+  explore 22.2,25.4 "Circle of West Binding" era
+  explore 31.7,31.4 "Northfold Manor" era
+  explore 37.7,41.5 "Boulder'gor" era
+  explore 45.9,47.2 "Refuge Pointe" era
+  explore 52.6,52.8 "Circle of Outer Binding" era
+  explore 55.1,39.7 "Dabyrie's Farmstead" era
+  explore 63.6,34.1 "Circle of East Binding" era
+  explore 75.1,36.7 "Hammerfall" era
+  explore 61.4,56.5 "Go'Shek Farm" era
+  explore 66.6,67 "Witherbark Village" era
+  explore 54.1,73.7 "Boulderfist Hall" era
+  explore 45.9,83.1 "Thandol Span" era
+  explore 30.9,79.7 "Faldir's Cove" era
+  explore 36.7,61.8 "Circle of Inner Binding" era
+  explore 22.7,62.1 "Stromgarde Keep" era
+
+step Through Arathi Highlands to Hillsbrad Foothills
+  goto 20.3,29.7 "Way to Hillsbrad Foothills" era
+
+step Through Hillsbrad Foothills to The Hinterlands
+  zone map 1424
+  goto 85.1,31.3 "Way to The Hinterlands" era
+
+step Through The Hinterlands to Western Plaguelands
+  zone map 1425
+  goto 24.9,45.7 "Way to Western Plaguelands" era
+
+step Through Western Plaguelands to Eastern Plaguelands
+  zone map 1422
+  goto 69.7,50.2 "Way to Eastern Plaguelands" era
+
+step Eastern Plaguelands
+  zone map 1423
+  tip Pick up the flight point on the way.
+  getfp "Light's Hope Chapel"
+  explore 28.4,84.6 "The Undercroft"
+  explore 32.8,77.9 "Darrowshire"
+  explore 44.8,68.9 "Pestilent Scar"
+  explore 53.8,74 "Lake Mereldar"
+  explore 68.4,76.4 "Tyr's Hand"
+  explore 83.8,65.1 "New Avalon"
+  explore 84.3,41.5 "The Noxious Glade"
+  explore 73.1,14.6 "Zul'Mashar"
+  explore 52.9,16.5 "Quel'Lithien Lodge"
+  explore 57.9,28.4 "Northpass Tower"
+  explore 60.3,38.9 "Eastwall Tower"
+  explore 70.6,31.8 "Northdale"
+  explore 71.7,49.6 "Light's Hope Chapel"
+  explore 63.6,56.1 "The Infectis Scar"
+  explore 52.9,54.9 "Corin's Crossing"
+  explore 51.9,49.8 "Blackwood Lake"
+  explore 40.4,52 "The Fungal Vale"
+  explore 33.8,62.3 "Crown Guard Tower"
+  explore 20.5,54.3 "The Marris Stead"
+  explore 7.7,60.3 "Thondroril River"
+  explore 17.7,32.2 "Terrordale"
+  explore 30.5,25.8 "Plaguewood"
+  explore 31.2,15.3 "Stratholme"
+
+step Through Eastern Plaguelands to Western Plaguelands
+  goto 8.8,66.2 "Way to Western Plaguelands" era
+
+step Through Western Plaguelands to The Hinterlands
+  zone map 1422
+  goto 65.5,88.6 "Way to The Hinterlands" era
+
+step The Hinterlands
+  zone map 1425
+  tip Pick up the flight point on the way.
+  getfp "Revantusk Village"
+  explore 64.1,25.4 "Seradane" era
+  explore 59.1,43 "Skulk Rock" era
+  explore 49.7,37.1 "Agol'watha" era
+  explore 31.4,43 "Quel'Danil Lodge" era
+  explore 22.7,38.2 "Plaguemist Ravine" era
+  explore 14.7,50.5 "Aerie Peak" era
+  explore 28.2,61.8 "Hiri'watha" era
+  explore 34.7,71.5 "Shadra'Alor" era
+  explore 40.2,58.4 "Valorwind Lake" era
+  explore 50.1,53.5 "The Creeping Ruin" era
+  explore 48.7,66.2 "The Altar of Zul" era
+  explore 62.4,69.6 "Jintha'Alor" era
+  explore 70.1,50.5 "Shaol'watha" era
+  explore 79.3,68.9 "The Overlook Cliffs" era
+
+step Through The Hinterlands to Western Plaguelands
+  goto 24.9,45.7 "Way to Western Plaguelands" era
+
+step Western Plaguelands
+  zone map 1422
+  explore 68.9,75.2 "Caer Darrow" era
+  explore 68.4,73.7 "Darrowmere Lake" era
+  explore 62.9,57.3 "Gahrron's Withering" era
+  explore 65.1,42.3 "The Weeping Cave" era
+  explore 67.6,38.5 "Thondroril River" era
+  explore 47.4,36.3 "Northridge Lumber Camp" era
+  explore 46.4,52.8 "Dalson's Tears" era
+  explore 53.4,65.5 "The Writhing Haunt" era
+  explore 51.6,79.3 "Sorrow Hill" era
+  explore 43.7,69.2 "Ruins of Andorhal" era
+  explore 37.4,55.8 "Felstone Field" era
+  explore 26.4,58 "The Bulwark" era
+  explore 47.2,18 "Hearthglen" era
+
+step Through Western Plaguelands to Tirisfal Glades
+  goto 28.6,57.5 "Way to Tirisfal Glades" era
+
+step Tirisfal Glades
+  zone map 1420
+  explore 87.2,37.9 "Terrace of Repose / Whispering Gardens" era
+  explore 87.2,48.5 "Venomweb Vale" era
+  explore 77.8,32.9 "Scarlet Watch Post" era
+  explore 77.9,51.4 "Crusader Outpost" era
+  explore 83.6,69.6 "The Bulwark" era
+  explore 72.8,61.7 "Balnir Farmstead" era
+  explore 68.3,42.1 "Brightwater Lake" era
+  explore 57.8,38.2 "Garren's Haunt" era
+  explore 45.2,36.4 "Agamand Mills" era
+  explore 48,51.3 "Stillwater Pond" era
+  explore 59.6,55.2 "Brill" era
+  explore 62.2,73.2 "Ruins of Lordaeron" era
+  explore 53.7,60 "Cold Hearth Manor" era
+  explore 47.3,66.3 "Nightmare Vale" era
+  explore 36,49.5 "Solliden Farmstead" era
+  explore 34.4,63.9 "Deathknell" era
+  explore 17.1,61.4 "Whispering Forest" era
+
+step Zeppelin to Grom'gol
+  tip Take the zeppelin from Undercity to Grom'gol.
+  goto 61.8,59.2 "zeppelin to Grom'gol" era
+
+step Through Stranglethorn Vale to Westfall
+  zone map 1434
+  goto 28.1,0.8 "Way to Westfall" era
+
+step Westfall
+  zone map 1436
+  explore 56.6,17.6 "The Jansen Stead" era
+  explore 50.9,21.3 "Furlbrow's Pumpkin Farm" era
+  explore 44.7,24.3 "Jangolode Mine" era
+  explore 44.9,36.3 "The Molsen Farm" era
+  explore 55.4,32.6 "Saldean's Farm" era
+  explore 55.9,49.8 "Sentinel Hill" era
+  explore 62.4,61.4 "The Dead Acre" era
+  explore 63.4,72.6 "The Dust Plains" era
+  explore 46.9,79 "The Dagger Hills" era
+  explore 44.2,65.5 "Moonbrook" era
+  explore 38.2,52.4 "Alexston Farmstead" era
+  explore 31.4,41.5 "Gold Coast Quarry" era
+  explore 31.2,69.6 "Demont's Place" era
+  explore 31.9,86.1 "Westfall Lighthouse" era
+
+step Through Westfall to Stranglethorn Vale
+  goto 73,77.1 "Way to Stranglethorn Vale" era
+
+step Stranglethorn Vale
+  zone map 1434
+  tip Pick up the flight points on the way.
+  getfp "Booty Bay"
+  getfp "Grom'gol"
+  explore 21.2,15 "Zuuldaia Ruins" era
+  explore 24.2,27.7 "The Vile Reef" era
+  explore 29.4,44.2 "Gurubashi Arena" era
+  explore 26.9,53.5 "Bloodsail Compound" era
+  explore 25.7,62.5 "Nek'mani Wellspring" era
+  explore 26.2,74.1 "Booty Bay" era
+  explore 32.4,79.3 "Wild Shore" era
+  explore 38.9,82.3 "Jaguero Isle" era
+  explore 33.7,64.4 "Mistvale Valley" era
+  explore 39.7,59.1 "Ruins of Aboraz" era
+  explore 35.7,51.6 "Ruins of Jubuwal" era
+  explore 40.9,50.5 "Crystalvein Mine" era
+  explore 40.7,41.2 "Ziata'jai Ruins" era
+  explore 46.7,42.3 "Ruins of Zul'Mamwe" era
+  explore 49.4,29.9 "Mosh'Ogg Ogre Mound" era
+  explore 41.7,31.1 "Balia'mah Ruins" era
+  explore 36.9,29.6 "Mizjah Ruins" era
+  explore 31.7,27.3 "Grom'gol Base Camp" era
+  explore 34.4,21 "Kal'ai Ruins" era
+  explore 29.4,19.8 "Bal'lal Ruins" era
+  explore 25.9,12.4 "Ruins of Zul'Kunda" era
+  explore 34.2,13.1 "Nesingwary's Expedition" era
+  explore 37.4,5.6 "Rebel Camp" era
+  explore 40.4,18.7 "Lake Nazferiti" era
+  explore 44.2,19.8 "Venture Co. Base Camp" era
+  explore 45.4,9.4 "Kurzen's Compound" era
+  explore 59.9,18.7 "Zul'Gurub" era
+
+step Through Stranglethorn Vale to Duskwood
+  goto 40.8,4.2 "Way to Duskwood" era
+
+step Through Duskwood to Deadwind Pass
+  zone map 1431
+  goto 89.9,41.2 "Way to Deadwind Pass" era
+
+step Through Deadwind Pass to Swamp of Sorrows
+  zone map 1430
+  goto 58.3,41.4 "Way to Swamp of Sorrows" era
+
+step Swamp of Sorrows
+  zone map 1435
+  tip Pick up the flight point on the way.
+  getfp "Stonard"
+  explore 15,62.9 "Itharius's Cave" era
+  explore 24.5,52.4 "Splinterspear Junction" era
+  explore 13.2,35.9 "Misty Valley" era
+  explore 27.7,35.9 "The Harborage" era
+  explore 43.9,34.8 "The Shifting Mire" era
+  explore 47.7,55 "Stonard" era
+  explore 70.4,79 "Stagalbog" era
+  explore 88.3,52.8 "Misty Reed Strand" era
+  explore 83.8,46.4 "Sorrowmurk" era
+  explore 71.1,52.8 "Pool of Tears" era
+  explore 65.1,22.5 "Fallow Sanctuary" era
+
+step Through Swamp of Sorrows to Blasted Lands
+  goto 33.8,66.1 "Way to Blasted Lands" era
+
+step Blasted Lands
+  zone map 1419
+  explore 64.4,18.3 "Nethergarde Keep" era
+  explore 55.9,13.8 "Garrison Armory" era
+  explore 43.2,14.2 "Dreadmaul Hold" era
+  explore 39.7,31.8 "Altar of Storms" era
+  explore 48.7,29.9 "Rise of the Defiler" era
+  explore 62.9,33.3 "Serpent's Coil" era
+  explore 58.4,56.5 "The Dark Portal" era
+  explore 50.4,44.2 "Dreadmaul Post" era
+  explore 37.9,62.5 "The Tainted Scar" era
+
+step Through Blasted Lands to Swamp of Sorrows
+  goto 52,5.6 "Way to Swamp of Sorrows" era
+
+step Through Swamp of Sorrows to Deadwind Pass
+  zone map 1435
+  goto 5.8,60.8 "Way to Deadwind Pass" era
+
+step Deadwind Pass
+  zone map 1430
+  explore 58.6,64.7 "The Vice" era
+  explore 42.7,68.9 "Karazhan" era
+  explore 45.2,35.9 "Deadman's Crossing" era
+
+step Through Deadwind Pass to Duskwood
+  goto 33,36 "Way to Duskwood" era
+
+step Duskwood
+  zone map 1431
+  explore 77.1,44.9 "Darkshire" era
+  explore 74.4,33.7 "Manor Mistmantle" era
+  explore 54.6,21.3 "The Darkened Bank" era
+  explore 47.7,40.4 "Twilight Grove" era
+  explore 62.6,40.8 "Brightwood Grove" era
+  explore 80.1,70 "Tranquil Gardens Cemetery" era
+  explore 64.1,73 "The Rotting Orchard" era
+  explore 49.2,73.4 "The Yorgen Farmstead" era
+  explore 36.2,73.4 "Vul'Gol Ogre Mound" era
+  explore 21.7,69.2 "Addle's Stead" era
+  explore 20.7,56.1 "Raven Hill" era
+  explore 20.2,41.9 "Raven Hill Cemetery" era
+  explore 10,44.5 "The Hushed Bank" era
+
+step Through Duskwood to Elwynn Forest
+  goto 10,44.5 "Way to Elwynn Forest" era
+
+step Elwynn Forest
+  zone map 1429
+  explore 25,81.6 "Forest's Edge" era
+  explore 38.4,84.2 "Fargodeep Mine" era
+  explore 41.2,64.7 "Goldshire" era
+  explore 52.6,64 "Crystal Lake" era
+  explore 53.6,83.1 "Jerod's Landing" era
+  explore 67.4,79.3 "Brackwell Pumpkin Patch" era
+  explore 85.1,80.5 "Ridgepoint Tower" era
+  explore 83.6,66.2 "Eastvale Logging Camp" era
+  explore 75.1,49.8 "Stone Cairn Lake" era
+  explore 67.6,66.6 "Tower of Azora" era
+  explore 51.1,42.3 "Northshire Valley" era
+  explore 24.2,35.6 "Stormwind City / Valley of Heroes / Stormwind Mountains" era
+
+step Through Elwynn Forest to Redridge Mountains
+  goto 93.2,72.3 "Way to Redridge Mountains" era
+
+step Redridge Mountains
+  zone map 1433
+  explore 11.9,73.3 "Three Corners"
+  explore 21.4,45.3 "Lakeshire"
+  explore 23.4,28.7 "Redridge Canyons / Rethban Caverns"
+  explore 34.1,14.7 "Render's Camp / Render's Rock"
+  explore 47.9,42.7 "Alther's Mill"
+  explore 42,59.8 "Lake Everstill"
+  explore 37.3,76.9 "Lakeridge Highway"
+  explore 70.4,79.1 "Render's Valley"
+  explore 73.2,67.2 "Stonewatch Falls"
+  explore 62.3,56.9 "Stonewatch / Stonewatch Tower"
+  explore 71.1,42 "Galardell Valley / Tower of Ilgalar"
+
+step Through Redridge Mountains to Burning Steppes
+  goto 46.5,8.6 "Way to Burning Steppes" era
+
+step Burning Steppes
+  zone map 1428
+  tip Pick up the flight point on the way.
+  getfp "Flame Crest"
+  explore 88.6,64.7 "Morgan's Vigil" era
+  explore 75.1,68.5 "Blackrock Pass" era
+  explore 88.6,35.9 "Terror Wing Path" era
+  explore 81.3,41.5 "Dreadmaul Rock" era
+  explore 65.1,34.4 "Ruins of Thaurissan" era
+  explore 50.1,56.5 "The Pillar of Ash" era
+  explore 43.7,35.2 "Blackrock Stronghold" era
+  explore 29.9,31.8 "Blackrock Mountain" era
+  explore 15.7,32.2 "Altar of Storms" era
+  explore 27.9,65.5 "Draco'dar" era
+
+step Through Burning Steppes to Searing Gorge
+  goto 31.8,50.4 "Way to Searing Gorge" era
+
+step Searing Gorge
+  zone map 1427
+  tip Pick up the flight point on the way.
+  getfp "Thorium Point"
+  explore 44.9,84.2 "The Sea of Cinders" era
+  explore 23,73.4 "Blackchar Cave" era
+  explore 27.9,33.7 "Firewatch Ridge" era
+  explore 46.2,49.4 "The Cauldron" era
+  explore 67.4,29.2 "Dustfire Valley" era
+  explore 64.9,58.8 "Grimesilt Dig Site" era
+  explore 69.4,76.3 "Tanner Camp" era
+
+step Through Searing Gorge to Badlands
+  goto 76.6,56.7 "Way to Badlands" era
+
+step Through Badlands to Riverglades
+  zone map 2548
+  goto 30.5,35.5 "Way to Riverglades"
+
+step Riverglades
+  explore 27.5,43.9 "Twilight's Shroud"
+  explore 27.3,62.6 "Bristle Hills"
+  explore 38.1,61 "Turner's Logging Camp"
+  explore 46.1,51.3 "Sunnyglade"
+  explore 52.3,45.5 "Elbrim's Farm"
+  explore 58.7,46 "Rog'mar"
+  explore 60,64.3 "Terral's Watch"
+  explore 44.8,81 "Meadowsbrook"
+  explore 54.2,77.6 "Wheeler's Grange"
+  explore 64.8,82.9 "Farholde Keep"
+  explore 76.5,51.8 "Powderfuse Port"
+  explore 76.2,34.2 "Windstead"
+  explore 65.7,16.4 "Bolder'ok"
+  explore 44.4,26.5 "Krol'dok Stronghold"
+
+step Through Riverglades to Badlands
+  goto 30.5,35.5 "Way to Badlands"
+
+step Badlands
+  zone map 1418
+  tip Pick up the flight point on the way.
+  getfp "Kargath"
+  explore 61.4,72.6 "Camp Boff" era
+  explore 47.2,74.1 "Agmond's End" era
+  explore 46.4,56.9 "Valley of Fangs" era
+  explore 62.6,46 "Dustwind Gulch" era
+  explore 78.3,50.9 "Lethlor Ravine" era
+  explore 66.1,22.5 "Camp Kosh" era
+  explore 56.6,36.3 "Hammertoe's Digsite" era
+  explore 49.2,16.5 "The Maker's Terrace" era
+  explore 42.9,33.3 "Angor Fortress" era
+  explore 30.4,51.6 "The Dustbowl" era
+  explore 30.7,75.2 "Mirage Flats" era
+  explore 15.7,61.8 "Apocryphan's Rest" era
+  explore 8.7,47.5 "Kargath" era
+  explore 13.2,81.6 "Camp Cagg" era
+
+step Through Badlands to Loch Modan
+  goto 49.4,8 "Way to Loch Modan" era
+
+step Loch Modan
+  zone map 1432
+  explore 20.5,73.7 "Valley of Kings" era
+  explore 34.9,77.8 "Stonesplinter Valley" era
+  explore 45.2,68.9 "Grizzlepaw Ridge" era
+  explore 50.1,42.3 "The Loch" era
+  explore 34.9,46 "Thelsamar" era
+  explore 22.5,15.3 "North Gate Pass" era
+  explore 34.4,21.7 "Silver Stream Mine" era
+  explore 47.9,12.7 "Stonewrought Dam" era
+  explore 70.9,25.1 "Mo'grosh Stronghold" era
+  explore 69.4,65.5 "Ironband's Excavation Site" era
+  explore 83.1,62.9 "The Farstrider Lodge" era
+
+step Through Loch Modan to Wetlands
+  goto 25.6,10.5 "Way to Wetlands" era
+
+step Wetlands
+  zone map 1437
+  explore 80.1,63.2 "Grim Batol" era
+  explore 72.1,38.2 "Raptor Ridge" era
+  explore 60.6,32.6 "Direforge Hill" era
+  explore 53.6,36.7 "The Green Belt" era
+  explore 49.4,16.8 "Dun Modr" era
+  explore 44.7,31.1 "Ironbeard's Tomb" era
+  explore 34.2,24.3 "Saltspray Glen" era
+  explore 23.2,28.4 "Sundown Marsh" era
+  explore 19.2,36.3 "Bluegill Marsh" era
+  explore 10.2,56.9 "Menethil Harbor" era
+  explore 20,49 "Black Channel Marsh" era
+  explore 35.9,49 "Whelgar's Excavation Site" era
+  explore 47.4,48.3 "Angerfang Encampment" era
+  explore 61.9,54.6 "Mosshide Fen" era
+  explore 56.4,68.9 "Thelgen Rock" era
+
+step Through Wetlands to Loch Modan
+  goto 54,70.3 "Way to Loch Modan" era
+
+step Through Loch Modan to Dun Morogh
+  zone map 1432
+  goto 19.2,17.2 "Way to Dun Morogh" era
+
+step Dun Morogh
+  zone map 1426
+  explore 82.8,37.8 "North Gate Outpost" era
+  explore 85.3,50.9 "South Gate Outpost" era
+  explore 76.8,54.3 "Helm's Bed Lake" era
+  explore 68.6,57.6 "Gol'Bolar Quarry" era
+  explore 59.9,57.3 "The Tundrid Hills" era
+  explore 63.4,50.5 "Amberstill Ranch" era
+  explore 57.4,42.7 "Misty Pine Refuge" era
+  explore 55.6,43.6 "Ironforge / Gates of Ironforge" era
+  explore 47.4,52.5 "Kharanos" era
+  explore 40.9,40 "Shimmer Ridge" era
+  explore 34.9,38.5 "Iceflow Lake" era
+  explore 24.2,38.2 "Gnomeregan" era
+  explore 30.4,46 "Brewnall Village" era
+  explore 28.2,51.6 "Frostmane Hold" era
+  explore 35.9,53.1 "Chill Breeze Valley" era
+  explore 40.9,58 "The Grizzled Den" era
+  explore 34.9,68.1 "Coldridge Pass" era
+  explore 26.4,75.2 "Coldridge Valley / Anvilmar" era
